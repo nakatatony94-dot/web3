@@ -73,7 +73,7 @@ function render(){
   for(const p of list){
     const card=document.createElement('div')
     card.className='card'
-    card.innerHTML=`<a class="open" href="${p[1].toLowerCase().replaceAll(' ','-')}.html"><img alt="" src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i></a>`
+    card.innerHTML=`<a class="open" href="${p[1].toLowerCase().replaceAll(' ','-')}.html"><img alt="（）植物示意图" src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i></a>`
     
     card.append(favoriteButton(p))
     grid.append(card)

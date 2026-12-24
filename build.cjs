@@ -1,5 +1,14 @@
 const fs=require('fs')
-const path=require('path')
+const base='https://cityflora.org/'
+const entries=[], cards=[]
+const escapeHTML=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
+function metadata(title,description,url,data){
+ const json=JSON.stringify({'@context':'https://schema.org',url,name:title,description,inLanguage:'zh-CN',...data}).replaceAll('<','\\u003c')
+ return `<title>${escapeHTML(title)}</title>
+<meta name="description" content="${escapeHTML(description)}">
+<link rel="canonical" href="${url}">
+<script type="application/ld+json">${json}</script>`
+}
 process.chdir(__dirname)
 const plants=require('vm').runInNewContext(fs.readFileSync('plants.js','utf8')+'\nplants')
 const notes={
@@ -15,13 +24,21 @@ const notes={
 for(const [name,latin,family,habit,shape,alias,note,img] of plants){
  const id=latin.toLowerCase().replaceAll(' ','-')
  const [genus,intro,a,b,area]=notes[id]
+ const url=base+id
+ entries.push({'@type':'ListItem',position:entries.length+1,name,url})
+ cards.push(`<div class="card"><a class="open" href="${id}.html"><img alt="${name}（${latin}）植物示意图" src="${img}"><h3><small>${habit}</small>${name}</h3><i>${latin}</i></a></div>`)
+ const head=metadata(`${name}（${latin}）识别特征与分布｜城市植物图鉴`,
+  `${name}（${latin}），${family}${genus}，别名${alias.replaceAll(' ','、')}。${a}${area.split('。')[0]}。`,url,{
+   '@type':'WebPage',isPartOf:{'@type':'WebSite',name:'城市植物图鉴',url:base},
+   mainEntity:{'@type':'Taxon',name:latin,alternateName:[name,...alias.split(' ')],taxonRank:'species',image:base+img}
+  })
  const dir='photos/'+id
  fs.mkdirSync(dir,{recursive:true})
  const photos=fs.readdirSync(dir).filter(f=>/\.(jpe?g|png|webp|avif)$/i.test(f)).sort()
  const refs=id==='taraxacum-mongolicum'?'<a href="https://www.jaf.ac.cn/index.php?s=%2FShow%2Findex%2Fcid%2F41%2Fid%2F1451.html">江苏省林业科学研究院 · 蒲公英</a>　<a href="https://www.iplant.cn/foc/pdf/Asteraceae.pdf#page=378">Flora of China · 菊科</a>':`<a href="https://plants.ces.ncsu.edu/plants/${id}/">北卡罗来纳州立大学 · Plant Toolbox</a>`
  fs.writeFileSync(id+'.html',`<!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${name} · 城市植物图鉴</title><link rel="stylesheet" href="style.css">
+${head}<link rel="stylesheet" href="style.css">
 <body class="profile"><header><div class="wrap"><a class="brand" href="index.html">城市植物图鉴</a><a href="index.html">← 返回名录</a></div></header>
 <main class="wrap"><aside><img alt="${name}植物示意图" src="${img}">AI 示意图 · 仅供参考</aside>
 <div><h1>${name}</h1><i lang="la">${latin}</i><p>${family}　/　${genus}　/　${habit}<br>别名　${alias}</p>
@@ -31,3 +48,23 @@ for(const [name,latin,family,habit,shape,alias,note,img] of plants){
 <h2>参考资料</h2><p>正文由 AI 根据以下资料整理，非原文转载。</p>${refs}<br><a href="https://www.iplant.cn/info/${encodeURIComponent(latin)}">植物智 · ${latin}</a>
 </div></main><footer>城市植物图鉴　·　<a href="index.html">浏览全部植物</a></footer></body></html>`)
 }
+
+// Preserve the editable homepage and regenerate only the marked sections.
+let home=fs.readFileSync('index.html','utf8')
+function insert(key,value){
+ const start='<!-- '+key+':start -->', end='<!-- '+key+':end -->'
+ const i=home.indexOf(start), j=home.indexOf(end)
+ if(i<0 || j<i) throw Error('index.html 缺少标记 '+key)
+ home=home.slice(0,i+start.length)+'\n'+value+'\n'+home.slice(j)
+}
+insert('seo',metadata('城市植物图鉴｜常见乔木、灌木与草本植物识别',
+ '按名称、学名或叶形查找城市常见植物。对照银杏、香樟、白玉兰等植物的示意图，了解叶片、花果等识别特征及分布区域。',base,
+ {'@type':'CollectionPage',mainEntity:{'@type':'ItemList',numberOfItems:entries.length,itemListElement:entries}}))
+insert('cards',cards.join('\n'))
+fs.writeFileSync('index.html',home)
+const urls=[base,...entries.map(e=>e.url)]
+fs.writeFileSync('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map(u=>'  <url><loc>'+u+'</loc></url>').join('\n')}
+</urlset>
+`)
