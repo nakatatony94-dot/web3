@@ -11,7 +11,17 @@ function metadata(title,description,url,data){
 }
 process.chdir(__dirname)
 const plants=require('vm').runInNewContext(fs.readFileSync('plants.js','utf8')+'\nplants')
+const treeRefs={
+  "zelkova-serrata": "<a href=\"https://www.jaf.ac.cn/index.php?s=%2FMobile%2FShow%2Findex%2Fcid%2F41%2Fid%2F1047.html\">江苏省林业科学研究院 · 榉树</a>",
+  "celtis-sinensis": "<a href=\"https://plant.sdut.edu.cn/2023/0801/c11043a492830/page.htm\">山东理工大学 · 朴树</a>",
+  "triadica-sebifera": "<a href=\"https://www.jaf.ac.cn/index.php?s=%2FMobile%2FShow%2Findex%2Fcid%2F41%2Fid%2F372.html\">江苏省林业科学研究院 · 乌桕</a>",
+  "catalpa-bungei": "<a href=\"https://hbzjj.huaibei.gov.cn/group3/M00/03/88/CqETMmaY7tmAAxJLABwTjYAA6OU017.pdf#page=22\">淮北市住房和城乡建设局 · 树种图册 · 楸树</a>"
+}
 const notes={
+'zelkova-serrata':["榉属","榉树是落叶乔木。树干上的灰褐色老皮会成片脱落，露出深浅不一的斑块。枝上结的小核果几乎没有果梗，常贴在叶腋，远看很难发现。","对光看叶片，两排侧脉像梳齿一样伸向叶缘，每条侧脉通常通向一个带短尖的锯齿。","和朴树比较时，沿着叶缘从叶尖看到叶柄。榉树的齿列通常延伸到叶片下部，朴树的浅齿多集中在上半部。","江苏、浙江、安徽等地有分布，向北可见于山东、辽宁等地。野外可在溪边、河谷疏林中观察。"],
+'celtis-sinensis':["朴属","朴树是落叶乔木，树皮灰色，表面较平滑。春季细小的花藏在新枝的叶腋里。核果近球形，单生或两枚并生，成熟时呈红褐色。","从叶柄与叶片交界处往上看，有三条显眼的叶脉向上伸展，叶基左右两侧常不对称。","叶缘下半段通常平滑，浅锯齿集中在中部以上。与榉树相比，朴树的果梗更容易看清。","中国淮河流域、秦岭以南至华南多地有分布，长江中下游也很常见。越南、老挝等地亦有记录。"],
+'triadica-sebifera':["乌桕属","乌桕是落叶乔木，枝条向四周舒展。雌花和雄花生在同一株树上，花序长在枝端。秋季同一树冠中常能同时看到绿、黄、红几种颜色。","叶片近菱形，最宽处在中部附近，边缘平滑，叶尖突然拉长，细长的叶柄使叶片容易随风转动。","秋冬看枝梢，深色蒴果成熟后裂开，露出常为三粒的白色种子。白色来自包裹种子的蜡质外层。","中国主要分布于黄河以南，向西北可达陕西和甘肃。喜光、耐水湿，在江南河岸和池塘边容易见到。"],
+'catalpa-bungei':["梓属","楸树是原产中国的落叶乔木。春末，枝顶聚着一簇簇淡粉色的花，花冠下部连成筒，上部向外展开。花后结出的细长蒴果从枝头垂下。","叶片多呈三角状卵形，叶尖逐渐收窄，叶柄较长。结果时注意看枝间细长下垂的蒴果。","区分楸树和梓树时，先看花冠底色。楸树常为淡粉色，花喉有两道黄色条纹和暗紫色斑点，梓树的花通常偏黄白。","主要分布于黄河和长江流域，北京、河北、安徽和浙江等地可见。城市中常栽作行道树或庭荫树。"],
 'ginkgo-biloba':['银杏属','银杏是落叶乔木，也是银杏属现存的唯一物种。它属于裸子植物，雌雄通常分株。人们常说的“银杏果”其实是种子，外面肉质的部分是外种皮。','长枝上的叶片彼此分开，短枝上的叶片则像一束展开的小扇子。','对着光看，细脉从叶柄顶端向外反复分叉，没有贯穿叶片的中央主脉。','原产中国，华中和东南部有记录。如今在世界多个温带地区都有栽培。街道上成行的银杏多为人工栽植。'],
 'magnolia-denudata':['木兰属','白玉兰又称玉兰，是落叶乔木。花芽在上一年就已形成，经过冬天，早春枝头先开花，随后才长出成片的新叶。','冬季先找枝端饱满的花芽，外面的芽鳞密被灰白色长毛。','花朵直立，白色花被片常为九枚。叶片靠近顶端处较宽，向叶柄方向渐窄。','原产中国东部和南部。江南园林、庭院及城市绿地中广泛栽培，其他温带地区也有引种。'],
 'cinnamomum-camphora':['樟属','香樟是常绿阔叶乔木，树冠宽大。春季新叶展开时，部分老叶会逐渐变红并脱落。初夏前后开出细小的黄绿色花，果实成熟时呈紫黑色。','叶片互生，叶缘平整或略起伏。主脉和靠近叶基发出的一对侧脉格外明显。','翻看叶背，侧脉与主脉交会处常有小窝。轻揉新鲜落叶，可以闻到樟香。','分布于东亚，中国长江流域以南及日本等地均可见。江南城市常把它栽作行道树和庭荫树。'],
@@ -35,7 +45,7 @@ for(const [name,latin,family,habit,shape,alias,note,img] of plants){
  const dir='photos/'+id
  fs.mkdirSync(dir,{recursive:true})
  const photos=fs.readdirSync(dir).filter(f=>/\.(jpe?g|png|webp|avif)$/i.test(f)).sort()
- const refs=id==='taraxacum-mongolicum'?'<a href="https://www.jaf.ac.cn/index.php?s=%2FShow%2Findex%2Fcid%2F41%2Fid%2F1451.html">江苏省林业科学研究院 · 蒲公英</a>　<a href="https://www.iplant.cn/foc/pdf/Asteraceae.pdf#page=378">Flora of China · 菊科</a>':`<a href="https://plants.ces.ncsu.edu/plants/${id}/">北卡罗来纳州立大学 · Plant Toolbox</a>`
+ const refs=treeRefs[id] || (id==='taraxacum-mongolicum'?'<a href="https://www.jaf.ac.cn/index.php?s=%2FShow%2Findex%2Fcid%2F41%2Fid%2F1451.html">江苏省林业科学研究院 · 蒲公英</a>　<a href="https://www.iplant.cn/foc/pdf/Asteraceae.pdf#page=378">Flora of China · 菊科</a>':`<a href="https://plants.ces.ncsu.edu/plants/${id}/">北卡罗来纳州立大学 · Plant Toolbox</a>`)
  fs.writeFileSync(id+'.html',`<!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 ${head}<link rel="stylesheet" href="style.css">
