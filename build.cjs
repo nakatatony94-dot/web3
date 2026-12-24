@@ -1,0 +1,33 @@
+const fs=require('fs')
+const path=require('path')
+process.chdir(__dirname)
+const plants=require('vm').runInNewContext(fs.readFileSync('plants.js','utf8')+'\nplants')
+const notes={
+'ginkgo-biloba':['银杏属','银杏是落叶乔木，也是银杏属现存的唯一物种。它属于裸子植物，雌雄通常分株。人们常说的“银杏果”其实是种子，外面肉质的部分是外种皮。','长枝上的叶片彼此分开，短枝上的叶片则像一束展开的小扇子。','对着光看，细脉从叶柄顶端向外反复分叉，没有贯穿叶片的中央主脉。','原产中国，华中和东南部有记录。如今在世界多个温带地区都有栽培。街道上成行的银杏多为人工栽植。'],
+'magnolia-denudata':['木兰属','白玉兰又称玉兰，是落叶乔木。花芽在上一年就已形成，经过冬天，早春枝头先开花，随后才长出成片的新叶。','冬季先找枝端饱满的花芽，外面的芽鳞密被灰白色长毛。','花朵直立，白色花被片常为九枚。叶片靠近顶端处较宽，向叶柄方向渐窄。','原产中国东部和南部。江南园林、庭院及城市绿地中广泛栽培，其他温带地区也有引种。'],
+'cinnamomum-camphora':['樟属','香樟是常绿阔叶乔木，树冠宽大。春季新叶展开时，部分老叶会逐渐变红并脱落。初夏前后开出细小的黄绿色花，果实成熟时呈紫黑色。','叶片互生，叶缘平整或略起伏。主脉和靠近叶基发出的一对侧脉格外明显。','翻看叶背，侧脉与主脉交会处常有小窝。轻揉新鲜落叶，可以闻到樟香。','分布于东亚，中国长江流域以南及日本等地均可见。江南城市常把它栽作行道树和庭荫树。'],
+'acer-palmatum':['槭属','鸡爪槭是落叶小乔木，树冠常向两侧舒展。园艺品种的叶色和裂片宽窄变化很大，既有常见的绿叶类型，也有生长季呈紫红色的类型。','沿枝条找成对的叶柄。掌状叶片常深裂成五至七片，裂片尖长，边缘有细锯齿。','果实由两枚带翅的小果组成，展开像一对小翅膀。仅凭秋季叶色难以确定种类。','日本中南部和朝鲜半岛东南部有自然分布。中国江南庭园及世界许多温带地区都有栽培。'],
+'osmanthus-fragrans':['木犀属','桂花的植物学名称为木犀，是常绿灌木或小乔木。细小的花在叶腋聚集成簇，花冠通常分成四裂。不同品种的花色从乳白、淡黄到橙红都有。','叶片在枝上两两相对，质地厚实。叶缘有的平滑，有的在上半部带细齿。','顺着叶柄找到它与枝条相接的地方，花簇常藏在这里。秋天靠近树冠往往先闻到香气。','中国、日本及东南亚部分地区有分布。在中国长江流域及其以南栽培广泛，苏州的庭院和公园中很常见。'],
+'rosa-chinensis':['蔷薇属','月季花是木本灌木，在适宜条件下可多次开花。它参与了许多现代月季品种的育成。城市花坛里常见的园艺杂交品种，不能仅凭花色归为这个原种。','沿着叶轴观察，一片复叶通常有三至五枚小叶，最顶端单独一枚，小叶边缘有锯齿。','叶柄基部有托叶，枝条上常有弯曲的皮刺。观察时可把枝、叶和花一起拍下。','原产中国中部和南部。月季及其园艺后代已在世界各地广泛栽培，常见于花境、庭院和道路绿带。'],
+'hydrangea-macrophylla':['绣球属','绣球是落叶灌木。枝头看似一朵大花的结构，实际是许多小花组成的花序。常见园艺类型有圆球状花序，也有中央小花密集、周围一圈大花的平顶花序。','叶片宽大，成对生长，边缘有明显锯齿，侧脉从中脉向两边伸展。','显眼的彩色部分主要是扩大的萼片。部分品种花色会随土壤条件改变，不能只凭蓝色或粉色判断品种。','东亚有分布，日本有野生种群。中国各地庭院、公园常见栽培，江南地区可在林缘和半阴花境中观察。'],
+'taraxacum-mongolicum':['蒲公英属','蒲公英是多年生草本，叶片贴近地面展开。每一朵看似完整的黄色小花，其实是许多舌状花组成的头状花序。果实成熟后，顶端的冠毛聚成白色绒球。','叶缘有深浅不同的裂口，侧裂片常向叶基方向倾斜。花葶从叶丛中抽出，顶端只有一个花序。','翻看花序背面，总苞片尖端常有小角状突起。同属植物外形相似，确认到种还需查看总苞和成熟果实。','《Flora of China》列出的可确认地区包括河北、山西、四川和西藏。江苏省林科院还列有江苏、浙江等地的记录。草地、路边和河滩常见蒲公英属植物。']
+}
+for(const [name,latin,family,habit,shape,alias,note,img] of plants){
+ const id=latin.toLowerCase().replaceAll(' ','-')
+ const [genus,intro,a,b,area]=notes[id]
+ const dir='photos/'+id
+ fs.mkdirSync(dir,{recursive:true})
+ const photos=fs.readdirSync(dir).filter(f=>/\.(jpe?g|png|webp|avif)$/i.test(f)).sort()
+ const refs=id==='taraxacum-mongolicum'?'<a href="https://www.jaf.ac.cn/index.php?s=%2FShow%2Findex%2Fcid%2F41%2Fid%2F1451.html">江苏省林业科学研究院 · 蒲公英</a>　<a href="https://www.iplant.cn/foc/pdf/Asteraceae.pdf#page=378">Flora of China · 菊科</a>':`<a href="https://plants.ces.ncsu.edu/plants/${id}/">北卡罗来纳州立大学 · Plant Toolbox</a>`
+ fs.writeFileSync(id+'.html',`<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${name} · 城市植物图鉴</title><link rel="stylesheet" href="style.css">
+<body class="profile"><header><div class="wrap"><a class="brand" href="index.html">城市植物图鉴</a><a href="index.html">← 返回名录</a></div></header>
+<main class="wrap"><aside><img alt="${name}植物示意图" src="${img}">AI 示意图 · 仅供参考</aside>
+<div><h1>${name}</h1><i lang="la">${latin}</i><p>${family}　/　${genus}　/　${habit}<br>别名　${alias}</p>
+<h2>植物学介绍</h2><p>${intro}</p><h2>识别特征</h2><ul><li>${a}</li><li>${b}</li></ul>
+<h2>分布区域</h2><p>${area}</p>
+<h2>实拍图集</h2>${photos.length?'<div class="gallery">'+photos.map((f,n)=>`<a href="${dir}/${encodeURIComponent(f)}"><img loading="lazy" src="${dir}/${encodeURIComponent(f)}" alt="${name}实拍照片 ${n+1}"></a>`).join('')+'</div>':'<p class="pending">作者尚未上传实拍照片</p>'}
+<h2>参考资料</h2><p>正文由 AI 根据以下资料整理，非原文转载。</p>${refs}<br><a href="https://www.iplant.cn/info/${encodeURIComponent(latin)}">植物智 · ${latin}</a>
+</div></main><footer>城市植物图鉴　·　<a href="index.html">浏览全部植物</a></footer></body></html>`)
+}
