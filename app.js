@@ -1,8 +1,9 @@
 'use strict'
 const $ = s => document.querySelector(s)
 const tabs = [...document.querySelectorAll('nav button')]
+$('#species-total').textContent = new Set(plants.map(p=>p[1])).size
 const key = 'urban-flora.favorites'
-let favorites = new Set(), page = 0, type = '', leaf = ''
+let favorites = new Set(), page = 0, category = '', type = '', leaf = ''
 try { favorites = new Set(JSON.parse(localStorage.getItem(key) || '[]')) } catch {}
 const heart = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21 3 12C-3 4 7 0 12 6 17 0 27 4 21 12Z"/></svg>'
 function favoriteButton(p, detail=false) {
@@ -21,15 +22,15 @@ function favoriteButton(p, detail=false) {
     try { localStorage.setItem(key,JSON.stringify([...favorites])) }
     catch { $('#notice').hidden = false }
     update()
-    if(detail || page===2) render()
+    if(detail || page===3) render()
   }
   update()
   return b
 }
-function filters(id,index,label,change){
+function filters(id,index,label,change,values=['',...new Set(plants.map(p=>p[index]))]){
   const box = $(id)
   box.replaceChildren()
-  for(const value of ['',...new Set(plants.map(p=>p[index]))]){
+  for(const value of values){
     const b = document.createElement('button')
     b.textContent = value || label
     b.onclick = () => { change(value); render() }
@@ -39,6 +40,7 @@ function filters(id,index,label,change){
 }
 filters('#types',3,'全部',v=>type=v)
 filters('#leaves',4,'全部叶形',v=>leaf=v)
+filters('#ornamental',8,'全部',v=>category=v,['赏叶植物','赏花植物','赏果植物',''])
 function show(content){
   $('article').innerHTML = content
   $('dialog').showModal()
@@ -46,7 +48,7 @@ function show(content){
 }
 function reset(index){
   page=index
-  type=leaf=$('input').value=''
+  category=type=leaf=$('input').value=''
   render()
 }
 function render(){
@@ -55,15 +57,18 @@ function render(){
     b.setAttribute('aria-pressed',page===i)
   })
   $('h2').textContent = page ? tabs[page].textContent : '植物名录'
+  $('#types').hidden = page===2
+  $('#ornamental').hidden = page!==2
+  const selected={types:type,leaves:leaf,ornamental:category}
   $('#leaves').hidden = page!==1
   for(const b of document.querySelectorAll('[data-value]')){
-    const active=b.dataset.value===(b.parentElement.id==='types'?type:leaf)
+    const active=b.dataset.value===selected[b.parentElement.id]
     b.classList.toggle('active',active)
     b.setAttribute('aria-pressed',active)
   }
-  const words = $('input').value.trim().toLowerCase().split(/\s+/)
-  const list = plants.filter(p=>(page!==2 || favorites.has(p[1])) &&
-    (!type || type===p[3]) && (!leaf || leaf===p[4]) &&
+  const words = $('input').value.trim().replaceAll('池衫','池杉').toLowerCase().split(/\s+/)
+  const list = plants.filter(p=>(page!==3 || favorites.has(p[1])) &&
+    (!category || p[8].includes(category)) && (!type || type===p[3]) && (!leaf || leaf===p[4]) &&
     words.every(w=>p.slice(0,6).join(' ').toLowerCase().includes(w)))
   const sort=$('select').selectedIndex
   if(sort) list.sort((a,b)=>a[sort===1?0:2].localeCompare(b[sort===1?0:2],'zh-CN'))
@@ -73,13 +78,13 @@ function render(){
   for(const p of list){
     const card=document.createElement('div')
     card.className='card'
-    card.innerHTML=`<a class="open" href="${p[1].toLowerCase().replaceAll(' ','-')}.html"><img alt="（）植物示意图" src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i></a>`
+    card.innerHTML=`<a class="open" href="${p[1].toLowerCase().replaceAll(' ','-')}.html"><img alt="${p[0]}（${p[1]}）植物示意图" src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i>${tagMarkup(p[8])}</a>`
     
     card.append(favoriteButton(p))
     grid.append(card)
   }
   if(!list.length){
-    const empty=page===2 && !plants.some(p=>favorites.has(p[1]))
+    const empty=page===3 && !plants.some(p=>favorites.has(p[1]))
     grid.innerHTML=`<div id="empty"><p>${empty?'点击植物卡片右上角的爱心，即可收藏。':'没有找到符合条件的植物。'}</p><button>${empty?'浏览植物图鉴':'清空筛选'}</button></div>`
     $('#empty button').onclick=()=>reset(empty?0:page)
   }
