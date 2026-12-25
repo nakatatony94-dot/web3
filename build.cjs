@@ -10,8 +10,9 @@ function metadata(title,description,url,data){
 <script type="application/ld+json">${json}</script>`
 }
 process.chdir(__dirname)
-const {plants,tagMarkup}=require('vm').runInNewContext(fs.readFileSync('plants.js','utf8')+'\n({plants,tagMarkup})')
+const {plants,tagMarkup,plantSlug}=require('vm').runInNewContext(fs.readFileSync('plants.js','utf8')+'\n({plants,tagMarkup,plantSlug})')
 const treeRefs={
+'rhododendron-simsii':'<a href="https://www.kmu.edu.cn/info/1213/9702.htm">昆明学院 · 映山红</a>',
   "koelreuteria-bipinnata": "<a href=\"https://wszwy.sustech.edu.cn/flowers-detail/i-428.html\">南方科技大学网上植物园 · 复羽叶栾树</a>",
   "melia-azedarach": "<a href=\"https://www.zzsqmc.edu.cn/yxbwg/info/1076/1762.htm\">郑州澍青医学高等专科学校医学博物馆 · 苦楝树</a>",
   "bombax-ceiba": "<a href=\"https://portal.smu.edu.cn/lnzcykpjd/info/1003/1175.htm\">南方医科大学岭南中草药科普基地 · 木棉</a>",
@@ -24,6 +25,13 @@ const treeRefs={
   "catalpa-bungei": "<a href=\"https://hbzjj.huaibei.gov.cn/group3/M00/03/88/CqETMmaY7tmAAxJLABwTjYAA6OU017.pdf#page=22\">淮北市住房和城乡建设局 · 树种图册 · 楸树</a>"
 }
 const notes={
+'camellia-japonica':["山茶属","山茶是常绿灌木或小乔木。冬末至春季，枝梢的大花从深绿色叶片间开放。单瓣花中央可见一簇金黄色雄蕊，重瓣品种的花瓣则常层层相叠。","叶片互生，厚实而有光泽。把叶缘对着亮处看，能看到一排细密的小锯齿。","区分山茶和茶梅，可以留意树下的落花。许多山茶的花瓣相连，常整朵落下，茶梅则常一瓣瓣飘落。判断时还要结合花期和叶片。","中国东部、日本和朝鲜半岛等地有分布，江南的庭园、林缘和半阴花境中常见栽培。"],
+'rhododendron-simsii':["杜鹃花属","这里收录的杜鹃又叫映山红。春天，几朵花聚在同一枝梢，由玫瑰红到鲜红、暗红都有。园林里也有许多其他杜鹃花属植物及杂交品种。","从花朵正面看，漏斗状花冠的边缘展开成五个裂片，靠上的裂片常带深红色斑点。","拨开枝端聚生的小叶，细枝和叶柄上可见贴伏的棕褐色粗毛。翻到叶背，主脉向外隆起，叶缘略向背面卷曲。","中国长江流域及其以南多地有分布。野外常生于山坡灌丛和疏林中，城市公园也常成片栽植。"],
+'lagerstroemia-indica':["紫薇属","紫薇是落叶灌木或小乔木。夏季至初秋，枝端的圆锥花序陆续开放，花色有粉、紫红和白色等。花后留下近球形的蒴果，成熟时裂开。","近看单朵花，六枚花瓣的基部细长，展开的部分有许多褶皱，形似揉过的薄绸。","冬季没有花叶时也能观察树干。老树皮常成薄片脱落，露出光滑的浅色树干，表面留有深浅相间的斑块。","亚洲多地有分布，中国中部和南部广泛栽培。江南的街道、庭院和河岸绿地常用它作为夏季观花树。"],
+'loropetalum-chinense-var-rubrum':["檵木属","红花檵木是檵木的变种，常长成枝叶稠密的灌木。春天花朵成簇开放，新叶常带紫红色，部分品种的老叶逐渐转绿。","一朵花通常有四枚细长的带状花瓣，略微扭曲。多朵花挤在一起，像从枝头垂下的一束玫红色流苏。","小叶互生，叶缘平滑，叶片基部两侧常不对称。与同样有红色嫩叶的红叶石楠相比，它的叶片更小，叶缘也没有明显锯齿。","原产中国东南部，林地和灌丛中有记录。长江流域及以南城市常将它修剪成绿篱或球形灌木。"],
+'pittosporum-tobira':["海桐花属","海桐是常绿灌木或小乔木。春末枝顶开出带香味的小白花，开久后逐渐变黄，因此一簇花中常同时出现白色和淡黄色。","叶片像一把小匙，靠近顶端处最宽，叶尖圆钝，有时略凹。叶子沿枝条互生，在枝梢挤成一圈，看上去像轮生。","秋季留意枝端的球形蒴果。果皮成熟后通常裂成三瓣，露出一团带黏性的橙红色种子。","中国和日本等地有分布，沿海地区常见。海桐耐修剪，城市道路隔离带和公园绿篱中也容易找到。"],
+'gardenia-jasminoides':["栀子属","栀子是常绿灌木。初夏开放的白花香气浓郁，临近凋谢时常转为乳黄色。园艺品种中既有单瓣花，也有花瓣层层重叠的重瓣花。","叶片多成对排列，有时三枚轮生。顺着叶柄看，两枚叶柄之间有包住枝条的托叶，叶面深绿而有光泽。","花冠下部连成细长的筒，上部向外展开。能结果的植株会结出橙黄色果实，果皮有明显纵棱，顶端常保留细长的萼片。","中国南方多地有野生分布，山坡灌丛和溪边均可见。江南庭院和花坛常有栽培。"],
+'magnolia-figo':["木兰属","含笑是常绿灌木，旧名 Michelia figo。春季，淡黄色的小花从叶腋间开放，花被片常微微向内合拢，靠近能闻到类似熟香蕉的香气。","沿枝梢找花芽，芽和嫩枝上常密生黄褐色绒毛。叶片互生，边缘平滑，质地较厚。","花被片通常有六枚，边缘有时带紫红色细线。和广玉兰相比，含笑的花小得多，常藏在叶柄旁，广玉兰的大花则开在枝顶。","原产中国东南部，南方园林中常栽在庭院、窗边和小径旁，也常用作盆栽观花植物。"],
 'ulmus-parvifolia':["榆属","榔榆是落叶乔木，温暖地区有时能保留部分叶片过冬。它的老树皮会一小片一小片地脱落，露出灰绿、浅褐和橙褐色相间的斑纹。","沿着细枝观察，小叶片左右交替排列，叶面有光泽，叶缘有细锯齿。靠近叶柄的地方，两侧常不完全对称。","区分榔榆与白榆，可以看榆钱出现的季节。白榆在春天结榆钱，榔榆到夏末秋初才开花，随后才有扁平的椭圆形翅果。","中国多地以及朝鲜半岛、日本均有分布。江南的园林、河岸和街巷中常能见到，冬季落叶后尤其适合观察树皮。"],
 'liriodendron-chinense':["鹅掌楸属","鹅掌楸是落叶乔木，树干挺直。春末至初夏，黄绿色的花朵直立在枝头，像一只只小杯子，藏在同色的叶丛里。秋季叶片逐渐转为金黄。","把叶柄朝下，叶片顶端像被平平剪去一截，中间常略有凹口，两侧伸出的裂片像衣袖，这就是马褂木名字的由来。","花后许多带翅的小果围着中轴聚成细长的锥形。与楸树相比，鹅掌楸没有长条下垂的蒴果，两者的叶形也明显不同。","原产中国中部、南部及越南北部。野外多见于山地林中，城市公园和道路两侧也有栽培。"],
 'hibiscus-mutabilis':["木槿属","木芙蓉是落叶灌木或小乔木，常在夏末至秋季开花。有些品种清晨初开时接近白色，随后逐渐转粉，到傍晚颜色更深。","叶片宽大，常分成三至七个裂片。几条粗叶脉从叶柄顶端向外伸展，叶缘有齿，翻看叶背可见细密绒毛。","单瓣花中央有一根突出的雄蕊柱。和木槿比较，木芙蓉的叶片通常更宽大，叶背绒毛更显眼。水中生长的荷花也叫芙蓉，木芙蓉则长在木质枝条上。","原产中国，中南部、东南部及台湾等地有分布。江南庭院、公园和池岸常有栽培。"],
@@ -69,7 +77,7 @@ const notes={
 }
 for(const [name,latin,family,habit,shape,alias,note,img,tags] of plants){
  const tagHTML=tagMarkup(tags)
- const id=latin.toLowerCase().replaceAll(' ','-')
+ const id=plantSlug(latin)
  const [genus,intro,a,b,area]=notes[id]
  const url=base+id
  entries.push({'@type':'ListItem',position:entries.length+1,name,url})
@@ -77,7 +85,7 @@ for(const [name,latin,family,habit,shape,alias,note,img,tags] of plants){
  const head=metadata(`${name}（${latin}）识别特征与分布｜城市植物图鉴`,
   `${name}（${latin}），${family}${genus}，别名${alias.replaceAll(' ','、')}。${a}${area.split('。')[0]}。`,url,{
    '@type':'WebPage',isPartOf:{'@type':'WebSite',name:'城市植物图鉴',url:base},
-   mainEntity:{'@type':'Taxon',name:latin,alternateName:[name,...alias.split(' ')],taxonRank:'species',image:base+img}
+   mainEntity:{'@type':'Taxon',name:latin,alternateName:[name,...alias.split(' ')],taxonRank:latin.includes(' var. ')?'variety':'species',image:base+img}
   })
  const dir='photos/'+id
  fs.mkdirSync(dir,{recursive:true})
