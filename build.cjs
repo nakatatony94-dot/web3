@@ -12,6 +12,9 @@ function metadata(title,description,url,data){
 process.chdir(__dirname)
 const {plants,tagMarkup,plantSlug}=require('vm').runInNewContext(fs.readFileSync('plants.js','utf8')+'\n({plants,tagMarkup,plantSlug})')
 const treeRefs={
+  "magnolia-liliiflora": "<a href=\"https://www.kmu.edu.cn/info/1213/9391.htm\">昆明学院 · 紫玉兰</a><br><a href=\"https://www.htu.edu.cn/bhy/2011/0526/c5591a64604/page.htm\">河南师范大学 · 辛夷</a>",
+  "fatsia-japonica": "<a href=\"https://www.kmu.edu.cn/info/1213/9684.htm\">昆明学院 · 八角金盘</a><br><a href=\"https://plants.ces.ncsu.edu/plants/fatsia-japonica/\">北卡罗来纳州立大学 · 八角金盘</a>",
+  "elaeocarpus-decipiens": "<a href=\"https://ylyy.whit.edu.cn/info/1032/1339.htm\">芜湖职业技术大学 · 杜英</a><br><a href=\"https://plantsci.hunau.edu.cn/syjx_0/xyzw/bzzw/201705/t20170510_212203.html\">湖南农业大学 · 杜英</a>",
 'rhododendron-simsii':'<a href="https://www.kmu.edu.cn/info/1213/9702.htm">昆明学院 · 映山红</a>',
   "koelreuteria-bipinnata": "<a href=\"https://wszwy.sustech.edu.cn/flowers-detail/i-428.html\">南方科技大学网上植物园 · 复羽叶栾树</a>",
   "melia-azedarach": "<a href=\"https://www.zzsqmc.edu.cn/yxbwg/info/1076/1762.htm\">郑州澍青医学高等专科学校医学博物馆 · 苦楝树</a>",
@@ -25,6 +28,9 @@ const treeRefs={
   "catalpa-bungei": "<a href=\"https://hbzjj.huaibei.gov.cn/group3/M00/03/88/CqETMmaY7tmAAxJLABwTjYAA6OU017.pdf#page=22\">淮北市住房和城乡建设局 · 树种图册 · 楸树</a>"
 }
 const notes={
+'magnolia-liliiflora':["木兰属","紫玉兰是落叶灌木，常从基部抽出数根枝干。春天，直立的花朵从带绢毛的花芽中展开，外侧紫红，内侧浅白。本图鉴将辛夷作为紫玉兰的别名收录。","从侧面看半开的花，轮廓像一只细长的瓶子。花基部有三片较短的紫绿色外轮花被片，里面的花被片明显更长、更厚。","与白玉兰比较时，除了花色，还可以看株形。紫玉兰常呈多干丛生状，白玉兰则常长成有明显主干的高大乔木。","福建、湖北、四川和云南西北部等地有分布，野外可见于山坡林缘。城市中常栽在庭院和公园里。"],
+'fatsia-japonica':["八角金盘属","八角金盘是常绿灌木，长叶柄把宽大的叶片托在枝条四周。秋冬时节，叶丛上方会伸出分枝的花序，乳白色的小花聚成许多小球，果实成熟后转为黑色。","叶面深绿有光泽，叶片常分成七至九个裂片，不一定正好八个。沿裂片边缘可以看到稀疏的粗锯齿。","和七叶树比较时，顺着裂片向叶柄方向看。八角金盘的裂片在基部仍有叶肉相连，七叶树的每一枚小叶则彼此分开。","原产日本南部等地。中国长江流域及以南多地引种，城市里常在树荫下、建筑北侧和庭院的半阴处栽植。"],
+'elaeocarpus-decipiens':["杜英属","杜英是常绿乔木。换叶时，一些老叶在脱落前转为红色，散在绿色树冠里。初夏，细枝的叶腋间伸出一串串小白花，秋季可见椭球形核果。","叶片互生，质地略厚，叶缘有细钝齿。不少叶片在靠近顶端处较宽，向叶柄方向逐渐收窄。","捡一朵新落下的小花，看看五枚花瓣的末端。每枚花瓣的边缘都分裂成许多细条，像一小排流苏。","中国长江以南的亚热带地区广有栽培，适合温暖湿润的环境。城市中常见于道路绿带、校园和公园。"],
 'camellia-japonica':["山茶属","山茶是常绿灌木或小乔木。冬末至春季，枝梢的大花从深绿色叶片间开放。单瓣花中央可见一簇金黄色雄蕊，重瓣品种的花瓣则常层层相叠。","叶片互生，厚实而有光泽。把叶缘对着亮处看，能看到一排细密的小锯齿。","区分山茶和茶梅，可以留意树下的落花。许多山茶的花瓣相连，常整朵落下，茶梅则常一瓣瓣飘落。判断时还要结合花期和叶片。","中国东部、日本和朝鲜半岛等地有分布，江南的庭园、林缘和半阴花境中常见栽培。"],
 'rhododendron-simsii':["杜鹃花属","这里收录的杜鹃又叫映山红。春天，几朵花聚在同一枝梢，由玫瑰红到鲜红、暗红都有。园林里也有许多其他杜鹃花属植物及杂交品种。","从花朵正面看，漏斗状花冠的边缘展开成五个裂片，靠上的裂片常带深红色斑点。","拨开枝端聚生的小叶，细枝和叶柄上可见贴伏的棕褐色粗毛。翻到叶背，主脉向外隆起，叶缘略向背面卷曲。","中国长江流域及其以南多地有分布。野外常生于山坡灌丛和疏林中，城市公园也常成片栽植。"],
 'lagerstroemia-indica':["紫薇属","紫薇是落叶灌木或小乔木。夏季至初秋，枝端的圆锥花序陆续开放，花色有粉、紫红和白色等。花后留下近球形的蒴果，成熟时裂开。","近看单朵花，六枚花瓣的基部细长，展开的部分有许多褶皱，形似揉过的薄绸。","冬季没有花叶时也能观察树干。老树皮常成薄片脱落，露出光滑的浅色树干，表面留有深浅相间的斑块。","亚洲多地有分布，中国中部和南部广泛栽培。江南的街道、庭院和河岸绿地常用它作为夏季观花树。"],
