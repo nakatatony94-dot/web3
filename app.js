@@ -1,7 +1,9 @@
 'use strict'
 const $ = s => document.querySelector(s)
 const tabs = [...document.querySelectorAll('nav button')]
-$('#species-total').textContent = new Set(plants.map(p=>p[1])).size
+const countSpecies = entries => new Set(entries.map(p=>p[1])).size
+$('#species-total').textContent = countSpecies(plants.filter(p=>p[3]!=='地衣'))
+$('#lichen-total').textContent = countSpecies(plants.filter(p=>p[3]==='地衣'))
 const key = 'urban-flora.favorites'
 let favorites = new Set(), page = 0, category = '', type = '', leaf = ''
 try { favorites = new Set(JSON.parse(localStorage.getItem(key) || '[]')) } catch {}
@@ -78,7 +80,7 @@ function render(){
   for(const p of list){
     const card=document.createElement('div')
     card.className='card'
-    card.innerHTML=`<a class="open" href="${plantSlug(p[1])}.html"><img alt="${p[0]}（${p[1]}）植物示意图" src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i>${tagMarkup(p[8])}</a>`
+    card.innerHTML=`<a class="open" href="${plantSlug(p[1])}.html"><img alt="${p[0]}（${p[1]}）示意图" src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i>${tagMarkup(p[8])}</a>`
     
     card.append(favoriteButton(p))
     grid.append(card)
