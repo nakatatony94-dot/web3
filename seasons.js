@@ -196,4 +196,7 @@ const viewingCalendar = {
   "Zinnia elegans": {"花":"6-10"}, // 百日草
   "Tagetes erecta": {"花":"6-10"}, // 万寿菊
   "Hibiscus syriacus": {"花":"6-9"}, // 木槿
+  "Muhlenbergia capillaris": {"花":"9-11"}, // 粉黛乱子草
+  "Dianthus chinensis": {"花":"4-6"}, // 石竹
+  "Verbena × hybrida": {"花":"6-9"}, // 美女樱
 }
