@@ -185,4 +185,9 @@ const viewingCalendar = {
   "Syringa oblata": {"花":"4-5"}, // 丁香
   "Cymbidium faberi": {"叶":"1-12","花":"3-5"}, // 蕙兰
   "Ficus microcarpa": {"叶":"1-12"}, // 小叶榕
+  "Camellia sasanqua": {"花":"10-12","叶":"1-12"}, // 茶梅
+  "Ruellia simplex": {"花":"6-10"}, // 翠芦莉
+  "Ligustrum × vicaryi": {"叶":"4-10","花":"5-6"}, // 金叶女贞
+  "Salvia leucantha": {"花":"9-11"}, // 墨西哥鼠尾草
+  "Nassella tenuissima": {"花":"5-7","叶":"4-10"}, // 细叶针茅
 }
