@@ -1,0 +1,105 @@
+'use strict'
+const $=s=>document.querySelector(s)
+const cards=Array.from(document.querySelectorAll('.card'))
+const tabs=Array.from(document.querySelectorAll('nav button'))
+const key='urban-flora.favorites'
+const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date())
+const month=Number(date.slice(5,7))
+let saved=new Set(),page=0,type='',leaf='',feature='',period=String(month)
+try{saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{}
+const seasons={Spring:[3,4,5],Summer:[6,7,8],Autumn:[9,10,11],Winter:[12,1,2]}
+const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
+function active(c,m,tag=''){
+  return Array.from(c.querySelectorAll('.tags span')).some(t=>{
+    const range=viewingCalendar[c.dataset.latin]?.[t.dataset.tag[1]]
+    return (!tag||tag===t.textContent)&&range?.split(',').some(part=>{
+      const [a,b=a]=part.split('-').map(Number)
+      return a<=b?m>=a&&m<=b:m>=a||m<=b
+    })
+  })
+}
+function filters(selector,items,change){
+  for(const item of items){
+    const b=document.createElement('button')
+    b.textContent=item
+    b.onclick=()=>{change(item.startsWith('All ')?'':item);render()}
+    $(selector).append(b)
+  }
+}
+filters('#types',['All types',...new Set(cards.map(c=>c.dataset.type))],v=>type=v)
+filters('#leaves',['All leaves',...new Set(cards.map(c=>c.dataset.leaf))],v=>leaf=v)
+filters('#ornamental',['All features','Foliage','Flowers','Fruit'],v=>feature=v)
+filters('#seasons',Object.keys(seasons),v=>period=v)
+filters('#months',months,v=>period=String(months.indexOf(v)+1))
+for(const card of cards){
+  const b=document.createElement('button')
+  b.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21 3 12C-3 4 7 0 12 6 17 0 27 4 21 12Z"/></svg>'
+  b.onclick=()=>{
+    const id=card.dataset.latin
+    if(saved.has(id))saved.delete(id)
+    else saved.add(id)
+    try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{}
+    render()
+  }
+  b.className='save'
+  card.append(b)
+}
+function reset(i){
+  page=i
+  $('input').value=type=leaf=feature=''
+  period=String(month)
+  render()
+}
+function render(){
+  const q=$('input').value.trim().toLowerCase()
+  $('#daily').hidden=!!(page||q||type)
+  $('.row h2').textContent=['Plant guide','Identify','Features','Seasons','Favorites'][page]
+  tabs.forEach((b,i)=>{b.classList.toggle('on',page===i);b.setAttribute('aria-pressed',page===i)})
+  $('#types').hidden=page===2||page===3
+  $('#leaves').hidden=page!==1
+  $('#calendar').hidden=page!==3
+  $('#ornamental').hidden=page!==2&&page!==3
+  for(const [id,value] of Object.entries({types:type,leaves:leaf,ornamental:feature,seasons:period,months:months[Number(period)-1]})){
+    for(const b of $('#'+id).children){
+      const on=(b.textContent===value||(!value&&b.textContent.startsWith('All ')))
+      b.classList.toggle('active',on)
+      b.setAttribute('aria-pressed',on)
+    }
+  }
+  let count=0
+  const sort=$('select').selectedIndex
+  const list=cards.slice()
+  if(sort)list.sort((a,b)=>(sort===1?a.querySelector('img').alt:a.dataset.family).localeCompare(sort===1?b.querySelector('img').alt:b.dataset.family))
+  for(const c of list){
+    const d=c.dataset,on=saved.has(d.latin),b=c.querySelector('.save')
+    b.classList.toggle('saved',on)
+    b.setAttribute('aria-label',(on?'Remove from favorites: ':'Save: ')+d.latin)
+    b.setAttribute('aria-pressed',on)
+    const text=(Object.values(d).join(' ')+' '+c.textContent).toLowerCase()
+    const ms=seasons[period]||[Number(period)]
+    c.hidden=!!((page===4&&!on)||(type&&type!==d.type)||(leaf&&leaf!==d.leaf)||
+       (feature&&!c.querySelector('.tags').textContent.includes(feature))||
+       (page===3&&!ms.some(m=>active(c,m,feature)))||!q.split(/\s+/).every(w=>text.includes(w)))
+    for(const t of c.querySelectorAll('.tags span'))t.hidden=page===3&&!ms.some(m=>active(c,m,t.textContent))
+    if(!c.hidden)count++
+    $('#grid').append(c)
+  }
+  $('#count').textContent=count+(count===1?' plant':' plants')
+  $('#empty').hidden=!!count
+}
+const pool=cards.filter(c=>active(c,month))
+const choices=pool.length?pool:cards
+const pick=choices[Math.floor(Date.parse(date)/86400000)%choices.length]
+$('.daily-art').href=pick.querySelector('a').href
+$('.daily-art').append(pick.querySelector('img').cloneNode())
+$('.daily-copy').append(pick.querySelector('template').content.cloneNode(true))
+$('#daily time').dateTime=date
+$('#daily time').textContent=months[month-1]+' '+Number(date.slice(-2))
+tabs.forEach((b,i)=>b.onclick=()=>reset(i))
+$('input').oninput=$('select').onchange=render
+$('form').onsubmit=e=>{e.preventDefault();render();$('.row').scrollIntoView()}
+$('#empty button').onclick=()=>reset(0)
+$('#about').onclick=()=>$('dialog').showModal()
+$('#close').onclick=()=>$('dialog').close()
+window.addEventListener('pageshow',()=>{try{saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{}render()})
+render()

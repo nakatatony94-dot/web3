@@ -89,7 +89,7 @@ function render(){
     b.classList.toggle('on',page===i)
     b.setAttribute('aria-pressed',page===i)
   })
-  $('h2').textContent = page ? tabs[page].textContent : '植物名录'
+  $('.row h2').textContent = page ? tabs[page].textContent : '植物名录'
   $('#types').hidden = page===2 || page===SEASON
   $('#calendar').hidden = page!==SEASON
   $('#ornamental').hidden = page!==2 && page!==SEASON
@@ -101,6 +101,7 @@ function render(){
     b.setAttribute('aria-pressed',active)
   }
   const words = $('input').value.trim().replaceAll('池衫','池杉').toLowerCase().split(/\s+/)
+  $('#daily').hidden = !!(page || type || $('input').value.trim() || !dailyId)
   const list = plants.filter(p=>(page!==FAVORITES || favorites.has(p[1])) &&
     (category ? visibleTags(p).includes(category) : visibleTags(p).length>0) && (!type || type===p[3]) && (!leaf || leaf===p[4]) &&
     words.every(w=>p.slice(0,6).join(' ').toLowerCase().includes(w)))
@@ -131,5 +132,54 @@ $('#about').onclick=()=>show('<h2 id="title">关于城市植物图鉴</h2><p>从
 $('#close').onclick=()=>$('dialog').close()
 $('dialog').onclick=e=>{if(e.target===$('dialog') && !e.target.matches(':hover')) e.target.close()}
 $('main').insertAdjacentHTML('afterbegin','<p hidden id="notice" role="status">浏览器未允许本地保存，收藏仅在本次打开期间有效。</p>')
+let dailyId = ''
+async function dailyPick(){
+  const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date())
+  const month = Number(today.slice(5,7))
+  const pool = plants.filter(p=>p[3]!=='地衣' && p[8].some(t=>{
+    const span = viewingCalendar[p[1]]?.[t[1]]
+    return span && inWindow(span,month)
+  }))
+  if(!pool.length) return
+  const p = pool[Math.floor(Date.parse(today)/86400000) % pool.length]
+  const id = plantSlug(p[1])
+  const date = $('#daily time')
+  date.dateTime = today
+  date.textContent = month+' 月 '+Number(today.slice(-2))+' 日'
+  if(dailyId===id) return
+  dailyId=id
+  const art=$('.daily-art'), copy=$('.daily-copy')
+  art.href=id+'.html'
+  art.firstElementChild.src=p[7]
+  art.firstElementChild.alt=p[0]+'水彩示意图'
+  copy.innerHTML='<h3>'+p[0]+'</h3><i>'+p[1]+'</i><p>'+p[6]+'</p>'
+  const link=document.createElement('a')
+  link.className='daily-link'
+  link.href=art.href
+  link.textContent='查看完整条目 →'
+  copy.append(link)
+  try {
+    let details
+    if(location.protocol==='file:'){
+      const script=document.createElement('script')
+      script.src='daily-local.js'
+      if(!window.dailyLocal) await new Promise((resolve,reject)=>{
+        script.onload=resolve
+        script.onerror=reject
+        document.head.append(script)
+      })
+      details=window.dailyLocal[id]
+    }else{
+      const response=await fetch(art.href)
+      if(!response.ok) return
+      const html=await response.text()
+      details=html.match(/<div><h1>([\s\S]*?)<h2>实拍图集<\/h2>/)?.[1]
+    }
+    if(!details || dailyId!==id || /<img|<script|实拍图集/i.test(details)) return
+    copy.innerHTML='<h3>'+details.replace('</h1>','</h3>').replaceAll('<h2>','<h4>').replaceAll('</h2>','</h4>')
+    copy.append(link)
+  } catch { /* Keep the catalog summary if the detail page is unavailable. */ }
+}
+dailyPick()
+setInterval(dailyPick,60000)
 render()
-

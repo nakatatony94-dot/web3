@@ -12,25 +12,32 @@ function update() {
   let count = 0
   const dirs = fs.readdirSync('photos', { withFileTypes: true }).filter(d => d.isDirectory())
   for (const { name: id } of dirs) {
-    const file = id + '.html'
-    if (id.toLowerCase() === 'index' || !fs.lstatSync(file).isFile()) throw Error(file)
-    const html = fs.readFileSync(file, 'utf8')
-    const name = html.match(/<h1>([^<]+)<\/h1>/)?.[1]
-    const parts = html.split(heading)
-    if (!name || parts.length !== 2 || html.includes('\uFFFD')) throw Error(file + ' 页面结构或编码异常')
-    const tail = parts[1].trimStart()
-    const old = tail.startsWith(empty) ? empty : tail.match(gallery)?.[0]
-    if (!old) throw Error(file + ' 含自定义图集，请先检查')
     const dir = path.join('photos', id)
     const images = fs.readdirSync(dir, { withFileTypes: true })
       .filter(f => f.isFile() && !f.name.startsWith('.') && /\.(jpe?g|png|webp|avif)$/i.test(f.name))
       .map(f => f.name).sort(order.compare)
     count += images.length
+    plan(id,images,false)
+    if(fs.existsSync(path.join('en',id+'.html'))) plan(id,images,true)
+  }
+
+  function plan(id,images,english) {
+    const file = path.join(english ? 'en' : '.', id + '.html')
+    const marker = english ? '<h2>Field photographs</h2>' : heading
+    const placeholder = english ? '<p class="pending">No field photographs yet.</p>' : empty
+    if (id.toLowerCase() === 'index' || !fs.lstatSync(file).isFile()) throw Error(file)
+    const html = fs.readFileSync(file, 'utf8')
+    const name = html.match(/<h1>([^<]+)</)?.[1].trim()
+    const parts = html.split(marker)
+    if (!name || parts.length !== 2 || html.includes('\uFFFD')) throw Error(file + ' 页面结构或编码异常')
+    const tail = parts[1].trimStart()
+    const old = tail.startsWith(placeholder) ? placeholder : tail.match(gallery)?.[0]
+    if (!old) throw Error(file + ' 含自定义图集，请先检查')
     const next = images.length ? '<div class="gallery">' + images.map((f, i) => {
-      const url = 'photos/' + encodeURIComponent(id) + '/' + encodeURIComponent(f)
+      const url = (english ? '../photos/' : 'photos/') + encodeURIComponent(id) + '/' + encodeURIComponent(f)
       return '<a href="' + url + '"><img loading="lazy" src="' + url + '" alt="' +
-        name.replaceAll('"', '&quot;') + '实拍照片 ' + (i + 1) + '"></a>'
-    }).join('') + '</div>' : empty
+        name.replaceAll('"', '&quot;') + (english ? ' photograph ' : '实拍照片 ') + (i + 1) + '"></a>'
+    }).join('') + '</div>' : placeholder
     if (next !== old) {
       const start = html.length - tail.length
       changes.push({ file, name, size: images.length, data: html.slice(0, start) + next + tail.slice(old.length) })

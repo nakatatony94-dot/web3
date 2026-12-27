@@ -149,3 +149,79 @@ body:has(dialog[open]){overflow:hidden}
  .hero form{padding-left:4px}
  .search-field span,.search-field small{font-size:11px}
 }
+
+/* Daily botanical profile */
+#daily{margin:34px 0 42px}
+.daily-heading{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.daily-heading:before{content:"";width:4px;height:25px;background:#436a45;border-radius:4px}
+.daily-heading:after{content:"";flex:1;border-bottom:1px solid #dadfd1}
+.daily-heading time{order:1;color:#58725a;font-size:14px}
+.daily-layout{display:grid;grid-template-columns:38% minmax(0,1fr);align-items:center;background:#fffef9;border:1px solid #dfe3d5;border-radius:18px;overflow:hidden}
+.daily-art{display:grid;align-self:stretch;align-items:center;background:#f8f1df}
+.daily-art img{width:100%;display:block}
+.daily-copy{padding:26px clamp(20px,3vw,44px);font-size:15px;line-height:1.7;color:#35483a}
+.daily-copy h3{display:inline;font-size:32px;color:#204e36}
+.daily-copy i{display:inline-block;margin:0 0 0 12px;font-size:18px}
+.daily-copy .tags{display:inline-flex;margin:0 0 0 12px}
+.daily-copy p,.daily-copy ul{margin:4px 0}
+.daily-copy ul{padding-left:1.25em}
+.daily-copy li::marker{color:#739465}
+.daily-copy h4{font-size:16px;color:#24563d;margin:14px 0 4px}
+.daily-copy .viewing-times div{padding:7px 10px;font-size:14px}
+.daily-copy .viewing-note{font-size:12px;color:#687361}
+.daily-copy a{color:#28593f;text-underline-offset:4px}
+.daily-link{display:inline-block;margin-top:13px;font-weight:600}
+@media(max-width:760px){
+ #daily{margin:22px 0 30px}
+ .daily-heading{gap:12px;margin-bottom:12px}
+ .daily-layout{grid-template-columns:1fr}
+ .daily-art img{max-height:360px;object-fit:contain}
+ .daily-copy{padding:16px}
+ .daily-copy h3{font-size:26px}
+ .daily-copy i{font-size:16px}
+ .daily-copy .tags{display:flex;margin:5px 0}
+}
+
+.language{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-size:14px;color:#245538}
+.language a,.profile .language a{color:inherit;text-decoration:none}
+.language a:hover{text-decoration:underline}
+.language b{background:#e3ebdb;padding:4px 7px;border-radius:6px}
+.english{font-family:Arial,sans-serif}
+.english .hero p{max-width:460px;letter-spacing:0;line-height:1.5}
+.english .hero h1 span{font:normal .43em/1.4 "Songti SC",serif}
+.english .scope{font-size:14px;line-height:1.5;margin:-4px 0 18px}
+.english a{color:#28593f}
+.english h3,.english h2,.english h1{letter-spacing:0}
+.english .card h3{font-size:21px}
+.english [lang="zh-CN"]:is(h3 span,h1 small){font:normal 15px "Microsoft YaHei",sans-serif;color:#55715d;white-space:nowrap}
+.english.profile h1{font-size:clamp(32px,4vw,54px)}
+.english.profile .wrap{overflow-wrap:anywhere}
+.english .row{flex-wrap:wrap}
+.english [hidden]{display:none!important}
+@media(max-width:1080px){
+ header .wrap{flex-wrap:wrap;height:auto;min-height:60px}
+ header nav{order:3;width:100%;height:46px;justify-content:space-between;margin:0}
+ header nav .on:after{bottom:3px}
+}
+@media(max-width:680px){
+ .language{font-size:12px;gap:5px}
+ .brand{font-size:17px}
+ .brand svg{width:26px}
+ .english nav{font-size:clamp(11px,3.25vw,14px)}
+ .english .row{gap:6px}
+ .english .row h2{font-size:20px}
+ .english .row select{padding:4px;font-size:12px}
+ .english .card h3{font-size:18px}
+ .english .card h3 span{display:block;margin-top:4px}
+ .english #ornamental:not([hidden]){grid-template-columns:repeat(2,1fr)}
+ .english #seasons button{padding:4px;font-size:13px}
+ .english .hero p{max-width:270px}
+ .english .hero input{font-size:12px;padding:0 5px}
+ .english #count{font-size:12px}
+ .profile header .wrap{font-size:13px}
+}
+@media(max-width:370px){
+ header .brand{font-size:15px;gap:3px}
+ #about{font-size:12px}
+ .profile header .brand svg{display:none}
+}
