@@ -6,12 +6,22 @@ const save = (file,text) => {
 }
 const {plants,plantSlug}=require('node:vm').runInNewContext(read('plants.js')+';({plants,plantSlug})')
 const root='https://cityflora.org/'
-const names={'乔木':'Tree','灌木':'Shrub','草本':'Herb','赏花植物':'Flowers','赏叶植物':'Foliage','赏果植物':'Fruit'}
+const names={'藤本':'Climber','地衣':'Lichen','地衣体观赏':'Thallus','乔木':'Tree','灌木':'Shrub','草本':'Herb','赏花植物':'Flowers','赏叶植物':'Foliage','赏果植物':'Fruit'}
 const labels=['Flowers','Foliage','Fruit']
-const profiles=Object.entries(require('./plants-en.js')).map(([latin,en])=>{
-  const [zh,,,type,,aliases,,img,tags]=plants.find(p=>p[1]===latin)
+const translations=require('./plants-en.js')
+for(const [,latin] of plants){
+  const p=translations[latin]
+  if(!p?.name || !p.family || !p.leaf || !p.intro || !p.area || !p.alias ||
+     !p.features?.length || p.viewing?.length!==(p.leaf==='No true leaves'?1:3)){
+    throw Error('Missing English profile data for '+latin)
+  }
+}
+const profiles=plants.map(([zh,latin,,type,,aliases,,img,tags])=>{
+  const en=translations[latin]
   return {...en,latin,zh,type:names[type],aliases,img,tags,id:plantSlug(latin)}
 })
+const lichens=profiles.filter(p=>p.type==='Lichen').length
+const countLabel=(profiles.length-lichens)+' plants and '+lichens+' '+(lichens===1?'lichen':'lichens')
 const lang=(en,id)=>'<span class="language">'+(en?
   '<a lang="zh-CN" href="../'+id+'.html">中文</a> <b>EN</b>':
   '<b>中文</b> <a lang="en" href="en/'+id+'.html">EN</a>')+'</span>'
@@ -37,6 +47,25 @@ ${slug?'<a href="index.html">← Guide</a>':'<nav>'+['Guide','Identify','Feature
 ${lang(true,id)}</div></header>`
 }
 const tags=p=>'<span class="tags">'+p.tags.map(t=>'<span data-tag="'+t+'">'+names[t]+'</span>').join('')+'</span>'
+function viewingNote(id){
+  const note=read(id+'.html').match(/class="viewing-note">(.*?)<\/p>/)?.[1]
+  if(!note)return ''
+  const regions=[
+    ['华南','Warm southern China. Outdoor timing is unreliable in the Yangtze basin.'],
+    ['西北','Desert poplar forests in northwestern China.'],
+    ['地中海','Mediterranean conditions. Cone maturity varies by site.'],
+    ['按长江流域越冬','Container plants overwintered under protection in the Yangtze basin. Indoor plants may not fruit.'],
+    ['花期参考日本','Flowering times in Japan. Local plantings may differ.'],
+    ['按长江流域温暖','Warm indoor or greenhouse conditions. Light and temperature affect flowering.'],
+    ['月份为北美','Typical seasons in the native North American range. Timing varies with altitude and tree age.'],
+    ['花果期参考莫','Native Mojave Desert conditions. Greenhouse plants may not flower.'],
+    ['月份参考巴西','Native Brazilian range. Flowering and fruiting vary in greenhouses.'],
+    ['长江流域以观叶为主。','Grown mainly for foliage in the Yangtze basin. In warm cities such as Shenzhen, figs can appear year-round.'],
+    ['长江流域以观叶为主，','Cold winters in the Yangtze basin may prevent flowering and fruiting.']
+  ]
+  const message=regions.find(([prefix])=>note.startsWith(prefix))?.[1] || 'Typical viewing times in the Yangtze basin. Weather, elevation and cultivar can shift these dates.'
+  return '<p class="viewing-note">'+message+'</p>'
+}
 const foot='<footer>City Flora · <a href="index.html">English guide</a> · <a lang="zh-CN" href="../index.html?lang=zh">完整中文图鉴</a></footer></body></html>'
 fs.mkdirSync('en',{recursive:true})
 let cards=''
@@ -49,22 +78,24 @@ for(const p of profiles){
     const url='../photos/'+id+'/'+encodeURIComponent(f)
     return '<a href="'+url+'"><img loading="lazy" src="'+url+'" alt="'+name+' photograph '+(i+1)+'"></a>'
   }).join('')
-  const times='<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(i===2&&id==='ginkgo-biloba'?'Seeds':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
-  const body=`<i lang="la">${latin}</i>${tags(p)}<p>${p.family} · ${latin.split(' ')[0]} · ${p.type}<br>Also known as ${p.alias.toLowerCase()}</p>
-<h2>Botanical description</h2><p>${p.intro}</p>
+  const lichen=p.type==='Lichen'
+  const conifer=['Pinaceae','Cupressaceae'].includes(p.family)
+  const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
+  const body=`<i lang="la">${latin}</i>${tags(p)}<p>${p.family} · ${latin.split(' ')[0]} · ${p.type}<br>Other name · ${p.alias}</p>
+<h2>${lichen?'Lichen biology':'Botanical description'}</h2><p>${p.intro}</p>
 <h2>How to identify it</h2><ul>${p.features.map(f=>'<li>'+f+'</li>').join('')}</ul>
-<h2>When to look</h2>${times}<p class="viewing-note">Typical times in the Yangtze basin. Local weather and cultivars can shift these dates.</p>
+<h2>When to look</h2>${times}${viewingNote(id)}
 <h2>Distribution and habitat</h2><p>${p.area}</p>`
   save('en/'+id+'.html',head+`<main class="wrap"><aside><img src="../${img}" alt="${name} illustration">AI illustration for reference</aside>
 <div><h1>${name} <small lang="zh-CN">${zh}</small></h1>${body}
 <h2>Field photographs</h2>${gallery?'<div class="gallery">'+gallery+'</div>':'<p class="pending">No field photographs yet.</p>'}
 <h2>References</h2>${refs}</div></main>`+foot)
-  cards+=`<div class="card" data-latin="${latin}" data-search="${p.alias} ${p.aliases}" data-family="${p.family}" data-type="${p.type}" data-leaf="${p.leaf}"><a class="open" href="${id}.html"><img src="../${img}" alt="${name}"><h3><small>${p.type}</small>${name} <span lang="zh-CN">${zh}</span></h3><i>${latin}</i>${tags(p)}</a><template><h3>${name} <span lang="zh-CN">${zh}</span></h3>${body.replaceAll('<h2>','<h4>').replaceAll('</h2>','</h4>')}<a class="daily-link" href="${id}.html">Full profile →</a></template></div>\n`
+  cards+=`<div class="card" data-latin="${latin}" data-search="${p.alias} ${p.aliases}" data-family="${p.family}" data-type="${p.type}" data-leaf="${p.leaf}"><a class="open" href="${id}.html"><img loading="lazy" src="../${img}" alt="${name}"><h3><small>${p.type}</small>${name} <span lang="zh-CN">${zh}</span></h3><i>${latin}</i>${tags(p)}</a><template><h3>${name} <span lang="zh-CN">${zh}</span></h3>${body.replaceAll('<h2>','<h4>').replaceAll('</h2>','</h4>')}<a class="daily-link" href="${id}.html">Full profile →</a></template></div>\n`
 }
 const home=header('index','City Flora | An illustrated guide to urban plants','Identify plants in city gardens and streets by their leaves, flowers and fruit. Explore the seasons of the Yangtze basin.',{'@type':'ItemList',numberOfItems:profiles.length,itemListElement:profiles.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.name,url:root+'en/'+p.id}))})
 save('en/index.html',home+`
 <section class="hero"><div class="wrap">
-<div class="collection-total"><strong>${profiles.length}</strong> English profiles</div>
+<div class="collection-total"><strong>${profiles.length-lichens}</strong> plants · <strong>${lichens}</strong> lichen</div>
 <h1>City Flora <span lang="zh-CN">城市植物图鉴</span></h1>
 <p>Discover the plants along city streets and garden paths.</p>
 <form role="search"><input type="search" aria-label="Search plants" placeholder="English, Chinese or scientific name"><button>Search</button></form>
@@ -72,10 +103,10 @@ save('en/index.html',home+`
 <main class="wrap">
 <div id="daily" hidden><div class="daily-heading"><h2>Plant of the Day</h2><time></time></div><div class="daily-layout"><a class="daily-art"></a><div class="daily-copy"></div></div></div>
 <div class="row"><h2>Plant guide</h2><span id="count" aria-live="polite"></span><select aria-label="Sort"><option>Default</option><option>Name</option><option>Family</option></select></div>
-<p class="scope">Showing the English collection. <a href="../index.html?lang=zh">Browse all ${plants.length} entries in Chinese →</a></p>
+<p class="scope"><a href="../index.html?lang=zh">Browse all ${plants.length} entries in Chinese →</a></p>
 <div id="types"></div><div id="leaves"></div><div id="calendar" hidden><div id="seasons"></div><div id="months"></div><p>Seasonal guide for the Yangtze basin.</p></div><div id="ornamental"></div>
 <div id="grid">${cards}</div><div id="empty" hidden><p>No matching English profiles.</p><button>Show all plants</button></div></main>
-<dialog aria-labelledby="title"><button id="close" aria-label="Close">×</button><article><h2 id="title">About City Flora</h2><p>Explore urban plants through botanical illustrations and field notes. The English edition starts with five profiles. Illustrations are AI-generated and intended as a guide.</p><p>Favorites are shared with the Chinese guide in this browser.</p></article></dialog>
+<dialog aria-labelledby="title"><button id="close" aria-label="Close">×</button><article><h2 id="title">About City Flora</h2><p>Explore urban plants through botanical illustrations and field notes. The collection includes ${countLabel}. Illustrations are AI-generated and intended as a guide.</p><p>Favorites are shared with the Chinese guide in this browser.</p></article></dialog>
 <script src="../seasons.js"></script><script src="guide.js"></script>`+foot)
 const map=read('sitemap.xml').replace(/^.*<loc>https:\/\/cityflora\.org\/en\/.*\r?\n/gm,'')
 save('sitemap.xml',map.replace('</urlset>',['',...profiles.map(p=>p.id)].map(id=>'  <url><loc>'+root+'en/'+id+'</loc></url>').join('\n')+'\n</urlset>'))

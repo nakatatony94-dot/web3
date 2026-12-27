@@ -11,6 +11,7 @@ const seasons={Spring:[3,4,5],Summer:[6,7,8],Autumn:[9,10,11],Winter:[12,1,2]}
 const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
 function active(c,m,tag=''){
   return Array.from(c.querySelectorAll('.tags span')).some(t=>{
+    if(t.textContent==='Thallus')return !tag||tag==='Thallus'
     const range=viewingCalendar[c.dataset.latin]?.[t.dataset.tag[1]]
     return (!tag||tag===t.textContent)&&range?.split(',').some(part=>{
       const [a,b=a]=part.split('-').map(Number)
@@ -28,7 +29,7 @@ function filters(selector,items,change){
 }
 filters('#types',['All types',...new Set(cards.map(c=>c.dataset.type))],v=>type=v)
 filters('#leaves',['All leaves',...new Set(cards.map(c=>c.dataset.leaf))],v=>leaf=v)
-filters('#ornamental',['All features','Foliage','Flowers','Fruit'],v=>feature=v)
+filters('#ornamental',['All features','Foliage','Flowers','Fruit','Thallus'],v=>feature=v)
 filters('#seasons',Object.keys(seasons),v=>period=v)
 filters('#months',months,v=>period=String(months.indexOf(v)+1))
 for(const card of cards){
@@ -50,6 +51,7 @@ function reset(i){
   period=String(month)
   render()
 }
+let previousSort=0
 function render(){
   const q=$('input').value.trim().toLowerCase()
   $('#daily').hidden=!!(page||q||type)
@@ -75,23 +77,26 @@ function render(){
     b.classList.toggle('saved',on)
     b.setAttribute('aria-label',(on?'Remove from favorites: ':'Save: ')+d.latin)
     b.setAttribute('aria-pressed',on)
-    const text=(Object.values(d).join(' ')+' '+c.textContent).toLowerCase()
+    const text=(Object.values(d).join(' ')+' '+c.querySelector('img').alt+' '+c.textContent).toLowerCase()
     const ms=seasons[period]||[Number(period)]
     c.hidden=!!((page===4&&!on)||(type&&type!==d.type)||(leaf&&leaf!==d.leaf)||
        (feature&&!c.querySelector('.tags').textContent.includes(feature))||
        (page===3&&!ms.some(m=>active(c,m,feature)))||!q.split(/\s+/).every(w=>text.includes(w)))
     for(const t of c.querySelectorAll('.tags span'))t.hidden=page===3&&!ms.some(m=>active(c,m,t.textContent))
     if(!c.hidden)count++
-    $('#grid').append(c)
+    if(sort!==previousSort) $('#grid').append(c)
   }
-  $('#count').textContent=count+(count===1?' plant':' plants')
+  previousSort=sort
+  $('#count').textContent=count+(count===1?' entry':' entries')
   $('#empty').hidden=!!count
 }
-const pool=cards.filter(c=>active(c,month))
+const pool=cards.filter(c=>c.dataset.type!=='Lichen'&&active(c,month))
 const choices=pool.length?pool:cards
 const pick=choices[Math.floor(Date.parse(date)/86400000)%choices.length]
 $('.daily-art').href=pick.querySelector('a').href
-$('.daily-art').append(pick.querySelector('img').cloneNode())
+const art=pick.querySelector('img').cloneNode()
+art.loading='eager'
+$('.daily-art').append(art)
 $('.daily-copy').append(pick.querySelector('template').content.cloneNode(true))
 $('#daily time').dateTime=date
 $('#daily time').textContent=months[month-1]+' '+Number(date.slice(-2))
