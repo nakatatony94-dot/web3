@@ -1,4 +1,7 @@
 @echo off
-cd /d "%~dp0"
-node build.cjs
-if errorlevel 1 pause
+setlocal
+chcp 65001 >nul
+node "%~dp0update-photos.cjs"
+set "result=%errorlevel%"
+pause
+exit /b %result%
