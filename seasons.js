@@ -190,4 +190,10 @@ const viewingCalendar = {
   "Ligustrum × vicaryi": {"叶":"4-10","花":"5-6"}, // 金叶女贞
   "Salvia leucantha": {"花":"9-11"}, // 墨西哥鼠尾草
   "Nassella tenuissima": {"花":"5-7","叶":"4-10"}, // 细叶针茅
+  "Musa basjoo": {"叶":"5-10","花":"6-8"}, // 芭蕉
+  "Verbena officinalis": {"花":"6-9"}, // 马鞭草
+  "Cosmos bipinnatus": {"花":"6-7,9-10"}, // 波斯菊
+  "Zinnia elegans": {"花":"6-10"}, // 百日草
+  "Tagetes erecta": {"花":"6-10"}, // 万寿菊
+  "Hibiscus syriacus": {"花":"6-9"}, // 木槿
 }
