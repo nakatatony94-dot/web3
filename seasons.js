@@ -178,4 +178,8 @@ const viewingCalendar = {
   "Sequoia sempervirens": {"叶":"1-12"}, // 北美红杉
   "Sequoiadendron giganteum": {"叶":"1-12"}, // 巨杉
   "Pseudotsuga menziesii": {"叶":"1-12"}, // 花旗松
+  "Pseudolarix amabilis": {"叶":"10-12"}, // 金钱松
+  "Pinus thunbergii": {"叶":"1-12"}, // 黑松
+  "Olea europaea": {"叶":"1-12","花":"4-5","果":"6-11"}, // 橄榄树
+  "Paubrasilia echinata": {}, // 巴西红木
 }
