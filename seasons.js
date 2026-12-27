@@ -184,4 +184,5 @@ const viewingCalendar = {
   "Paubrasilia echinata": {}, // 巴西红木
   "Syringa oblata": {"花":"4-5"}, // 丁香
   "Cymbidium faberi": {"叶":"1-12","花":"3-5"}, // 蕙兰
+  "Ficus microcarpa": {"叶":"1-12"}, // 小叶榕
 }
