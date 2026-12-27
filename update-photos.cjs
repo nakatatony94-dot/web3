@@ -4,21 +4,22 @@ const { randomUUID } = require('node:crypto')
 const empty = '<p class="pending">作者尚未上传实拍照片</p>'
 const heading = '<h2>实拍图集</h2>'
 const gallery = /^<div class="gallery">(?:<a href="[^"]+"><img loading="lazy" src="[^"]+" alt="[^"]*"><\/a>)+<\/div>/
-const order = new Intl.Collator('zh-CN', { numeric: true })
+const photos=require('./gallery.cjs')
+const check=process.argv.includes('--check')
 
 function update() {
   process.chdir(__dirname)
   const changes = []
   let count = 0
   const dirs = fs.readdirSync('photos', { withFileTypes: true }).filter(d => d.isDirectory())
+  const catalog=require('node:vm').runInNewContext(fs.readFileSync('plants.js','utf8')+';plants.map(p=>plantSlug(p[1]))')
+  const found=new Set(dirs.map(d=>d.name))
+  if(found.size!==catalog.length||catalog.some(id=>!found.has(id)))throw Error('照片目录与植物名录不一致，请先核对 photos。')
   for (const { name: id } of dirs) {
-    const dir = path.join('photos', id)
-    const images = fs.readdirSync(dir, { withFileTypes: true })
-      .filter(f => f.isFile() && !f.name.startsWith('.') && /\.(jpe?g|png|webp|avif)$/i.test(f.name))
-      .map(f => f.name).sort(order.compare)
+    const images=photos.list(id)
     count += images.length
     plan(id,images,false)
-    if(fs.existsSync(path.join('en',id+'.html'))) plan(id,images,true)
+    plan(id,images,true)
   }
 
   function plan(id,images,english) {
@@ -33,15 +34,17 @@ function update() {
     const tail = parts[1].trimStart()
     const old = tail.startsWith(placeholder) ? placeholder : tail.match(gallery)?.[0]
     if (!old) throw Error(file + ' 含自定义图集，请先检查')
-    const next = images.length ? '<div class="gallery">' + images.map((f, i) => {
-      const url = (english ? '../photos/' : 'photos/') + encodeURIComponent(id) + '/' + encodeURIComponent(f)
-      return '<a href="' + url + '"><img loading="lazy" src="' + url + '" alt="' +
-        name.replaceAll('"', '&quot;') + (english ? ' photograph ' : '实拍照片 ') + (i + 1) + '"></a>'
-    }).join('') + '</div>' : placeholder
+    const next=photos.markup(id,name,images,english)
     if (next !== old) {
       const start = html.length - tail.length
       changes.push({ file, name, size: images.length, data: html.slice(0, start) + next + tail.slice(old.length) })
     }
+  }
+  if(check){
+    console.log('只读检查：'+count+' 张照片，'+changes.length+' 页待同步。')
+    for(const change of changes) console.log(change.file)
+    if(changes.length)process.exitCode=1
+    return
   }
   // Validate all pages before writing. Replace each changed page atomically.
   for (const { file, name, size, data } of changes) {

@@ -2356,7 +2356,9 @@ module.exports = {
       "Short side filaments fringe a much longer central strand.",
       "There are no stem nodes or leaves. Similar beard lichens can be difficult to separate by sight alone."
     ],
-    "viewing": ["Year-round. After rain or fog, the pale branching thallus is especially easy to see. This lichen has no true leaves, flowers or fruit."],
+    "viewing": [
+      "Year-round. After rain or fog, the pale branching thallus is especially easy to see. This lichen has no true leaves, flowers or fruit."
+    ],
     "area": "Humid mountain forests of the Northern Hemisphere, including high-elevation forests in southwestern China."
   },
   "Tribulus terrestris": {
@@ -3361,5 +3363,175 @@ module.exports = {
       "After flowering, scarce in some cultivars"
     ],
     "area": "Garden hybrids grown worldwide in sunny borders, window boxes and hanging baskets."
+  },
+  "Berberis thunbergii var. atropurpurea": {
+    "name": "Purple Japanese barberry",
+    "alias": "Red-leaved Japanese barberry",
+    "family": "Berberidaceae",
+    "leaf": "Obovate",
+    "intro": "This deciduous shrub carries burgundy leaves, small yellow flowers and elongated red berries. Shoots in full sun usually develop the strongest color.",
+    "features": [
+      "Small spoon-shaped leaves with smooth edges cluster on short shoots.",
+      "Look just below each leaf cluster for a slender, usually solitary spine. Red berries stand out after the leaves fall."
+    ],
+    "viewing": [
+      "April–May",
+      "April–November",
+      "September–November"
+    ],
+    "area": "A purple-leaved form of Japanese barberry, widely planted in sunny borders and low hedges in the Yangtze basin. Frequent clipping reduces flowering and fruiting."
+  },
+  "Euonymus japonicus": {
+    "name": "Japanese spindle",
+    "alias": "Japanese euonymus",
+    "family": "Celastraceae",
+    "leaf": "Elliptic",
+    "intro": "A common evergreen hedge shrub, Japanese spindle produces small four-petaled flowers on unclipped shoots. In autumn the pink capsules open to expose bright orange seed coverings.",
+    "features": [
+      "Opposite glossy leaves have fine teeth along the margin. Chinese box leaves have smooth edges.",
+      "Branched flower stalks arise where the leaf stalk joins the twig. Look for orange arils inside the open capsules."
+    ],
+    "viewing": [
+      "June–July",
+      "Year-round",
+      "September–October"
+    ],
+    "area": "Native to East Asia and widely planted in urban hedges. Flowers and fruits are easiest to find on shoots that have escaped trimming."
+  },
+  "Buxus sinica": {
+    "name": "Chinese box",
+    "alias": "Chinese boxwood",
+    "family": "Buxaceae",
+    "leaf": "Obovate",
+    "intro": "This evergreen shrub or small tree forms dense sprays of foliage. Tiny yellow-green flowers cluster among the leaves in early spring, followed by small horned capsules.",
+    "features": [
+      "Young twigs have four angles. Opposite leaf pairs alternate at right angles, and the smooth-edged leaves often have a shallow notch at the tip.",
+      "Look for three short horns on a capsule. The small-leaved variety generally has smaller blades, but compare several mature leaves on clipped hedges."
+    ],
+    "viewing": [
+      "March",
+      "Year-round",
+      "May–June"
+    ],
+    "area": "Found on wooded slopes and in valleys in China. Common in low hedges, topiary and bonsai in gardens south of the Yangtze."
+  },
+  "Iris germanica": {
+    "name": "German iris",
+    "alias": "Bearded iris",
+    "family": "Iridaceae",
+    "leaf": "Sword-shaped",
+    "intro": "This perennial spreads by thick rhizomes near the soil surface. Fans of sword-shaped leaves frame branched stalks whose buds open in succession in late spring.",
+    "features": [
+      "Three outer segments droop downward. Each bears a raised strip of soft hairs known as the beard. The three inner segments arch upward.",
+      "Color varies widely. The beard distinguishes these flowers from the smooth falls of the water iris."
+    ],
+    "viewing": [
+      "April–May",
+      "March–June",
+      "Summer · capsules if pollinated"
+    ],
+    "area": "Long cultivated in Europe and now grown worldwide. In the Yangtze basin, look in sunny borders and on well-drained banks."
+  },
+  "Lilium brownii var. viridulum": {
+    "name": "Brown's lily",
+    "alias": "Chinese white trumpet lily",
+    "family": "Liliaceae",
+    "leaf": "Lance-shaped",
+    "intro": "This white-flowered variety of Brown’s lily grows from a bulb of overlapping fleshy scales. In summer an upright stem bears one or more scented white trumpets.",
+    "features": [
+      "Six creamy white segments flare outward around six long stamens. The inner surface usually lacks dark spots.",
+      "Narrow leaves alternate along the stem. Compare the spotted orange flowers and dark stem bulbils of the tiger lily."
+    ],
+    "viewing": [
+      "June–July",
+      "Late spring to early summer",
+      "Late summer to autumn · capsules if pollinated"
+    ],
+    "area": "Cultivated in central and southern China in garden beds and on well-drained slopes. Many florist lilies are garden hybrids rather than this variety."
+  },
+  "Ficus altissima": {
+    "name": "Council tree",
+    "alias": "Lofty fig",
+    "family": "Moraceae",
+    "leaf": "Elliptic",
+    "intro": "This spreading evergreen can start life in the fork of another tree. Its descending roots thicken once they reach the soil.",
+    "features": [
+      "Leaves are larger and thicker than those of Ficus microcarpa. Two prominent veins curve upward from near the base.",
+      "Large stipules enclose the young leaves. Paired figs in the leaf axils ripen yellow to orange."
+    ],
+    "viewing": [
+      "Flowers hidden inside figs",
+      "Year-round, especially the spring flush",
+      "March–October"
+    ],
+    "area": "Native to tropical South and Southeast Asia and southern China. Look for it in lowland forests, parks and along broad streets."
+  },
+  "Ceiba speciosa": {
+    "name": "Silk floss tree",
+    "alias": "Floss silk tree",
+    "family": "Malvaceae",
+    "leaf": "Palmately compound",
+    "intro": "Pink flowers cover the broad crown of this deciduous tree in autumn and early winter. Ripe capsules split to reveal seeds embedded in white floss.",
+    "features": [
+      "Conical prickles stud the green trunk, which often swells near the base. Leaflets spread from a single point.",
+      "Pink petals fade to cream near the throat and bear dark streaks. Bombax ceiba usually has orange-red flowers in spring."
+    ],
+    "viewing": [
+      "October–December",
+      "May–September",
+      "March–May of the following year"
+    ],
+    "area": "Native to South America and planted along streets and in sunny parks in Guangdong, Fujian and other warm regions of China."
+  },
+  "Dracontomelon duperreanum": {
+    "name": "Human face tree",
+    "alias": "Chinese dragon plum",
+    "family": "Anacardiaceae",
+    "leaf": "Pinnately compound",
+    "intro": "Small flowers in branching clusters develop into round drupes. The pits on the hard stone resemble facial features, giving the tree its common name.",
+    "features": [
+      "Pairs of leaflets line the central stalk, with a single leaflet at its tip. Older trunks often have buttresses.",
+      "The fruits turn from green to yellow. Rotate a weathered stone to see the eye-like hollows."
+    ],
+    "viewing": [
+      "April–May",
+      "April–November",
+      "June–November"
+    ],
+    "area": "Found in humid lowland forests of southern China and northern Vietnam. Mature shade trees are common in villages and along roads in southern China."
+  },
+  "Roystonea regia": {
+    "name": "Cuban royal palm",
+    "alias": "Royal palm",
+    "family": "Arecaceae",
+    "leaf": "Pinnately compound",
+    "intro": "The closely wrapped leaf sheaths form a smooth green cylinder called a crownshaft. Arching fronds radiate from its top.",
+    "features": [
+      "The solitary grey trunk often bulges in the middle. Narrow leaflets project at different angles, giving each frond a feathery outline.",
+      "Branched flower clusters emerge below the crownshaft. The small oval fruits turn purple-black as they ripen."
+    ],
+    "viewing": [
+      "March–April",
+      "Year-round",
+      "Around October"
+    ],
+    "area": "Native to Cuba and other parts of the Caribbean region, including southern Florida. Often planted in rows along avenues in southern China."
+  },
+  "Hibiscus rosa-sinensis": {
+    "name": "Chinese hibiscus",
+    "alias": "China rose, Tropical hibiscus",
+    "family": "Malvaceae",
+    "leaf": "Ovate",
+    "intro": "This evergreen shrub bears solitary flowers in the leaf axils. Individual blooms are short-lived, but new buds open in succession. Cultivars include single and double forms.",
+    "features": [
+      "Glossy alternate leaves have coarse teeth and usually lack the shallow lobes often seen in Hibiscus syriacus.",
+      "In single flowers, five petals frame a long projecting column of stamens. Five rounded stigmas extend beyond the anthers."
+    ],
+    "viewing": [
+      "May–October",
+      "May–October",
+      "Many cultivars rarely set fruit"
+    ],
+    "area": "Widely cultivated in the tropics and subtropics. It forms flowering hedges in southern China and is grown in containers with winter protection in the Yangtze basin."
   }
 }

@@ -100,11 +100,12 @@ function render(){
     b.classList.toggle('active',active)
     b.setAttribute('aria-pressed',active)
   }
-  const words = $('input').value.trim().replaceAll('池衫','池杉').toLowerCase().split(/\s+/)
+  syncGuideQuery()
+  const matches = guideSearch($('input').value)
   $('#daily').hidden = !!(page || type || $('input').value.trim() || !dailyId)
   const list = plants.filter(p=>(page!==FAVORITES || favorites.has(p[1])) &&
     (category ? visibleTags(p).includes(category) : visibleTags(p).length>0) && (!type || type===p[3]) && (!leaf || leaf===p[4]) &&
-    words.every(w=>p.slice(0,6).join(' ').toLowerCase().includes(w)))
+    matches(p[1]))
   const sort=$('select').selectedIndex
   if(sort) list.sort((a,b)=>a[sort===1?0:2].localeCompare(b[sort===1?0:2],'zh-CN'))
   $('#count').textContent='共 '+list.length+' 种'

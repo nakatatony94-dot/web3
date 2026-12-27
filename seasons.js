@@ -199,4 +199,14 @@ const viewingCalendar = {
   "Muhlenbergia capillaris": {"花":"9-11"}, // 粉黛乱子草
   "Dianthus chinensis": {"花":"4-6"}, // 石竹
   "Verbena × hybrida": {"花":"6-9"}, // 美女樱
+  "Berberis thunbergii var. atropurpurea": {"叶":"4-11","果":"9-11","花":"4-5"}, // 紫叶小檗
+  "Euonymus japonicus": {"叶":"1-12","果":"9-10"}, // 大叶黄杨
+  "Buxus sinica": {"叶":"1-12"}, // 瓜子黄杨
+  "Iris germanica": {"花":"4-5","叶":"3-6"}, // 德国鸢尾
+  "Lilium brownii var. viridulum": {"花":"6-7"}, // 百合
+  "Ficus altissima": {}, // 高山榕
+  "Ceiba speciosa": {}, // 美丽异木棉
+  "Dracontomelon duperreanum": {}, // 人面子
+  "Roystonea regia": {}, // 大王椰子
+  "Hibiscus rosa-sinensis": {"花":"5-10","叶":"5-10"}, // 朱槿
 }

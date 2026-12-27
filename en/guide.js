@@ -53,6 +53,8 @@ function reset(i){
 }
 let previousSort=0
 function render(){
+  syncGuideQuery()
+  const matches=guideSearch($('input').value)
   const q=$('input').value.trim().toLowerCase()
   $('#daily').hidden=!!(page||q||type)
   $('.row h2').textContent=['Plant guide','Identify','Features','Seasons','Favorites'][page]
@@ -77,11 +79,10 @@ function render(){
     b.classList.toggle('saved',on)
     b.setAttribute('aria-label',(on?'Remove from favorites: ':'Save: ')+d.latin)
     b.setAttribute('aria-pressed',on)
-    const text=(Object.values(d).join(' ')+' '+c.querySelector('img').alt+' '+c.textContent).toLowerCase()
     const ms=seasons[period]||[Number(period)]
     c.hidden=!!((page===4&&!on)||(type&&type!==d.type)||(leaf&&leaf!==d.leaf)||
        (feature&&!c.querySelector('.tags').textContent.includes(feature))||
-       (page===3&&!ms.some(m=>active(c,m,feature)))||!q.split(/\s+/).every(w=>text.includes(w)))
+       (page===3&&!ms.some(m=>active(c,m,feature)))||!matches(d.latin))
     for(const t of c.querySelectorAll('.tags span'))t.hidden=page===3&&!ms.some(m=>active(c,m,t.textContent))
     if(!c.hidden)count++
     if(sort!==previousSort) $('#grid').append(c)

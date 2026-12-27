@@ -1,3 +1,8 @@
+// The original templates predate the bilingual guide. Never overwrite live pages with them.
+if (require.main === module) {
+  console.error('旧模板已停用。更新照片请运行 update-photos.cmd，更新名录请运行 node build-site.cjs。')
+  process.exit(1)
+}
 const fs=require('fs')
 const base='https://cityflora.org/'
 const entries=[], cards=[]

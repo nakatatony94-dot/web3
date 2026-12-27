@@ -5,6 +5,7 @@ const save = (file,text) => {
   if (!fs.existsSync(file) || read(file)!==text) fs.writeFileSync(file,text)
 }
 const {plants,plantSlug}=require('node:vm').runInNewContext(read('plants.js')+';({plants,plantSlug})')
+const photoTools=require('./gallery.cjs')
 const root='https://cityflora.org/'
 const names={'藤本':'Climber','地衣':'Lichen','地衣体观赏':'Thallus','乔木':'Tree','灌木':'Shrub','草本':'Herb','赏花植物':'Flowers','赏叶植物':'Foliage','赏果植物':'Fruit'}
 const labels=['Flowers','Foliage','Fruit']
@@ -73,11 +74,7 @@ for(const p of profiles){
   const {id,latin,name,zh,img}=p
   const head=header(id,name+' ('+latin+') | City Flora',p.intro,{'@type':'Taxon',name:latin,alternateName:[name,zh,p.alias],image:root+img})
   const refs=[...read(id+'.html').split('<h2>参考资料</h2>').pop().matchAll(/href="(https:[^"]+)"/g)].map(([,url])=>'<a href="'+url+'">'+(links[new URL(url).hostname]||new URL(url).hostname)+'</a>').join(' · ')
-  const photos=fs.readdirSync('photos/'+id,{withFileTypes:true}).filter(f=>f.isFile()&& !f.name.startsWith('.')&&/\.(jpe?g|webp|png|avif)$/i.test(f.name)).map(f=>f.name).sort(new Intl.Collator('zh-CN',{numeric:true}).compare)
-  const gallery=photos.map((f,i)=>{
-    const url='../photos/'+id+'/'+encodeURIComponent(f)
-    return '<a href="'+url+'"><img loading="lazy" src="'+url+'" alt="'+name+' photograph '+(i+1)+'"></a>'
-  }).join('')
+  const gallery=photoTools.markup(id,name,photoTools.list(id),true)
   const lichen=p.type==='Lichen'
   const conifer=['Pinaceae','Cupressaceae'].includes(p.family)
   const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
@@ -88,7 +85,7 @@ for(const p of profiles){
 <h2>Distribution and habitat</h2><p>${p.area}</p>`
   save('en/'+id+'.html',head+`<main class="wrap"><aside><img src="../${img}" alt="${name} illustration">AI illustration for reference</aside>
 <div><h1>${name} <small lang="zh-CN">${zh}</small></h1>${body}
-<h2>Field photographs</h2>${gallery?'<div class="gallery">'+gallery+'</div>':'<p class="pending">No field photographs yet.</p>'}
+<h2>Field photographs</h2>${gallery}
 <h2>References</h2>${refs}</div></main>`+foot)
   cards+=`<div class="card" data-latin="${latin}" data-search="${p.alias} ${p.aliases}" data-family="${p.family}" data-type="${p.type}" data-leaf="${p.leaf}"><a class="open" href="${id}.html"><img loading="lazy" src="../${img}" alt="${name}"><h3><small>${p.type}</small>${name} <span lang="zh-CN">${zh}</span></h3><i>${latin}</i>${tags(p)}</a><template><h3>${name} <span lang="zh-CN">${zh}</span></h3>${body.replaceAll('<h2>','<h4>').replaceAll('</h2>','</h4>')}<a class="daily-link" href="${id}.html">Full profile →</a></template></div>\n`
 }
@@ -107,6 +104,5 @@ save('en/index.html',home+`
 <div id="types"></div><div id="leaves"></div><div id="calendar" hidden><div id="seasons"></div><div id="months"></div><p>Seasonal guide for the Yangtze basin.</p></div><div id="ornamental"></div>
 <div id="grid">${cards}</div><div id="empty" hidden><p>No matching English profiles.</p><button>Show all plants</button></div></main>
 <dialog aria-labelledby="title"><button id="close" aria-label="Close">×</button><article><h2 id="title">About City Flora</h2><p>Explore urban plants through botanical illustrations and field notes. The collection includes ${countLabel}. Illustrations are AI-generated and intended as a guide.</p><p>Favorites are shared with the Chinese guide in this browser.</p></article></dialog>
-<script src="../seasons.js"></script><script src="guide.js"></script>`+foot)
-const map=read('sitemap.xml').replace(/^.*<loc>https:\/\/cityflora\.org\/en\/.*\r?\n/gm,'')
-save('sitemap.xml',map.replace('</urlset>',['',...profiles.map(p=>p.id)].map(id=>'  <url><loc>'+root+'en/'+id+'</loc></url>').join('\n')+'\n</urlset>'))
+<script src="../seasons.js"></script><script src="../search-index.js"></script><script src="../search.js"></script><script src="guide.js"></script>`+foot)
+require('./site-meta.cjs')({plants,profiles,root,read,save})

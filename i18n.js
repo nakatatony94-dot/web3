@@ -10,7 +10,9 @@
   // A direct /en/ visit always stays in English. Preserve the Chinese switch
   // even in browsers that block local storage.
   if (document.documentElement.lang === 'en') {
-    link.search = '?lang=zh'
+    const target = new URL(link.href)
+    target.searchParams.set('lang','zh')
+    link.href = target.href
     return
   }
   const requested = new URLSearchParams(location.search).get('lang')

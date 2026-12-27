@@ -1,0 +1,66 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path')
+const assert=require('node:assert/strict')
+process.chdir(__dirname)
+const read=f=>fs.readFileSync(f,'utf8')
+const {plants,plantSlug,viewingCalendar,tagMarkup}=vm.runInNewContext(
+  read('plants.js')+'\n'+read('seasons.js')+'\n;({plants,plantSlug,viewingCalendar,tagMarkup})')
+const en=require('./plants-en.js')
+const rows=read('植物中文名与照片文件夹对照表.csv').trim().split(/\r?\n/).slice(1)
+const ids=plants.map(p=>plantSlug(p[1]))
+function sources(){
+  assert.equal(new Set(ids).size,plants.length,'Duplicate slug')
+  assert.equal(Object.keys(en).length,plants.length,'English count')
+  assert.equal(rows.length,plants.length,'CSV count')
+  const doc=read('照片维护说明.md')
+  for(const [zh,latin,,,,,,img] of plants){
+    const id=plantSlug(latin)
+    assert(en[latin] && viewingCalendar[latin],latin)
+    assert(read(id+'.html').includes('<h1>'+zh+'</h1>'),id)
+    assert(rows.some(line=>line.startsWith('"'+zh+'","'+id+'",')&&/,"[A-Z]"$/.test(line)),id+' CSV')
+    assert(doc.includes(zh+' photos/'+id),id+' photo guide')
+    assert(fs.existsSync('photos/'+id+'/.gitkeep') && fs.existsSync(img),id+' assets')
+  }
+}
+function verify(){
+  sources()
+  const records=vm.runInNewContext(read('search-index.js'),{window:{}})
+  const matches=require('./search.js')(records)
+  const urls=new Set([...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]))
+  const root='https://cityflora.org/'
+  assert.equal(urls.size,2*(plants.length+1))
+  assert(read('robots.txt').includes(root+'sitemap.xml'))
+  assert(read('.assetsignore').includes('.git/'))
+  const cache=vm.runInNewContext(read('daily-local.js'),{window:{}})
+  for(const [zh,latin,family,habit,,aliases] of plants){
+    const id=plantSlug(latin),e=en[latin]
+    for(const query of [zh,latin,e.name,e.alias,family,e.family,...aliases.split(' ').filter(Boolean)]){
+      assert(matches(query)(latin),latin+' search '+query)
+    }
+    if(habit!=='地衣')assert(cache[id]&&read(id+'.html').includes(cache[id])&&!cache[id].includes('photos/'),id+' daily')
+  }
+  for(const prefix of ['','en/']){
+    const home=read(prefix+'index.html')
+    assert.equal(home.match(/class="card"/g).length,plants.length)
+    for(const slug of ['',...ids]){
+      const file=prefix+(slug||'index')+'.html',html=read(file),url=root+prefix+slug
+      assert(urls.has(url)&&html.includes('rel="canonical" href="'+url+'"'),file+' URL')
+      assert(home.includes('href="'+(slug||'index')+'.html"'),file+' card')
+      for(const lang of ['zh-CN','en','x-default']){
+        assert(html.includes('hreflang="'+lang+'" href="'+root+(lang==='en'?'en/':'')+slug+'"'),file+' '+lang)
+      }
+      const json=JSON.parse(html.match(/ld\+json">(.*?)<\/script>/)[1])
+      assert(json.url===url && json.inLanguage===(prefix?'en':'zh-CN'),file+' JSON-LD')
+      assert(html.includes('property="og:url" content="'+url+'"')&&html.includes('name="twitter:card"'),file+' social')
+      assert(html.includes('class="language"')&&html.includes('i18n.js'),file+' language')
+      for(const [,href] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+        if(/^(?:https?:|mailto:|#)/i.test(href))continue
+        const local=decodeURIComponent(href.split(/[?#]/)[0])
+        assert(fs.existsSync(path.resolve(path.dirname(file),local)),file+' '+href)
+      }
+    }
+  }
+  require('node:child_process').execFileSync(process.execPath,['update-photos.cjs','--check'],{stdio:'inherit'})
+  console.log('检查通过：'+plants.length+' 组双语条目，'+urls.size+' 个页面。')
+}
+module.exports={sources,verify,plants,plantSlug,tagMarkup}
+if(require.main===module)verify()
