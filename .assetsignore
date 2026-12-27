@@ -1,0 +1,16 @@
+.git/
+.git/**
+.github/
+.gitignore
+.gitattributes
+.gitkeep
+**/.gitkeep
+.wrangler/
+node_modules/
+.vscode/
+AGENTS.md
+*.cjs
+*.cmd
+*.csv
+*.md
+*.tmp
