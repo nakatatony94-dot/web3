@@ -134,15 +134,19 @@ $('#close').onclick=()=>$('dialog').close()
 $('dialog').onclick=e=>{if(e.target===$('dialog') && !e.target.matches(':hover')) e.target.close()}
 $('main').insertAdjacentHTML('afterbegin','<p hidden id="notice" role="status">浏览器未允许本地保存，收藏仅在本次打开期间有效。</p>')
 let dailyId = ''
-async function dailyPick(){
+let dailyDate = '', currentPick
+async function dailyPick(random = false){
   const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date())
+  if(!random && dailyDate === today) return
+  dailyDate = today
   const month = Number(today.slice(5,7))
-  const pool = plants.filter(p=>p[3]!=='地衣' && p[8].some(t=>{
+  const all = plants.filter(p=>p[3]!=='地衣')
+  const pool = all.filter(p=>p[8].some(t=>{
     const span = viewingCalendar[p[1]]?.[t[1]]
     return span && inWindow(span,month)
   }))
-  if(!pool.length) return
-  const p = pool[Math.floor(Date.parse(today)/86400000) % pool.length]
+  const p = recommendedPlant(all, pool, today, random && currentPick)
+  currentPick = p
   const id = plantSlug(p[1])
   const date = $('#daily time')
   date.dateTime = today
@@ -181,6 +185,7 @@ async function dailyPick(){
     copy.append(link)
   } catch { /* Keep the catalog summary if the detail page is unavailable. */ }
 }
+setupHomeControls('下一条', '回到顶部', () => dailyPick(true))
 dailyPick()
 setInterval(dailyPick,60000)
 render()

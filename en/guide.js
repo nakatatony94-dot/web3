@@ -91,14 +91,19 @@ function render(){
   $('#count').textContent=count+(count===1?' entry':' entries')
   $('#empty').hidden=!!count
 }
-const pool=cards.filter(c=>c.dataset.type!=='Lichen'&&active(c,month))
-const choices=pool.length?pool:cards
-const pick=choices[Math.floor(Date.parse(date)/86400000)%choices.length]
-$('.daily-art').href=pick.querySelector('a').href
-const art=pick.querySelector('img').cloneNode()
-art.loading='eager'
-$('.daily-art').append(art)
-$('.daily-copy').append(pick.querySelector('template').content.cloneNode(true))
+const allPlants=cards.filter(c=>c.dataset.type!=='Lichen')
+const pool=allPlants.filter(c=>active(c,month))
+let pick
+function showPick(){
+  pick=recommendedPlant(allPlants,pool,date,pick)
+  $('.daily-art').href=pick.querySelector('a').href
+  const art=pick.querySelector('img').cloneNode()
+  art.loading='eager'
+  $('.daily-art').replaceChildren(art)
+  $('.daily-copy').replaceChildren(pick.querySelector('template').content.cloneNode(true))
+}
+setupHomeControls('Next', 'Back to top', showPick)
+showPick()
 $('#daily time').dateTime=date
 $('#daily time').textContent=months[month-1]+' '+Number(date.slice(-2))
 tabs.forEach((b,i)=>b.onclick=()=>reset(i))

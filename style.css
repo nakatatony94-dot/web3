@@ -156,6 +156,18 @@ body:has(dialog[open]){overflow:hidden}
 .daily-heading:before{content:"";width:4px;height:25px;background:#436a45;border-radius:4px}
 .daily-heading:after{content:"";flex:1;border-bottom:1px solid #dadfd1}
 .daily-heading time{order:1;color:#58725a;font-size:14px}
+.daily-next{order:2;min-height:40px;padding:0 16px;border:1px solid #aec0ad;border-radius:24px;color:#28593f;font-size:15px;white-space:nowrap}
+.daily-next:after{content:"→";font-size:18px}
+.daily-next:hover{background:#edf3e8;color:#204e36}
+.back-top{position:fixed;z-index:20;right:clamp(14px,3vw,36px);bottom:calc(22px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;background:#28593f;color:white;box-shadow:0 3px 12px #173e2e36}
+.back-top[hidden]{display:none}
+.back-top:hover{background:#20472f;color:white}
+@media(max-width:480px){
+ #daily .daily-heading{gap:7px;flex-wrap:wrap}
+ .daily-heading h2{font-size:20px}
+ .daily-heading time{font-size:12px}
+ .daily-next{padding:0 11px;gap:4px;font-size:14px}
+}
 .daily-layout{display:grid;grid-template-columns:38% minmax(0,1fr);align-items:center;background:#fffef9;border:1px solid #dfe3d5;border-radius:18px;overflow:hidden}
 .daily-art{display:grid;align-self:stretch;align-items:center;background:#f8f1df}
 .daily-art img{width:100%;display:block}

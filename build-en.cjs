@@ -106,5 +106,5 @@ save('en/index.html',home+`
 <div id="types"></div><div id="leaves"></div><div id="calendar" hidden><div id="seasons"></div><div id="months"></div><p>Seasonal guide for the Yangtze basin.</p></div><div id="ornamental"></div>
 <div id="grid">${cards}</div><div id="empty" hidden><p>No matching English profiles.</p><button>Show all plants</button></div></main>
 <dialog aria-labelledby="title"><button id="close" aria-label="Close">×</button><article><h2 id="title">About City Flora</h2><p>Explore urban plants through botanical illustrations and field notes. The collection includes ${countLabel}. Illustrations are AI-generated and intended as a guide.</p><p>Favorites are shared with the Chinese guide in this browser.</p></article></dialog>
-<script src="../seasons.js"></script><script src="../search-index.js"></script><script src="../search.js"></script><script src="guide.js"></script>`+foot)
+<script src="../seasons.js"></script><script src="../search-index.js"></script><script src="../search.js"></script><script src="../home-controls.js"></script><script src="guide.js"></script>`+foot)
 require('./site-meta.cjs')({plants,profiles,root,read,save})
