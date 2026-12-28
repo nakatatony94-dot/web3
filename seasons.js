@@ -209,4 +209,36 @@ const viewingCalendar = {
   "Dracontomelon duperreanum": {}, // 人面子
   "Roystonea regia": {}, // 大王椰子
   "Hibiscus rosa-sinensis": {"花":"5-10","叶":"5-10"}, // 朱槿
+  "Pinus sylvestris var. mongolica": {}, // 樟子松
+  "Picea asperata": {}, // 云杉
+  "Betula platyphylla": {}, // 白桦
+  "Salix matsudana": {"叶":"3-5"}, // 旱柳
+  "Prunus sibirica": {"花":"3-4","果":"6-7"}, // 山杏
+  "Prunus davidiana": {"花":"3"}, // 京桃
+  "Syringa amurensis": {"花":"5-6"}, // 暴马丁香
+  "Ulmus pumila 'Jinye'": {"叶":"4-10"}, // 金叶榆
+  "Ligustrum obtusifolium": {"花":"5-6","叶":"4-10","果":"8-10"}, // 水蜡
+  "Cornus alba": {"花":"5-6","叶":"10-11","果":"8-10"}, // 红瑞木
+  "Spiraea thunbergii": {"花":"3-4","叶":"4-10"}, // 珍珠绣线菊
+  "Forsythia mandshurica": {"花":"3-4"}, // 东北连翘
+  "Clivia miniata": {"花":"2-4","叶":"1-12","果":"10-12"}, // 君子兰
+  "Phalaenopsis aphrodite": {"花":"3-5","叶":"1-12"}, // 蝴蝶兰
+  "Hylotelephium erythrostictum": {"花":"8-10","叶":"4-10"}, // 景天
+  "Hosta plantaginea": {"花":"7-9","叶":"4-10"}, // 玉簪
+  "Symphyotrichum novi-belgii": {"花":"9-11"}, // 荷兰菊
+  "Orychophragmus violaceus": {"花":"3-5"}, // 二月兰
+  "Dendrobium nobile": {"花":"3-5"}, // 石斛兰
+  "Prunus triloba": {"花":"3-4"}, // 榆叶梅
+  "Rosa xanthina": {"花":"4-5","果":"8-10"}, // 黄刺玫
+  "Rosa Floribunda Group": {"花":"4-6,9-11"}, // 丰花月季
+  "Euonymus japonicus 'Aureomarginatus'": {"叶":"1-12","果":"9-11"}, // 金边黄杨
+  "Malus micromalus": {"花":"3-4","果":"8-9"}, // 西府海棠
+  "Ixora chinensis": {"花":"5-7"}, // 龙船花
+  "Codiaeum variegatum": {"叶":"1-12"}, // 变叶木
+  "Schefflera heptaphylla": {}, // 鹅掌柴
+  "Ficus microcarpa 'Golden Leaves'": {"叶":"1-12"}, // 黄金榕
+  "Ehretia microphylla": {"叶":"1-12"}, // 福建茶
+  "Jacaranda mimosifolia": {}, // 蓝花楹
+  "Cinnamomum japonicum": {"叶":"1-12","果":"9-10"}, // 天竺桂
+  "Celtis tetrandra": {}, // 滇朴
 }

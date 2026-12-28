@@ -52,6 +52,8 @@ function viewingNote(id){
   const note=read(id+'.html').match(/class="viewing-note">(.*?)<\/p>/)?.[1]
   if(!note)return ''
   const regions=[
+    ['昆明地区','Viewing times for Kunming. Weather and elevation can shift these dates.'],
+    ['北方或冷凉山地','Timing for northern China or cool mountain sites. Conditions in the Yangtze lowlands vary.'],
     ['华南','Warm southern China. Outdoor timing is unreliable in the Yangtze basin.'],
     ['西北','Desert poplar forests in northwestern China.'],
     ['地中海','Mediterranean conditions. Cone maturity varies by site.'],

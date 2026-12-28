@@ -209,6 +209,38 @@
   <url><loc>https://cityflora.org/dracontomelon-duperreanum</loc></url>
   <url><loc>https://cityflora.org/roystonea-regia</loc></url>
   <url><loc>https://cityflora.org/hibiscus-rosa-sinensis</loc></url>
+  <url><loc>https://cityflora.org/pinus-sylvestris-var-mongolica</loc></url>
+  <url><loc>https://cityflora.org/picea-asperata</loc></url>
+  <url><loc>https://cityflora.org/betula-platyphylla</loc></url>
+  <url><loc>https://cityflora.org/salix-matsudana</loc></url>
+  <url><loc>https://cityflora.org/prunus-sibirica</loc></url>
+  <url><loc>https://cityflora.org/prunus-davidiana</loc></url>
+  <url><loc>https://cityflora.org/syringa-amurensis</loc></url>
+  <url><loc>https://cityflora.org/ulmus-pumila-jinye</loc></url>
+  <url><loc>https://cityflora.org/ligustrum-obtusifolium</loc></url>
+  <url><loc>https://cityflora.org/cornus-alba</loc></url>
+  <url><loc>https://cityflora.org/spiraea-thunbergii</loc></url>
+  <url><loc>https://cityflora.org/forsythia-mandshurica</loc></url>
+  <url><loc>https://cityflora.org/clivia-miniata</loc></url>
+  <url><loc>https://cityflora.org/phalaenopsis-aphrodite</loc></url>
+  <url><loc>https://cityflora.org/hylotelephium-erythrostictum</loc></url>
+  <url><loc>https://cityflora.org/hosta-plantaginea</loc></url>
+  <url><loc>https://cityflora.org/symphyotrichum-novi-belgii</loc></url>
+  <url><loc>https://cityflora.org/orychophragmus-violaceus</loc></url>
+  <url><loc>https://cityflora.org/dendrobium-nobile</loc></url>
+  <url><loc>https://cityflora.org/prunus-triloba</loc></url>
+  <url><loc>https://cityflora.org/rosa-xanthina</loc></url>
+  <url><loc>https://cityflora.org/rosa-floribunda-group</loc></url>
+  <url><loc>https://cityflora.org/euonymus-japonicus-aureomarginatus</loc></url>
+  <url><loc>https://cityflora.org/malus-micromalus</loc></url>
+  <url><loc>https://cityflora.org/ixora-chinensis</loc></url>
+  <url><loc>https://cityflora.org/codiaeum-variegatum</loc></url>
+  <url><loc>https://cityflora.org/schefflera-heptaphylla</loc></url>
+  <url><loc>https://cityflora.org/ficus-microcarpa-golden-leaves</loc></url>
+  <url><loc>https://cityflora.org/ehretia-microphylla</loc></url>
+  <url><loc>https://cityflora.org/jacaranda-mimosifolia</loc></url>
+  <url><loc>https://cityflora.org/cinnamomum-japonicum</loc></url>
+  <url><loc>https://cityflora.org/celtis-tetrandra</loc></url>
   <url><loc>https://cityflora.org/en/</loc></url>
   <url><loc>https://cityflora.org/en/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/en/magnolia-denudata</loc></url>
@@ -418,4 +450,36 @@
   <url><loc>https://cityflora.org/en/dracontomelon-duperreanum</loc></url>
   <url><loc>https://cityflora.org/en/roystonea-regia</loc></url>
   <url><loc>https://cityflora.org/en/hibiscus-rosa-sinensis</loc></url>
+  <url><loc>https://cityflora.org/en/pinus-sylvestris-var-mongolica</loc></url>
+  <url><loc>https://cityflora.org/en/picea-asperata</loc></url>
+  <url><loc>https://cityflora.org/en/betula-platyphylla</loc></url>
+  <url><loc>https://cityflora.org/en/salix-matsudana</loc></url>
+  <url><loc>https://cityflora.org/en/prunus-sibirica</loc></url>
+  <url><loc>https://cityflora.org/en/prunus-davidiana</loc></url>
+  <url><loc>https://cityflora.org/en/syringa-amurensis</loc></url>
+  <url><loc>https://cityflora.org/en/ulmus-pumila-jinye</loc></url>
+  <url><loc>https://cityflora.org/en/ligustrum-obtusifolium</loc></url>
+  <url><loc>https://cityflora.org/en/cornus-alba</loc></url>
+  <url><loc>https://cityflora.org/en/spiraea-thunbergii</loc></url>
+  <url><loc>https://cityflora.org/en/forsythia-mandshurica</loc></url>
+  <url><loc>https://cityflora.org/en/clivia-miniata</loc></url>
+  <url><loc>https://cityflora.org/en/phalaenopsis-aphrodite</loc></url>
+  <url><loc>https://cityflora.org/en/hylotelephium-erythrostictum</loc></url>
+  <url><loc>https://cityflora.org/en/hosta-plantaginea</loc></url>
+  <url><loc>https://cityflora.org/en/symphyotrichum-novi-belgii</loc></url>
+  <url><loc>https://cityflora.org/en/orychophragmus-violaceus</loc></url>
+  <url><loc>https://cityflora.org/en/dendrobium-nobile</loc></url>
+  <url><loc>https://cityflora.org/en/prunus-triloba</loc></url>
+  <url><loc>https://cityflora.org/en/rosa-xanthina</loc></url>
+  <url><loc>https://cityflora.org/en/rosa-floribunda-group</loc></url>
+  <url><loc>https://cityflora.org/en/euonymus-japonicus-aureomarginatus</loc></url>
+  <url><loc>https://cityflora.org/en/malus-micromalus</loc></url>
+  <url><loc>https://cityflora.org/en/ixora-chinensis</loc></url>
+  <url><loc>https://cityflora.org/en/codiaeum-variegatum</loc></url>
+  <url><loc>https://cityflora.org/en/schefflera-heptaphylla</loc></url>
+  <url><loc>https://cityflora.org/en/ficus-microcarpa-golden-leaves</loc></url>
+  <url><loc>https://cityflora.org/en/ehretia-microphylla</loc></url>
+  <url><loc>https://cityflora.org/en/jacaranda-mimosifolia</loc></url>
+  <url><loc>https://cityflora.org/en/cinnamomum-japonicum</loc></url>
+  <url><loc>https://cityflora.org/en/celtis-tetrandra</loc></url>
 </urlset>

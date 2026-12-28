@@ -3533,5 +3533,549 @@ module.exports = {
       "Many cultivars rarely set fruit"
     ],
     "area": "Widely cultivated in the tropics and subtropics. It forms flowering hedges in southern China and is grown in containers with winter protection in the Yangtze basin."
+  },
+  "Pinus sylvestris var. mongolica": {
+    "name": "Mongolian Scots pine",
+    "alias": "Mongolian pine",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "This cold-hardy variety of Scots pine develops a rounded crown as its branches spread with age. It is planted in shelterbelts on sandy ground.",
+    "features": [
+      "Follow the trunk upward from deeply fissured dark bark to thin orange-yellow flakes.",
+      "Twisted needles grow in pairs and measure 4–9 cm. The short, egg-shaped cones have raised scale tips."
+    ],
+    "viewing": [
+      "Late spring pollen cones",
+      "Year-round, especially winter",
+      "Mature cones in autumn"
+    ],
+    "area": "Native stands occur in the Greater Khingan Range and the sandy lands of Hulunbuir, extending into Mongolia and Russia."
+  },
+  "Picea asperata": {
+    "name": "Dragon spruce",
+    "alias": "Chinese spruce",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "This evergreen has tiered branches and a conical crown. Its cylindrical seed cones hang near the ends of the branches.",
+    "features": [
+      "The four-sided needles are 1–2 cm long. Each leaves a small woody peg on the twig when it falls.",
+      "Look for pendent cones and single needles. Pines have a sheath around each bundle of needles."
+    ],
+    "viewing": [
+      "Late spring to early summer",
+      "Year-round",
+      "Pendent cones in autumn"
+    ],
+    "area": "Endemic to China, in cool mountain forests of Gansu, Qinghai, Shaanxi and Sichuan, often alongside other conifers."
+  },
+  "Betula platyphylla": {
+    "name": "Asian white birch",
+    "alias": "Japanese white birch",
+    "family": "Betulaceae",
+    "leaf": "Ovate",
+    "intro": "Golden autumn foliage contrasts with the pale trunks. The cylindrical fruiting catkins break apart at maturity and release small winged nuts.",
+    "features": [
+      "Dark horizontal marks cross the white bark, which curls away naturally in thin sheets.",
+      "The triangular to ovate leaves are doubly toothed. Look for cylindrical fruiting catkins hanging from the twigs."
+    ],
+    "viewing": [
+      "Spring catkins",
+      "September–October",
+      "Late summer to autumn"
+    ],
+    "area": "Widespread in northeastern Asia, including northern China and the mountains of southwestern China. It colonizes forest gaps and clearings."
+  },
+  "Salix matsudana": {
+    "name": "Chinese willow",
+    "alias": "Hankow willow",
+    "family": "Salicaceae",
+    "leaf": "Lanceolate",
+    "intro": "This deciduous willow has a broad crown. Male and female catkins grow on separate trees. Capsules on female trees release cottony seeds in spring.",
+    "features": [
+      "Twigs usually point up or out, unlike the trailing sprays of weeping willow. Pruning can alter this outline.",
+      "Look for narrow, finely toothed leaves with paler undersides and short catkins among the emerging leaves."
+    ],
+    "viewing": [
+      "March–April",
+      "March–May",
+      "April–May on female trees"
+    ],
+    "area": "Common in northern China and planted in the Yangtze basin along streams, roads and village edges. It also tolerates drier sites."
+  },
+  "Prunus sibirica": {
+    "name": "Siberian apricot",
+    "alias": "Wild Siberian apricot",
+    "family": "Rosaceae",
+    "leaf": "Broadly ovate",
+    "intro": "This deciduous shrub or small tree flowers before leafing out. Unlike orchard apricots, its thin dry flesh splits open as the fruit ripens.",
+    "features": [
+      "Solitary white or pinkish flowers have short stalks and reddish sepals that fold back. Rounded leaves taper to a long point.",
+      "The flattened fruit measures 1.5–2.5 cm across. Its seam opens to expose a compressed stone."
+    ],
+    "viewing": [
+      "March–April",
+      "May–September",
+      "June–July"
+    ],
+    "area": "Found in northern China, Mongolia and Russia on sunny slopes, stony ground and woodland margins."
+  },
+  "Prunus davidiana": {
+    "name": "David’s peach",
+    "alias": "Chinese wild peach, Mountain peach",
+    "family": "Rosaceae",
+    "leaf": "Lanceolate",
+    "intro": "Known as Jingtao in northeastern China, this small deciduous tree bears white to pale pink flowers along bare branches before its leaves unfold.",
+    "features": [
+      "Single flowers with five petals sit close to the twig. Narrow leaves taper to a fine point and have sharp teeth.",
+      "The fuzzy round fruit is about 2 cm across, with little dry flesh around a deeply pitted stone."
+    ],
+    "viewing": [
+      "Around March, often April in the northeast",
+      "April–September",
+      "July–August"
+    ],
+    "area": "Native to slopes and open woods in northern, northwestern and southwestern China. Widely planted in northeastern cities, where it blooms later than in the Yangtze basin."
+  },
+  "Syringa amurensis": {
+    "name": "Amur tree lilac",
+    "alias": "Amur lilac",
+    "family": "Oleaceae",
+    "leaf": "Ovate",
+    "intro": "This deciduous small tree can also grow as a large shrub. Its broad creamy panicles open after most early lilacs have faded.",
+    "features": [
+      "Opposite leaves taper to short tips. Yellow anthers project beyond the very short tubes of the tiny flowers.",
+      "Look for clusters of oblong capsules in autumn. Short flower tubes and exposed anthers distinguish it from early lilac more reliably than color alone."
+    ],
+    "viewing": [
+      "May–June",
+      "May–September",
+      "September–October"
+    ],
+    "area": "Native to northeastern China, the Russian Far East and the Korean Peninsula. It grows in mixed woodland and stream valleys and is planted in northern cities."
+  },
+  "Ulmus pumila 'Jinye'": {
+    "name": "Golden Siberian elm",
+    "alias": "Jinye elm",
+    "family": "Ulmaceae",
+    "leaf": "Ovate",
+    "intro": "This golden cultivar of Siberian elm is grown as a grafted tree with a rounded crown or clipped into a low hedge.",
+    "features": [
+      "Alternate leaves have toothed edges and slightly uneven bases. Fresh growth in sun is usually brighter than shaded older foliage.",
+      "Spring samaras have a flat wing around a central seed. Green shoots below the graft may belong to the rootstock."
+    ],
+    "viewing": [
+      "March–April",
+      "April–October",
+      "April–May where fruit develops"
+    ],
+    "area": "Selected in China and widely planted in northern parks, residential gardens and streets. Light and pruning influence the color of new growth."
+  },
+  "Ligustrum obtusifolium": {
+    "name": "Border privet",
+    "alias": "Blunt-leaved privet",
+    "family": "Oleaceae",
+    "leaf": "Oblong",
+    "intro": "This densely branched deciduous shrub carries short sprays of white flowers in early summer and small black fruits in autumn. Clipped hedges may bear few flowers.",
+    "features": [
+      "Opposite oblong leaves often have blunt tips. Look closely for a dense covering of fine hairs on young twigs.",
+      "The white floral tube is longer than the lobes. Untrimmed shoots usually bear shorter flower clusters than those of Ligustrum quihoui."
+    ],
+    "viewing": [
+      "May–June",
+      "April–October",
+      "August–October"
+    ],
+    "area": "Native to northern and northeastern China, Korea and Japan, along streams, in valleys and at woodland edges."
+  },
+  "Cornus alba": {
+    "name": "Siberian dogwood",
+    "alias": "Red-barked dogwood",
+    "family": "Cornaceae",
+    "leaf": "Elliptic",
+    "intro": "This deciduous shrub forms thickets. After the autumn foliage drops, young red stems stand out in winter, especially in full sun.",
+    "features": [
+      "Opposite leaves have veins that curve toward the tip. Pale lenticels dot the red bark.",
+      "Flat clusters of small white flowers give way to milky white or bluish white drupes. The red color is most conspicuous on the stems."
+    ],
+    "viewing": [
+      "May–June",
+      "October–November for foliage, winter for red stems",
+      "August–October"
+    ],
+    "area": "Found in northern and northeastern China and parts of the Yangtze basin. Often planted beside ponds and lawns on moist soils."
+  },
+  "Spiraea thunbergii": {
+    "name": "Thunberg spirea",
+    "alias": "Baby’s breath spirea",
+    "family": "Rosaceae",
+    "leaf": "Lanceolate",
+    "intro": "Slender stems arch outward from the base of this deciduous shrub. Pearly buds open into a continuous spray of white flowers.",
+    "features": [
+      "Look for groups of three to seven flowers, each with five rounded petals. Small leaves often sit beneath the clusters.",
+      "The narrow leaves have fine teeth. After flowering, small dry follicles spread apart as they ripen."
+    ],
+    "viewing": [
+      "March–April",
+      "April–October",
+      "June–July"
+    ],
+    "area": "Native to eastern China and also cultivated farther north. Look for it on sunny banks and along lawns and paths."
+  },
+  "Forsythia mandshurica": {
+    "name": "Manchurian forsythia",
+    "alias": "Northeast Asian forsythia",
+    "family": "Oleaceae",
+    "leaf": "Broadly ovate",
+    "intro": "This hardy deciduous shrub bears golden flowers along its branches before the leaves fully expand in spring.",
+    "features": [
+      "Older shoots tend to stand upright and have greyish yellow bark. Green young twigs have four slight angles and scattered pale lenticels.",
+      "Flowers have four lobes. Leaves are often broader than those of Forsythia suspensa. A naturally broken twig reveals chambered pith between the nodes."
+    ],
+    "viewing": [
+      "March–April, later in colder areas",
+      "April–October",
+      "Autumn capsules"
+    ],
+    "area": "Recorded around Mount Fenghuang in Liaoning and cultivated in parks and gardens across northeastern China."
+  },
+  "Clivia miniata": {
+    "name": "Natal lily",
+    "alias": "Bush lily",
+    "family": "Amaryllidaceae",
+    "leaf": "Strap-shaped",
+    "intro": "This evergreen perennial sends a stout flower stalk up through a fan of broad leaves. An umbel of orange-red flowers opens at the top.",
+    "features": [
+      "Thick leaves grow in two ranks with overlapping bases, forming a flat fan.",
+      "Funnel-shaped flowers face out or up and usually have yellow throats. Clivia nobilis has narrower drooping flowers. Pollinated flowers can form round berries."
+    ],
+    "viewing": [
+      "February–April",
+      "Year-round",
+      "Autumn and winter after pollination"
+    ],
+    "area": "Native to woodland in South Africa. In the Yangtze basin it is typically grown in pots under filtered light and brought indoors for winter."
+  },
+  "Phalaenopsis aphrodite": {
+    "name": "Aphrodite’s moth orchid",
+    "alias": "White moth orchid",
+    "family": "Orchidaceae",
+    "leaf": "Elliptic",
+    "intro": "This white-flowered epiphyte represents the moth orchids in this guide. Its arching flower spike arises between thick leaves. Many colorful plants sold in shops are hybrids.",
+    "features": [
+      "Broad leaves form two rows on a short stem. Silvery aerial roots often turn green when wet.",
+      "Two broad petals spread like wings above a distinctive lip with yellow markings. Flowers open successively along the arching spike."
+    ],
+    "viewing": [
+      "March–May, earlier under forcing",
+      "Year-round",
+      "Capsules are rare indoors"
+    ],
+    "area": "Native to warm humid forests in Taiwan and the Philippines, where it grows on trees. Usually grown indoors or in greenhouses in the Yangtze basin."
+  },
+  "Hylotelephium erythrostictum": {
+    "name": "Garden stonecrop",
+    "alias": "Sedum erythrostictum",
+    "family": "Crassulaceae",
+    "leaf": "Oblong",
+    "intro": "This profile represents one of several plants called Jingtian in Chinese. Upright shoots emerge in spring and carry broad clusters of starry flowers in late summer and autumn.",
+    "features": [
+      "The fleshy, pale green leaves usually grow in opposite pairs. They have almost no stalk and a few teeth along the margins.",
+      "Look across the nearly level flower cluster. Each tiny bloom has five white or pale pink petals and ten stamens."
+    ],
+    "viewing": [
+      "August–October",
+      "April–October",
+      "Dry follicles in late autumn"
+    ],
+    "area": "Native to East Asia, including China, Korea and Japan. It grows on rocky slopes and is planted in well-drained borders and rock gardens."
+  },
+  "Hosta plantaginea": {
+    "name": "Fragrant plantain lily",
+    "alias": "August lily, Fragrant hosta",
+    "family": "Asparagaceae",
+    "leaf": "Heart-shaped",
+    "intro": "A perennial with a mound of broad leaves. In late summer tall stalks carry long white buds resembling the ornamental hairpins behind its Chinese name. The fragrant blooms open toward evening.",
+    "features": [
+      "Several pairs of raised veins arch from the heart-shaped base toward the leaf tip.",
+      "The pure white flowers are 10–13 cm long with a flaring tube. Hosta longipes usually has smaller lavender flowers and purple spots on the leaf stalks."
+    ],
+    "viewing": [
+      "July–September, especially at dusk",
+      "April–October",
+      "September–October"
+    ],
+    "area": "Native to China. In the Yangtze basin it grows in moist, lightly shaded gardens, beside woodland paths and near ponds."
+  },
+  "Symphyotrichum novi-belgii": {
+    "name": "New York aster",
+    "alias": "Michaelmas daisy",
+    "family": "Asteraceae",
+    "leaf": "Lanceolate",
+    "intro": "This perennial branches near the top of each stem. Each apparent bloom is a head of many florets. Garden selections also include pink, white and double forms.",
+    "features": [
+      "Narrow leaves alternate up the stem. The upper leaves are nearly stalkless and often clasp the stem with small ear-like lobes.",
+      "Blue-violet rays surround a disc of tiny yellow florets. Check the leaf bases and branching as well as the color when comparing similar asters."
+    ],
+    "viewing": [
+      "September–November",
+      "May–September",
+      "Late autumn to early winter"
+    ],
+    "area": "Native to eastern North America and widely cultivated. In the Yangtze basin it is often massed in sunny autumn borders."
+  },
+  "Orychophragmus violaceus": {
+    "name": "Chinese violet cress",
+    "alias": "February orchid, Chinese violet mustard",
+    "family": "Brassicaceae",
+    "leaf": "Pinnately lobed",
+    "intro": "Despite the name February orchid, this annual or biennial belongs to the mustard family. Its violet flowers carpet open woodland around the second lunar month.",
+    "features": [
+      "Four petals form a cross. The lowest flowers open first, so young pods and unopened buds often share a stem.",
+      "Lower leaves have a large terminal lobe. Upper leaves clasp the stem. The long, slender pods have distinct lengthwise ridges."
+    ],
+    "viewing": [
+      "March–May",
+      "Late winter to early spring",
+      "May–June"
+    ],
+    "area": "Found along roadsides, woodland margins and slopes in northern, eastern and central China. Often planted under deciduous trees in the lower Yangtze basin."
+  },
+  "Dendrobium nobile": {
+    "name": "Noble dendrobium",
+    "alias": "Noble orchid, Nobile dendrobium",
+    "family": "Orchidaceae",
+    "leaf": "Oblong",
+    "intro": "This species represents the many orchids sold as dendrobiums. The fleshy canes store water and can bloom even after their leaves have fallen.",
+    "features": [
+      "Slightly flattened canes have distinct joints. Alternate leaves sheath the stem at the base and often have an uneven notch at the tip.",
+      "One to four flowers emerge at a node on the upper part of an older cane. White petals often have purple tips, and the broad lip bears a deep maroon patch."
+    ],
+    "viewing": [
+      "March–May",
+      "Spring and summer",
+      "Capsules are uncommon indoors"
+    ],
+    "area": "Native to tropical and subtropical Asia, including southwestern and southern China. It grows on trunks and rocks and is often kept indoors in the Yangtze basin."
+  },
+  "Prunus triloba": {
+    "name": "Flowering almond",
+    "alias": "Three-lobed flowering almond",
+    "family": "Rosaceae",
+    "leaf": "Obovate",
+    "intro": "This deciduous shrub sometimes grows into a small tree. Pink flowers crowd the previous year’s shoots before the leaves expand. Double forms are common in gardens.",
+    "features": [
+      "Leaves are often widest above the middle, with coarse or double teeth and sometimes three shallow lobes near the tip.",
+      "Short-stalked flowers appear singly or in pairs. Fertile plants bear round, finely hairy red drupes in early summer."
+    ],
+    "viewing": [
+      "March–April",
+      "April–October",
+      "June–July, scarce on double forms"
+    ],
+    "area": "Found on slopes and woodland edges in northern and northeastern China. Often planted in sunny gardens and parks in the Yangtze basin."
+  },
+  "Rosa xanthina": {
+    "name": "Manchu rose",
+    "alias": "Yellow rose of China",
+    "family": "Rosaceae",
+    "leaf": "Pinnately compound",
+    "intro": "This deciduous shrub carries bright yellow flowers along arching branches in late spring. Single forms have five broad petals, while double forms are also grown in gardens.",
+    "features": [
+      "Count the seven to thirteen small, toothed leaflets. Paired prickles often sit just below the leaf stalk.",
+      "Flowers usually stand alone at the tips of short shoots. A ring of yellow stamens surrounds the center of single blooms. Round hips ripen orange-red."
+    ],
+    "viewing": [
+      "April–May",
+      "April–October",
+      "August–October, mainly on single forms"
+    ],
+    "area": "Found on slopes, in scrub and at forest margins in northern China. This hardy rose is often used for flowering hedges and is also grown in the Yangtze basin."
+  },
+  "Rosa Floribunda Group": {
+    "name": "Floribunda rose",
+    "alias": "Cluster-flowered rose",
+    "family": "Rosaceae",
+    "leaf": "Pinnately compound",
+    "intro": "Floribundas are a group of garden roses. Many compact cultivars flower repeatedly, with buds, opening blooms and fully open flowers sharing a shoot.",
+    "features": [
+      "Follow the flower stalks down to their common branch. Clusters of blooms are a useful clue when comparing them with large roses often borne singly.",
+      "Leaflets have toothed edges. Both single and double forms occur in many colors. A planting label helps confirm the cultivar."
+    ],
+    "viewing": [
+      "April–June and September–November",
+      "April–November",
+      "Autumn and winter if hips are allowed to set"
+    ],
+    "area": "Bred for gardens and cultivated worldwide, including mass plantings in parks and street borders throughout the Yangtze basin."
+  },
+  "Euonymus japonicus 'Aureomarginatus'": {
+    "name": "Golden Japanese spindle",
+    "alias": "Gold-edged Japanese euonymus",
+    "family": "Celastraceae",
+    "leaf": "Elliptic",
+    "intro": "This evergreen cultivar of Japanese spindle has green leaf centers framed by irregular golden margins. Fresh shoots make the edging particularly visible after trimming.",
+    "features": [
+      "Leaves grow in opposite pairs. Look closely at the glossy blades for fine teeth along the yellow border. Chinese box has smooth leaf margins.",
+      "Untrimmed shoots can bear tiny greenish flowers at the leaf axils. Pink capsules split to reveal seeds covered in orange-red arils."
+    ],
+    "viewing": [
+      "May–June",
+      "Year-round, especially spring growth",
+      "September–November on untrimmed shoots"
+    ],
+    "area": "Grown in eastern and central China and Japan. It is a common hedge and edging plant in the Yangtze basin. Repeated clipping reduces flowering and fruiting."
+  },
+  "Malus micromalus": {
+    "name": "Xifu crabapple",
+    "alias": "Midget crabapple",
+    "family": "Rosaceae",
+    "leaf": "Elliptic",
+    "intro": "A small deciduous tree with ascending branches. Deep pink buds open into progressively paler flowers, often producing several shades in a single cluster.",
+    "features": [
+      "Look for four to seven flowers near the end of a short shoot. The flower stalks spread outward, holding the blossoms upright or facing sideways.",
+      "Elliptic leaves have finely toothed edges. Red apple-like fruits measure about 1–1.5 cm across. Compare fruit size and branch posture when identifying similar crabapples."
+    ],
+    "viewing": [
+      "March–April",
+      "April–October",
+      "August–September"
+    ],
+    "area": "Recorded in northern and western China, including Hebei, Shaanxi and Yunnan. Widely planted in gardens and along paths in the Yangtze basin."
+  },
+  "Ixora chinensis": {
+    "name": "Chinese ixora",
+    "alias": "Chinese jungle geranium",
+    "family": "Rubiaceae",
+    "leaf": "Lanceolate",
+    "intro": "This evergreen shrub carries dense clusters of small red flowers at the ends of its branches. Slender buds open into flat stars.",
+    "features": [
+      "Look sideways to see the long tube extending beyond the calyx. From above, each flower usually has four spreading lobes.",
+      "Leaves grow in opposite pairs on very short stalks. The lateral veins curve together near the margins. Small round fruits darken as they ripen."
+    ],
+    "viewing": [
+      "May–July, sometimes into autumn",
+      "Year-round",
+      "Summer and autumn where fruit develops"
+    ],
+    "area": "Found in southern China and Southeast Asia. Common as a flowering hedge in the south and grown in pots with winter protection in the Yangtze basin."
+  },
+  "Codiaeum variegatum": {
+    "name": "Garden croton",
+    "alias": "Variegated croton",
+    "family": "Euphorbiaceae",
+    "leaf": "Elliptic",
+    "intro": "Cultivars of this evergreen shrub range from broad-leaved forms to plants with narrow or twisted blades. Young and mature leaves can differ in color on a single shoot.",
+    "features": [
+      "The leathery leaves alternate along the stem. Yellow, orange or red markings trace the veins or form scattered spots.",
+      "Slender flower clusters emerge from the leaf axils. Male and female flowers grow on separate clusters on the same plant."
+    ],
+    "viewing": [
+      "September–October",
+      "Year-round in good light",
+      "October–December, rare indoors"
+    ],
+    "area": "Native to parts of Southeast Asia and Oceania. Used outdoors in southern China and grown in bright rooms or greenhouses in the Yangtze basin."
+  },
+  "Schefflera heptaphylla": {
+    "name": "Chinese umbrella tree",
+    "alias": "Ivy tree",
+    "family": "Araliaceae",
+    "leaf": "Palmately compound",
+    "intro": "This evergreen can grow as a shrub or tree. Its leaflets spread like umbrella ribs. In southern China large sprays of small flowers appear as winter approaches.",
+    "features": [
+      "Follow a long leaf stalk to the six to nine leaflets radiating from its tip. Each has its own stalk, often longest on the central leaflet.",
+      "Small flowers form umbels along branching sprays. The purple-black fruits retain the same spoke-like arrangement."
+    ],
+    "viewing": [
+      "October–December",
+      "Year-round",
+      "December–February"
+    ],
+    "area": "Native to southern China and parts of Southeast Asia. Found in valleys and at woodland margins and planted in gardens and along streets."
+  },
+  "Ficus microcarpa 'Golden Leaves'": {
+    "name": "Golden banyan",
+    "alias": "Golden Chinese banyan",
+    "family": "Moraceae",
+    "leaf": "Elliptic",
+    "intro": "This cultivar of Chinese banyan bears vivid yellow new growth. Older leaves often turn yellow-green or green, so a fresh flush after pruning lights up the outer canopy.",
+    "features": [
+      "Follow a sunny shoot inward from its tip to see the change in color. Glossy, smooth-edged leaves alternate along the twig.",
+      "Small figs sometimes sit close to the twig in the leaf axils. Unlike gold-edged Japanese spindle, the whole young blade can be yellow and the leaves are alternate."
+    ],
+    "viewing": [
+      "Flowers hidden inside figs",
+      "Year-round, especially spring and summer flushes",
+      "Irregular in warm areas, scarce on clipped plants"
+    ],
+    "area": "The parent species is widespread in tropical and subtropical Asia. In southern China the cultivar is grown as a street tree or clipped into hedges and rounded shrubs."
+  },
+  "Ehretia microphylla": {
+    "name": "Fukien tea tree",
+    "alias": "Fujian tea, Philippine tea tree",
+    "family": "Boraginaceae",
+    "leaf": "Obovate",
+    "intro": "This densely branched evergreen shrub is often trained as bonsai or clipped into hedges. White flowers and fruits at different stages can share a branch.",
+    "features": [
+      "Small leaves crowd the short shoots. The blades are widest near the rounded tip, with a few coarse teeth and tiny pale dots on the surface.",
+      "Small white flowers have five lobes. Round drupes change from green to yellow or red against the dark foliage."
+    ],
+    "viewing": [
+      "Repeated bloom in warm conditions",
+      "Year-round",
+      "Fruits ripen in succession after flowering"
+    ],
+    "area": "Found in lowland plains and hills in Guangdong, Taiwan and other warm regions. Grown as a hedge in southern China and as bonsai in the Yangtze basin."
+  },
+  "Jacaranda mimosifolia": {
+    "name": "Blue jacaranda",
+    "alias": "Fern tree",
+    "family": "Bignoniaceae",
+    "leaf": "Bipinnate",
+    "intro": "This broad-crowned tree carries sprays of violet-blue flowers at the branch tips. Each curved tube widens into a bell with five rounded lobes.",
+    "features": [
+      "Each opposite leaf divides into paired side branches, each lined with two rows of tiny leaflets. The effect resembles a fern frond.",
+      "The flat, round woody capsule opens into two discs. Royal poinciana has similarly fine foliage but bears long pods."
+    ],
+    "viewing": [
+      "April–May",
+      "May–October",
+      "Autumn and winter for persistent capsules"
+    ],
+    "area": "Native to South America and planted in Yunnan, Guangxi and Fujian. Common along streets in Kunming. Flowering is less reliable in colder parts of the Yangtze basin."
+  },
+  "Cinnamomum japonicum": {
+    "name": "Japanese cinnamon",
+    "alias": "Japanese cinnamon tree",
+    "family": "Lauraceae",
+    "leaf": "Oblong",
+    "intro": "This evergreen has slender reddish twigs and glossy leathery leaves. Small yellow-green flowers open in branched clusters in the leaf axils in spring.",
+    "features": [
+      "Hold a leaf against the light. Two strong lateral veins usually leave the midrib about 1–1.5 cm above the blade base and curve toward the tip.",
+      "Leaves are often nearly opposite but may alternate near the shoot tip. Look for a grey-green underside and oblong fruits resting in shallow cups when comparing it with camphor trees."
+    ],
+    "viewing": [
+      "April–May",
+      "Year-round, especially spring",
+      "Autumn"
+    ],
+    "area": "Found in parts of coastal eastern China and Japan. It grows in warm, moist woodland and is planted in gardens and streets in the lower Yangtze basin."
+  },
+  "Celtis tetrandra": {
+    "name": "Yunnan hackberry",
+    "alias": "Four-stamen hackberry",
+    "family": "Cannabaceae",
+    "leaf": "Ovate",
+    "intro": "This deciduous shade tree has a broad, dense crown. Small flowers appear in the leaf axils as the new foliage unfolds. The name used here follows the Yunnan urban planting list.",
+    "features": [
+      "Alternate leaves often have an uneven base with one side rounder than the other. The tip sometimes extends into a short tail.",
+      "Follow the slender stalk from a leaf axil to a small round drupe. Trees commonly seen in Kunming often bear blue-black ripe fruit. Compare fruit color, stalks and leaf tips with Chinese hackberry."
+    ],
+    "viewing": [
+      "March–April",
+      "April–October",
+      "September–October"
+    ],
+    "area": "Found in central and northwestern Yunnan and southern Sichuan. Common along streets and in gardens in Kunming, it also grows on limestone slopes."
   }
 }

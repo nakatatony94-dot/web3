@@ -23,7 +23,7 @@ module.exports=function writeMeta({plants,profiles,root,read,save}){
         const entity=json.mainEntity
         entity.alternateName=[...new Set([p.zh,p.name,p.alias,...p.aliases.split(' ')].filter(Boolean))]
         entity.image=json.image
-        entity.taxonRank=p.latin.includes(' var. ')?'variety':p.latin.includes(' f. ')?'form':'species'
+        entity.taxonRank=p.latin.endsWith(' Group')?'cultivar group':p.latin.includes("'")?'cultivar':p.latin.includes(' var. ')?'variety':p.latin.includes(' f. ')?'form':'species'
         entity.parentTaxon={'@type':'Taxon',name:p.latin.split(' ')[0],taxonRank:'genus'}
       }else{
         json.mainEntity={'@type':'ItemList',numberOfItems:profiles.length,itemListElement:profiles.map((item,i)=>({
