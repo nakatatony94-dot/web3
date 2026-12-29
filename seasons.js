@@ -241,4 +241,36 @@ const viewingCalendar = {
   "Jacaranda mimosifolia": {}, // 蓝花楹
   "Cinnamomum japonicum": {"叶":"1-12","果":"9-10"}, // 天竺桂
   "Celtis tetrandra": {}, // 滇朴
+  "Taxus chinensis": {"叶":"1-12","果":"9-11"}, // 红豆杉
+  "Podocarpus macrophyllus": {"叶":"1-12","果":"8-10"}, // 罗汉松
+  "Araucaria cunninghamii": {"叶":"1-12"}, // 南洋杉
+  "Cryptomeria fortunei": {"叶":"1-12","果":"10-11"}, // 柳杉
+  "Abies fabri": {}, // 冷杉
+  "Larix gmelinii": {}, // 落叶松
+  "Chionanthus retusus": {"花":"4-5","果":"9-11"}, // 流苏
+  "Liriodendron tulipifera": {"花":"5-6","叶":"10-11","果":"9-10"}, // 北美鹅掌楸
+  "Bischofia polycarpa": {"叶":"10-11","果":"10-11"}, // 重阳木
+  "Tamarix ramosissima": {}, // 红柳
+  "Robinia pseudoacacia": {"花":"4-5","叶":"5-9","果":"9-11"}, // 洋槐
+  "Viburnum odoratissimum var. awabuki": {"花":"5-6","叶":"1-12","果":"8-10"}, // 珊瑚树
+  "Ailanthus altissima": {"叶":"5-9","果":"8-11"}, // 臭椿
+  "Toona sinensis": {"叶":"3-5","果":"10-12"}, // 香椿
+  "Eucommia ulmoides": {"叶":"5-10","果":"9-11"}, // 杜仲
+  "Eucalyptus globulus": {"叶":"1-12"}, // 桉树
+  "Juglans regia": {"叶":"5-9","果":"8-10"}, // 核桃树
+  "Morella rubra": {"叶":"1-12","果":"6-7"}, // 杨梅
+  "Crataegus pinnatifida": {"花":"4-5","叶":"5-9","果":"9-10"}, // 山楂树
+  "Pyrus pyrifolia": {"花":"3-4","果":"7-10"}, // 梨树
+  "Ziziphus jujuba": {"叶":"5-9","果":"8-10"}, // 枣树
+  "Mahonia fortunei": {"花":"7-9","叶":"1-12","果":"9-11"}, // 十大功劳
+  "Distylium racemosum": {"花":"3-5","叶":"1-12"}, // 蚊母树
+  "Aucuba japonica 'Variegata'": {"叶":"1-12","果":"11-2"}, // 洒金东瀛珊瑚
+  "Ilex crenata 'Convexa'": {"叶":"1-12","果":"10-12"}, // 龟甲冬青
+  "Ilex cornuta 'Fortunei'": {"叶":"1-12","果":"10-2"}, // 无刺枸骨
+  "Juniperus sabina": {"叶":"1-12"}, // 沙地柏
+  "Juniperus procumbens": {"叶":"1-12"}, // 铺地柏
+  "Taxus cuspidata var. nana": {"叶":"1-12","果":"9-10"}, // 矮紫杉
+  "Yucca gloriosa": {"花":"6-10","叶":"1-12"}, // 凤尾兰
+  "Platycladus orientalis 'Sieboldii'": {"叶":"1-12"}, // 千头柏
+  "Yucca filamentosa": {"花":"6-8","叶":"1-12"}, // 丝兰
 }

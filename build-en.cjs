@@ -52,6 +52,7 @@ function viewingNote(id){
   const note=read(id+'.html').match(/class="viewing-note">(.*?)<\/p>/)?.[1]
   if(!note)return ''
   const regions=[
+    ['西北地区河滩','River flats and sandy habitats of northwestern China.'],
     ['昆明地区','Viewing times for Kunming. Weather and elevation can shift these dates.'],
     ['北方或冷凉山地','Timing for northern China or cool mountain sites. Conditions in the Yangtze lowlands vary.'],
     ['华南','Warm southern China. Outdoor timing is unreliable in the Yangtze basin.'],
@@ -74,6 +75,9 @@ fs.mkdirSync('en',{recursive:true})
 let cards=''
 for(const p of profiles){
   const {id,latin,name,zh,img}=p
+  const compareId=read(id+'.html').match(/<a href="([a-z0-9-]+)\.html">对照观察/)?.[1]
+  const related=compareId && profiles.find(item=>item.id===compareId)
+  const comparison=related?'<p><a href="'+related.id+'.html">Compare with '+related.name+'</a></p>':''
   const head=header(id,name+' ('+latin+') | City Flora',p.intro,{'@type':'Taxon',name:latin,alternateName:[name,zh,p.alias],image:root+img})
   const refs=[...read(id+'.html').split('<h2>参考资料</h2>').pop().matchAll(/href="(https:[^"]+)"/g)].map(([,url])=>'<a href="'+url+'">'+(links[new URL(url).hostname]||new URL(url).hostname)+'</a>').join(' · ')
   const gallery=photoTools.markup(id,name,photoTools.list(id),true)
@@ -82,7 +86,7 @@ for(const p of profiles){
   const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
   const body=`<i lang="la">${latin}</i>${tags(p)}<p>${p.family} · ${latin.split(' ')[0]} · ${p.type}<br>Other name · ${p.alias}</p>
 <h2>${lichen?'Lichen biology':'Botanical description'}</h2><p>${p.intro}</p>
-<h2>How to identify it</h2><ul>${p.features.map(f=>'<li>'+f+'</li>').join('')}</ul>
+<h2>How to identify it</h2><ul>${p.features.map(f=>'<li>'+f+'</li>').join('')}</ul>${comparison}
 <h2>When to look</h2>${times}${viewingNote(id)}
 <h2>Distribution and habitat</h2><p>${p.area}</p>`
   save('en/'+id+'.html',head+`<main class="wrap"><aside><img src="../${img}" alt="${name} illustration">AI illustration for reference</aside>

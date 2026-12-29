@@ -241,6 +241,38 @@
   <url><loc>https://cityflora.org/jacaranda-mimosifolia</loc></url>
   <url><loc>https://cityflora.org/cinnamomum-japonicum</loc></url>
   <url><loc>https://cityflora.org/celtis-tetrandra</loc></url>
+  <url><loc>https://cityflora.org/taxus-chinensis</loc></url>
+  <url><loc>https://cityflora.org/podocarpus-macrophyllus</loc></url>
+  <url><loc>https://cityflora.org/araucaria-cunninghamii</loc></url>
+  <url><loc>https://cityflora.org/cryptomeria-fortunei</loc></url>
+  <url><loc>https://cityflora.org/abies-fabri</loc></url>
+  <url><loc>https://cityflora.org/larix-gmelinii</loc></url>
+  <url><loc>https://cityflora.org/chionanthus-retusus</loc></url>
+  <url><loc>https://cityflora.org/liriodendron-tulipifera</loc></url>
+  <url><loc>https://cityflora.org/bischofia-polycarpa</loc></url>
+  <url><loc>https://cityflora.org/tamarix-ramosissima</loc></url>
+  <url><loc>https://cityflora.org/robinia-pseudoacacia</loc></url>
+  <url><loc>https://cityflora.org/viburnum-odoratissimum-var-awabuki</loc></url>
+  <url><loc>https://cityflora.org/ailanthus-altissima</loc></url>
+  <url><loc>https://cityflora.org/toona-sinensis</loc></url>
+  <url><loc>https://cityflora.org/eucommia-ulmoides</loc></url>
+  <url><loc>https://cityflora.org/eucalyptus-globulus</loc></url>
+  <url><loc>https://cityflora.org/juglans-regia</loc></url>
+  <url><loc>https://cityflora.org/morella-rubra</loc></url>
+  <url><loc>https://cityflora.org/crataegus-pinnatifida</loc></url>
+  <url><loc>https://cityflora.org/pyrus-pyrifolia</loc></url>
+  <url><loc>https://cityflora.org/ziziphus-jujuba</loc></url>
+  <url><loc>https://cityflora.org/mahonia-fortunei</loc></url>
+  <url><loc>https://cityflora.org/distylium-racemosum</loc></url>
+  <url><loc>https://cityflora.org/aucuba-japonica-variegata</loc></url>
+  <url><loc>https://cityflora.org/ilex-crenata-convexa</loc></url>
+  <url><loc>https://cityflora.org/ilex-cornuta-fortunei</loc></url>
+  <url><loc>https://cityflora.org/juniperus-sabina</loc></url>
+  <url><loc>https://cityflora.org/juniperus-procumbens</loc></url>
+  <url><loc>https://cityflora.org/taxus-cuspidata-var-nana</loc></url>
+  <url><loc>https://cityflora.org/yucca-gloriosa</loc></url>
+  <url><loc>https://cityflora.org/platycladus-orientalis-sieboldii</loc></url>
+  <url><loc>https://cityflora.org/yucca-filamentosa</loc></url>
   <url><loc>https://cityflora.org/en/</loc></url>
   <url><loc>https://cityflora.org/en/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/en/magnolia-denudata</loc></url>
@@ -482,4 +514,36 @@
   <url><loc>https://cityflora.org/en/jacaranda-mimosifolia</loc></url>
   <url><loc>https://cityflora.org/en/cinnamomum-japonicum</loc></url>
   <url><loc>https://cityflora.org/en/celtis-tetrandra</loc></url>
+  <url><loc>https://cityflora.org/en/taxus-chinensis</loc></url>
+  <url><loc>https://cityflora.org/en/podocarpus-macrophyllus</loc></url>
+  <url><loc>https://cityflora.org/en/araucaria-cunninghamii</loc></url>
+  <url><loc>https://cityflora.org/en/cryptomeria-fortunei</loc></url>
+  <url><loc>https://cityflora.org/en/abies-fabri</loc></url>
+  <url><loc>https://cityflora.org/en/larix-gmelinii</loc></url>
+  <url><loc>https://cityflora.org/en/chionanthus-retusus</loc></url>
+  <url><loc>https://cityflora.org/en/liriodendron-tulipifera</loc></url>
+  <url><loc>https://cityflora.org/en/bischofia-polycarpa</loc></url>
+  <url><loc>https://cityflora.org/en/tamarix-ramosissima</loc></url>
+  <url><loc>https://cityflora.org/en/robinia-pseudoacacia</loc></url>
+  <url><loc>https://cityflora.org/en/viburnum-odoratissimum-var-awabuki</loc></url>
+  <url><loc>https://cityflora.org/en/ailanthus-altissima</loc></url>
+  <url><loc>https://cityflora.org/en/toona-sinensis</loc></url>
+  <url><loc>https://cityflora.org/en/eucommia-ulmoides</loc></url>
+  <url><loc>https://cityflora.org/en/eucalyptus-globulus</loc></url>
+  <url><loc>https://cityflora.org/en/juglans-regia</loc></url>
+  <url><loc>https://cityflora.org/en/morella-rubra</loc></url>
+  <url><loc>https://cityflora.org/en/crataegus-pinnatifida</loc></url>
+  <url><loc>https://cityflora.org/en/pyrus-pyrifolia</loc></url>
+  <url><loc>https://cityflora.org/en/ziziphus-jujuba</loc></url>
+  <url><loc>https://cityflora.org/en/mahonia-fortunei</loc></url>
+  <url><loc>https://cityflora.org/en/distylium-racemosum</loc></url>
+  <url><loc>https://cityflora.org/en/aucuba-japonica-variegata</loc></url>
+  <url><loc>https://cityflora.org/en/ilex-crenata-convexa</loc></url>
+  <url><loc>https://cityflora.org/en/ilex-cornuta-fortunei</loc></url>
+  <url><loc>https://cityflora.org/en/juniperus-sabina</loc></url>
+  <url><loc>https://cityflora.org/en/juniperus-procumbens</loc></url>
+  <url><loc>https://cityflora.org/en/taxus-cuspidata-var-nana</loc></url>
+  <url><loc>https://cityflora.org/en/yucca-gloriosa</loc></url>
+  <url><loc>https://cityflora.org/en/platycladus-orientalis-sieboldii</loc></url>
+  <url><loc>https://cityflora.org/en/yucca-filamentosa</loc></url>
 </urlset>

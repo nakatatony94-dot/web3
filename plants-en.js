@@ -4077,5 +4077,549 @@ module.exports = {
       "September–October"
     ],
     "area": "Found in central and northwestern Yunnan and southern Sichuan. Common along streets and in gardens in Kunming, it also grows on limestone slopes."
+  },
+  "Taxus chinensis": {
+    "name": "Chinese yew",
+    "alias": "China yew",
+    "family": "Taxaceae",
+    "leaf": "Linear",
+    "intro": "This evergreen bears bright red cups on female trees in autumn. Each fleshy aril surrounds a single seed and remains open at the top.",
+    "features": [
+      "Slightly curved leaves spread in two ranks on side shoots. Two pale bands run along the underside.",
+      "Look down into the red cup to see the seed tip. In Buddhist pine the seed sits above a fleshy base."
+    ],
+    "viewing": [
+      "Spring pollen cones",
+      "Year-round",
+      "Red arils in September–November"
+    ],
+    "area": "Found on shaded slopes and in moist valleys in central and southwestern China. Also planted in gardens."
+  },
+  "Podocarpus macrophyllus": {
+    "name": "Buddhist pine",
+    "alias": "Bigleaf podocarp",
+    "family": "Podocarpaceae",
+    "leaf": "Lanceolate",
+    "intro": "An evergreen tree often pruned into tiers in gardens. The rounded seed and swollen base together resemble a seated figure.",
+    "features": [
+      "Narrow leaves crowd the shoot tips. A raised midrib runs down each smooth-edged blade.",
+      "A dark purple seed with a pale bloom sits on a red, fleshy receptacle on female trees."
+    ],
+    "viewing": [
+      "April–May pollen cones",
+      "Year-round, especially spring",
+      "Red receptacles in August–October"
+    ],
+    "area": "Found in woodlands south of the Yangtze and widely planted beside garden walls and rockeries."
+  },
+  "Araucaria cunninghamii": {
+    "name": "Hoop pine",
+    "alias": "Queensland pine",
+    "family": "Araucariaceae",
+    "leaf": "Awl-shaped",
+    "intro": "A tall evergreen with a straight trunk and tiers of spreading branches. Young crowns have a distinctive tapering outline.",
+    "features": [
+      "Juvenile shoots bear narrow pointed leaves. Short triangular leaves overlap closely on mature reproductive branches.",
+      "Broad egg-shaped cones have spirally arranged scales with recurved tips. Potted juveniles seldom bear cones."
+    ],
+    "viewing": [
+      "Pollen cones on mature trees",
+      "Year-round",
+      "Cone maturity varies by site"
+    ],
+    "area": "Native to eastern Australia and New Guinea. Planted outdoors in southern China and under cover in colder regions."
+  },
+  "Cryptomeria fortunei": {
+    "name": "Chinese cedar",
+    "alias": "Chinese cryptomeria",
+    "family": "Cupressaceae",
+    "leaf": "Awl-shaped",
+    "intro": "Reddish brown bark peels away in long fibrous strips. Fine shoots often droop from the spreading branches of this evergreen.",
+    "features": [
+      "Spirally arranged leaves curve inward at the tip. Their bases extend down the twig, giving the shoot a brush-like outline.",
+      "Rounded brown cones measure about 1.2–2 cm across. Each scale ends in several sharp teeth."
+    ],
+    "viewing": [
+      "March–April pollen cones",
+      "Year-round",
+      "October–November"
+    ],
+    "area": "Grows in humid mountains in and south of the Yangtze basin. Often seen near temples and along wooded paths."
+  },
+  "Abies fabri": {
+    "name": "Faber’s fir",
+    "alias": "Mount Emei fir",
+    "family": "Pinaceae",
+    "leaf": "Linear",
+    "intro": "This evergreen fir bears erect cones high in the crown. As the cones break apart, their central axes can remain upright on the branches.",
+    "features": [
+      "Flat needles are 1.5–3 cm long with blunt or notched tips and two white bands beneath.",
+      "Fir cones stand upright while spruce cones hang down. Shed fir needles leave flat scars instead of woody pegs."
+    ],
+    "viewing": [
+      "Late spring to early summer",
+      "Year-round",
+      "September–October"
+    ],
+    "area": "Endemic to cool mountain forests of Sichuan, including Mount Emei and the Gongga Mountains."
+  },
+  "Larix gmelinii": {
+    "name": "Dahurian larch",
+    "alias": "Gmelin larch",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "Soft new needles emerge in spring and turn golden before falling in autumn. Small cones often remain on the bare winter branches.",
+    "features": [
+      "Needles grow singly along long shoots and in dense radiating tufts on short spurs.",
+      "Small upright cones keep their scales at maturity, unlike the cones of golden larch, which fall apart."
+    ],
+    "viewing": [
+      "April–May",
+      "September–October for golden foliage",
+      "Autumn and winter"
+    ],
+    "area": "An important forest tree in the Greater Khingan Range of northeastern China and in eastern Siberia."
+  },
+  "Chionanthus retusus": {
+    "name": "Chinese fringe tree",
+    "alias": "Chinese fringetree",
+    "family": "Oleaceae",
+    "leaf": "Elliptic",
+    "intro": "A deciduous tree or shrub with airy clusters of white flowers. The narrow lobes flutter like threads of fringe in a breeze.",
+    "features": [
+      "Leaves grow in opposite pairs. The elliptic or obovate blades usually have smooth margins and a prominent midrib.",
+      "Each flower divides into four narrow ribbons. Oval blue-black drupes often carry a pale bloom in autumn."
+    ],
+    "viewing": [
+      "April–May",
+      "April–October",
+      "September–November"
+    ],
+    "area": "Found in northern, eastern and central China, Korea and Japan. Planted in courtyards and beside lawns."
+  },
+  "Liriodendron tulipifera": {
+    "name": "American tulip tree",
+    "alias": "Yellow poplar, Tulip poplar",
+    "family": "Magnoliaceae",
+    "leaf": "Palmately lobed",
+    "intro": "A tall deciduous tree with upright yellow-green flowers. An orange band circles the base of the petals. The leaves turn gold in autumn.",
+    "features": [
+      "Look for a squared or notched leaf tip. The side sinuses are usually shallower than those of the Chinese tulip tree.",
+      "The orange band helps identify the tulip-shaped flowers. Winged fruits form an upright cone-like cluster."
+    ],
+    "viewing": [
+      "May–June",
+      "October–November",
+      "September–October"
+    ],
+    "area": "Native to eastern North America. Planted in Yangtze basin parks and campuses alongside hybrids with the Chinese tulip tree."
+  },
+  "Bischofia polycarpa": {
+    "name": "Chinese bishopwood",
+    "alias": "Chinese bischofia",
+    "family": "Phyllanthaceae",
+    "leaf": "Trifoliate",
+    "intro": "This broad-crowned deciduous tree turns yellow or reddish in autumn. Male and female flowers grow on separate trees, and female trees bear hanging strings of fruit.",
+    "features": [
+      "Follow a long stalk to three toothed leaflets. The central leaflet has the longest individual stalk.",
+      "Slender clusters hang from leaf axils. The small rounded fruits ripen reddish brown."
+    ],
+    "viewing": [
+      "April–May",
+      "October–November",
+      "October–November on female trees"
+    ],
+    "area": "Found on plains and hills in and south of the Yangtze basin. Mature trees often shade village paths, watersides and parks."
+  },
+  "Tamarix ramosissima": {
+    "name": "Saltcedar",
+    "alias": "Branched tamarisk",
+    "family": "Tamaricaceae",
+    "leaf": "Scale-like",
+    "intro": "Several tamarisks are called Hongliu in northwestern China. This salt-tolerant shrub bears sprays of pink flowers on fine shoots in summer.",
+    "features": [
+      "New twigs often look reddish against older grey bark. Tiny overlapping scales hug the shoots, unlike the long leaves of true willows.",
+      "Slender racemes on new growth form larger branching sprays. Small conical capsules release tufted seeds."
+    ],
+    "viewing": [
+      "June–August",
+      "May–September",
+      "Late summer to autumn"
+    ],
+    "area": "Found on river flats, saline soils and sandy margins in Xinjiang, the Hexi Corridor, the Qaidam Basin and Inner Mongolia."
+  },
+  "Robinia pseudoacacia": {
+    "name": "Black locust",
+    "alias": "False acacia",
+    "family": "Fabaceae",
+    "leaf": "Pinnate",
+    "intro": "In late spring, drooping clusters of fragrant white pea flowers hang below the foliage of this deciduous tree. Flat pods follow.",
+    "features": [
+      "Look for paired spines at the bases of young leaves and a single terminal leaflet beyond the pairs of smooth-edged leaflets.",
+      "The flat pods lack the deep constrictions between seeds seen in the Japanese pagoda tree."
+    ],
+    "viewing": [
+      "April–May, white racemes",
+      "May–September, full foliage",
+      "September–November, brown pods"
+    ],
+    "area": "Native to eastern North America and widely planted along roads, riverbanks and sunny slopes in northern China and the Yangtze basin."
+  },
+  "Viburnum odoratissimum var. awabuki": {
+    "name": "Sweet viburnum",
+    "alias": "Awabuki viburnum",
+    "family": "Viburnaceae",
+    "leaf": "Oblong",
+    "intro": "This evergreen shrub or small tree is often clipped into hedges. Untrimmed shoots carry white flower clusters followed by fruit that ripens through red to purplish black.",
+    "features": [
+      "Thick glossy leaves grow in opposite pairs. The side veins are slightly sunken above, and the leaf arrangement distinguishes it from most hollies.",
+      "Look at intact shoot tips for branched flower clusters or bunches of small drupes in several stages of ripening."
+    ],
+    "viewing": [
+      "May–June, white flowers",
+      "Glossy foliage year-round",
+      "August–October, red to black fruit"
+    ],
+    "area": "Found in eastern and southern China and Japan. Common in hedges in the lower Yangtze region."
+  },
+  "Ailanthus altissima": {
+    "name": "Tree of heaven",
+    "alias": "Chinese sumac",
+    "family": "Simaroubaceae",
+    "leaf": "Pinnate",
+    "intro": "This fast-growing deciduous tree usually bears male and female flowers on separate plants. By late summer, masses of pinkish winged fruit can resemble flowers from a distance.",
+    "features": [
+      "Most of the leaflet edge is smooth. Look underneath the few large teeth near its base for small glands.",
+      "A single seed sits in the middle of each slightly twisted wing. Chinese toon bears woody capsules instead."
+    ],
+    "viewing": [
+      "May–June, greenish flowers",
+      "May–September, large leaves",
+      "August–November, winged fruit"
+    ],
+    "area": "Native to China and common on open ground, roadsides and woodland edges in northern China and the Yangtze basin. Introduced widely elsewhere."
+  },
+  "Toona sinensis": {
+    "name": "Chinese toon",
+    "alias": "Chinese mahogany",
+    "family": "Meliaceae",
+    "leaf": "Pinnate",
+    "intro": "Coppery or pale green shoots mark the start of spring on this deciduous tree. Long branched sprays of tiny white flowers rise above the canopy in summer.",
+    "features": [
+      "Paired leaflets have uneven bases and often finely toothed margins. They lack the coarse gland-bearing teeth of tree of heaven.",
+      "Woody capsules split into five valves to release winged seeds. Empty shells sometimes remain on winter branches."
+    ],
+    "viewing": [
+      "June–July, tiny white flowers",
+      "March–May, new foliage",
+      "October–December, splitting capsules"
+    ],
+    "area": "Widely grown in Chinese gardens and villages and found in hillside woods. Its range extends into South and Southeast Asia."
+  },
+  "Eucommia ulmoides": {
+    "name": "Hardy rubber tree",
+    "alias": "Chinese rubber tree",
+    "family": "Eucommiaceae",
+    "leaf": "Elliptic",
+    "intro": "This deciduous tree from China is the sole living species in its family. Rubber in its tissues forms fine strands across tears in fresh leaves.",
+    "features": [
+      "Simple alternate leaves taper to a point and have toothed edges. Gently separate a tear in a freshly fallen leaf to see the strands.",
+      "Female trees bear narrow flattened fruit. A thin wing surrounds the seed and ends in a small notch."
+    ],
+    "viewing": [
+      "March–May, inconspicuous flowers",
+      "May–October, leaves and rubber strands",
+      "September–November, mature samaras"
+    ],
+    "area": "Native to mountain woods in central and southwestern China. Widely planted in botanical gardens and forestry plots."
+  },
+  "Eucalyptus globulus": {
+    "name": "Tasmanian blue gum",
+    "alias": "Eucalyptus, southern blue gum",
+    "family": "Myrtaceae",
+    "leaf": "Lanceolate",
+    "intro": "Eucalyptus is a large genus. This profile illustrates blue gum, a tall evergreen whose bark peels in strips to reveal a pale trunk. Two very different leaf forms may occur on the same tree.",
+    "features": [
+      "Young shoots carry opposite oval leaves with a bluish waxy coating. Adult foliage is alternate, stalked and sickle-shaped.",
+      "A cap falls from each bud as the white stamens unfold. Look for valves on the upper surface of the broad woody capsule."
+    ],
+    "viewing": [
+      "Late winter to spring, varying locally",
+      "Compare juvenile and adult leaves year-round",
+      "Persistent woody capsules after flowering"
+    ],
+    "area": "Native to southeastern Australia including Tasmania. Planted along plateau roads and in plantations in Yunnan, China."
+  },
+  "Juglans regia": {
+    "name": "Persian walnut",
+    "alias": "English walnut, common walnut",
+    "family": "Juglandaceae",
+    "leaf": "Pinnate",
+    "intro": "Male and female flowers share this deciduous tree. Long male catkins hang down while small groups of female flowers sit near the tips of new shoots.",
+    "features": [
+      "Count five to nine leaflets, usually with a large terminal one. Mature leaflets generally lack the fine teeth of Chinese wingnut.",
+      "A thick green husk surrounds the rounded fruit. The familiar grooved shell appears when this outer layer comes away."
+    ],
+    "viewing": [
+      "April–May, hanging catkins",
+      "May–September, broad leaves",
+      "August–October, ripening walnuts"
+    ],
+    "area": "Cultivated from western and central Asia to China. Common in villages and orchards in northern and southwestern China."
+  },
+  "Morella rubra": {
+    "name": "Chinese bayberry",
+    "alias": "Yangmei, Chinese waxberry, Myrica rubra",
+    "family": "Myricaceae",
+    "leaf": "Oblanceolate",
+    "intro": "This evergreen of the hills south of the Yangtze usually bears male and female flowers on separate trees. In early summer, short shoots on female trees carry round fruit covered in fleshy projections.",
+    "features": [
+      "Leathery alternate leaves cluster near shoot tips and broaden toward the apex. Some have sparse teeth along the upper edges.",
+      "Each fruit has a single stone beneath its bumpy surface. Most ripen red or purplish red, though pale cultivars also occur."
+    ],
+    "viewing": [
+      "March–April, short flower spikes",
+      "Evergreen foliage year-round",
+      "June–July, ripe fruit"
+    ],
+    "area": "Found in hilly woods and orchards on acidic soils in Jiangsu, Zhejiang, Fujian, Jiangxi and southwestern China."
+  },
+  "Crataegus pinnatifida": {
+    "name": "Chinese hawthorn",
+    "alias": "Chinese hawberry",
+    "family": "Rosaceae",
+    "leaf": "Pinnately lobed",
+    "intro": "This small deciduous tree bears clusters of white flowers in late spring. In autumn, the red pomes show tiny pale dots on their skin.",
+    "features": [
+      "The alternate leaves are cut into paired lobes along the side veins. Each lobe has a toothed margin. Some shoots bear short thorns.",
+      "Each flower has five white petals. Look for the persistent sepals at the end of the fruit opposite its stalk."
+    ],
+    "viewing": [
+      "April–May, white flowers",
+      "May–September, lobed leaves",
+      "September–October, ripe red fruit"
+    ],
+    "area": "Found on slopes and woodland margins in northeastern and northern China and other temperate regions. Also cultivated in parts of the Yangtze basin."
+  },
+  "Pyrus pyrifolia": {
+    "name": "Asian pear",
+    "alias": "Sand pear, nashi pear",
+    "family": "Rosaceae",
+    "leaf": "Ovate",
+    "intro": "Several species are grown as pears. This profile covers the Asian sand pear, a deciduous orchard tree with clusters of white spring flowers and fruit that ripens from summer into autumn.",
+    "features": [
+      "Look for five white petals surrounding numerous stamens. The alternate leaves taper to a point and often have bristle-tipped teeth.",
+      "Round fruit usually has pale dots on greenish yellow or russet skin. Mature leaf undersides tend to be smoother than those of an apple tree."
+    ],
+    "viewing": [
+      "March–April, white blossom",
+      "April–October, full foliage",
+      "July–October, depending on cultivar"
+    ],
+    "area": "Widely grown on gentle slopes and in orchards in the Yangtze basin, southern China and elsewhere in East Asia."
+  },
+  "Ziziphus jujuba": {
+    "name": "Jujube",
+    "alias": "Chinese date, red date",
+    "family": "Rhamnaceae",
+    "leaf": "Ovate",
+    "intro": "This small deciduous tree produces slender fruiting shoots from short spurs on older wood. Many of these shoots fall with the leaves in autumn.",
+    "features": [
+      "Three strong veins fan out near the base of each alternate leaf. Some nodes bear a pair of unequal spines.",
+      "Tiny yellow-green flowers sit in the leaf axils. Reddish brown patches spread across the oval fruit as it ripens."
+    ],
+    "viewing": [
+      "May–July, small flowers",
+      "May–September, three main veins",
+      "August–October, ripening fruit"
+    ],
+    "area": "Especially widespread in the middle and lower Yellow River basin. Also planted in village gardens and orchards along the Yangtze."
+  },
+  "Mahonia fortunei": {
+    "name": "Fortune's mahonia",
+    "alias": "Chinese mahonia, narrow-leaved mahonia",
+    "family": "Berberidaceae",
+    "leaf": "Pinnate",
+    "intro": "This evergreen shrub carries several upright sprays of yellow flowers at each shoot tip in late summer. A pale waxy bloom coats the dark blue berries.",
+    "features": [
+      "Pairs of narrow leaflets and one terminal leaflet share a central stalk. Sharp forward-pointing teeth line each leaflet.",
+      "The leaflets are slimmer and the flower clusters shorter than those of leatherleaf mahonia. Several dense racemes rise together."
+    ],
+    "viewing": [
+      "July–September, yellow racemes",
+      "Evergreen leaves year-round",
+      "September–November, blue-black berries"
+    ],
+    "area": "Found in woodland, beside streams and in shaded gardens across central, eastern and southern China."
+  },
+  "Distylium racemosum": {
+    "name": "Isu tree",
+    "alias": "Evergreen witch hazel, Japanese distylium",
+    "family": "Hamamelidaceae",
+    "leaf": "Elliptic",
+    "intro": "An evergreen tree often clipped into hedges, it produces short flower clusters beside older leaves in spring. Red anthers provide the colour in these petal-free flowers.",
+    "features": [
+      "The thick alternate leaves usually have smooth edges. Some bear small pouch-like insect galls.",
+      "Brown hairs cover the woody capsules that split at the tip. Look for fruit on the twig and galls on the leaf blade."
+    ],
+    "viewing": [
+      "March–May, red anthers",
+      "Evergreen foliage year-round",
+      "September–November, woody capsules"
+    ],
+    "area": "Native to evergreen forests of eastern and southern China, Japan and nearby regions. Planted along streets and in parks in the lower Yangtze basin."
+  },
+  "Aucuba japonica 'Variegata'": {
+    "name": "Gold dust plant",
+    "alias": "Spotted laurel, variegated Japanese aucuba",
+    "family": "Garryaceae",
+    "leaf": "Elliptic",
+    "intro": "This variegated cultivar of Japanese aucuba brightens shady borders. The yellow flecks form a different pattern on each evergreen leaf.",
+    "features": [
+      "The thick leaves grow in opposite pairs and often have coarse teeth on the upper half. Gold spots scatter across the blade without forming a continuous border.",
+      "Small purple-brown flowers open in spring. Male and female flowers grow on separate plants. Pollinated female plants can carry oval red fruit into winter."
+    ],
+    "viewing": [
+      "March–April, purple-brown flowers",
+      "Gold-speckled leaves year-round",
+      "November–February, red fruit on female plants"
+    ],
+    "area": "The species occurs in Japan and neighbouring areas. The cultivar is planted under trees and on shaded sides of buildings in the Yangtze basin."
+  },
+  "Ilex crenata 'Convexa'": {
+    "name": "Convex-leaved Japanese holly",
+    "alias": "Convexa holly, box-leaved holly",
+    "family": "Aquifoliaceae",
+    "leaf": "Obovate",
+    "intro": "This compact evergreen Japanese holly forms dense hedges and rounded shrubs. Seen from the side, a small domed leaf resembles a turtle shell.",
+    "features": [
+      "The tiny alternate leaves have blunt teeth and slightly rolled edges. Boxwood has opposite leaves.",
+      "Small white flowers appear in the leaf axils in late spring. Pollinated female shrubs produce round fruit that ripens black."
+    ],
+    "viewing": [
+      "May–June, small white flowers",
+      "Domed leaves year-round",
+      "October–December, black fruit on female shrubs"
+    ],
+    "area": "The species is native to East Asia. This cultivar is widely planted in streetside beds, courtyards and parks in the Yangtze basin."
+  },
+  "Ilex cornuta 'Fortunei'": {
+    "name": "Spineless Chinese holly",
+    "alias": "Fortunei holly, thornless Chinese holly",
+    "family": "Aquifoliaceae",
+    "leaf": "Elliptic",
+    "intro": "This evergreen selection of Chinese holly forms a dense rounded crown. It is often trained as a clipped ball or a small tree.",
+    "features": [
+      "Most mature leaves are glossy and lack the conspicuous horn-like spines of typical Chinese holly. Young shoots can still bear a few toothed leaves.",
+      "Greenish yellow flowers cluster in the leaf axils in spring. The round fruit turns bright red, unlike the black fruit of Japanese holly."
+    ],
+    "viewing": [
+      "April–May, pale flowers",
+      "Glossy leaves year-round",
+      "October–February, red fruit"
+    ],
+    "area": "The species grows in the middle and lower Yangtze basin and farther south. This selection is planted in gardens and roadside borders."
+  },
+  "Juniperus sabina": {
+    "name": "Savin juniper",
+    "alias": "Savin, sabina juniper",
+    "family": "Cupressaceae",
+    "leaf": "Scale-like",
+    "intro": "Long spreading branches turn upwards at their tips. Stems touching the soil can root and gradually form broad evergreen patches on sandy slopes.",
+    "features": [
+      "Mature sprays mostly bear closely pressed scales in opposite pairs. Check several shoots because young growth can also carry needles.",
+      "Female plants bear rounded blue-black cones with a waxy bloom. Mature shoots look more cord-like than those of Japanese garden juniper."
+    ],
+    "viewing": [
+      "April–May, pollen cones",
+      "Spreading evergreen sprays year-round",
+      "September–November, cones on female plants"
+    ],
+    "area": "Occurs in mountains across Europe and Asia, including northern and northwestern China. Planted to stabilise sandy slopes."
+  },
+  "Juniperus procumbens": {
+    "name": "Japanese garden juniper",
+    "alias": "Creeping garden juniper",
+    "family": "Cupressaceae",
+    "leaf": "Needle-like",
+    "intro": "This low evergreen shrub spreads in overlapping tiers. Short side shoots tilt upwards and give the blue-green mat an undulating surface.",
+    "features": [
+      "Look along a shoot for groups of three sharp needles. Pale stomatal bands mark the upper surface.",
+      "Even mature branches retain spreading needles. Savin juniper usually has pressed scales on older shoots. Rounded waxy cones are occasional."
+    ],
+    "viewing": [
+      "Spring, small cones",
+      "Blue-green needles year-round",
+      "Autumn, occasional seed cones"
+    ],
+    "area": "Native to Japan and nearby areas. Grown in Chinese rock gardens, along borders, on slopes and as bonsai."
+  },
+  "Taxus cuspidata var. nana": {
+    "name": "Dwarf Japanese yew",
+    "alias": "Dwarf spreading yew",
+    "family": "Taxaceae",
+    "leaf": "Linear",
+    "intro": "This low form of Japanese yew branches near the ground. Its spreading stems make a dense evergreen mound with no prominent central leader.",
+    "features": [
+      "Flat pointed needles often form two uneven ranks along the side shoots. Two paler bands run beneath each needle.",
+      "Female plants bear seeds in open red cups called arils. Check the natural habit of a mature plant, since pruning can make other yews look equally low."
+    ],
+    "viewing": [
+      "March–May, pollen cones",
+      "Flat evergreen needles year-round",
+      "September–October, red arils on female plants"
+    ],
+    "area": "Associated with cool parts of Northeast Asia. Planted in partly shaded northern gardens and rockeries."
+  },
+  "Yucca gloriosa": {
+    "name": "Spanish dagger",
+    "alias": "Moundlily yucca, glorious yucca",
+    "family": "Asparagaceae",
+    "leaf": "Sword-shaped",
+    "intro": "Older plants develop short woody trunks topped by rosettes of stiff evergreen swords. A stout flower stalk rises high above the centre of each flowering rosette.",
+    "features": [
+      "Look beneath the rosette for a stem. The sharp leaves usually have smooth margins with few of the curling threads typical of Adam’s needle.",
+      "Ivory bells hang in a tall branched cluster. Some flowers have a purplish wash outside. Fruit is uncommon in many cultivated stands."
+    ],
+    "viewing": [
+      "June–October, timing varies locally",
+      "Evergreen rosettes year-round",
+      "Autumn, fruit uncommon in cultivation"
+    ],
+    "area": "Native to the southeastern United States. Planted in sunny borders and roadside beds across northern, eastern and central China."
+  },
+  "Platycladus orientalis 'Sieboldii'": {
+    "name": "Siebold oriental arborvitae",
+    "alias": "Sieboldii Chinese arborvitae",
+    "family": "Cupressaceae",
+    "leaf": "Scale-like",
+    "intro": "Numerous shoots rise from low on this oriental arborvitae cultivar. Their tips form a broad oval or rounded crown with many nearly equal leaders.",
+    "features": [
+      "Flattened sprays stand mostly upright. Small scales grow in opposite pairs and both sides of the sprays are green.",
+      "Compared with typical oriental arborvitae, a single main leader is less evident. Young cones, when present, have small curved horns on the scales."
+    ],
+    "viewing": [
+      "March–April, pollen cones",
+      "Upright evergreen fans year-round",
+      "October–November, cone scales where present"
+    ],
+    "area": "The parent species occurs widely in China. This garden cultivar is planted in courtyards, hedges and road medians."
+  },
+  "Yucca filamentosa": {
+    "name": "Adam's needle",
+    "alias": "Threadleaf yucca, filament yucca",
+    "family": "Asparagaceae",
+    "leaf": "Sword-shaped",
+    "intro": "This evergreen yucca forms rosettes close to the ground. New shoots arise at the base and gradually build a broad colony.",
+    "features": [
+      "Fine white fibres peel away from both leaf edges and curl into loops. The rosettes usually sit lower than those of Spanish dagger.",
+      "A tall spray of nodding white bells rises in early summer. Dry capsules can form after pollination but are uncommon in many gardens."
+    ],
+    "viewing": [
+      "June–August, white bells",
+      "Watch for curling fibres year-round",
+      "Autumn, fruit uncommon in cultivation"
+    ],
+    "area": "Native to the eastern and southeastern United States. Planted in sunny, well-drained borders and on slopes in China."
   }
 }
