@@ -273,4 +273,17 @@ const viewingCalendar = {
   "Yucca gloriosa": {"花":"6-10","叶":"1-12"}, // 凤尾兰
   "Platycladus orientalis 'Sieboldii'": {"叶":"1-12"}, // 千头柏
   "Yucca filamentosa": {"花":"6-8","叶":"1-12"}, // 丝兰
+  "Rhododendron × pulchrum": {"花":"4-5"}, // 毛鹃
+  "Rhododendron Kurume Group": {"花":"3-5"}, // 春鹃
+  "Rhododendron Satsuki Group": {"花":"5-7"}, // 夏鹃
+  "Forsythia viridissima": {"花":"3-4"}, // 金钟花
+  "Kerria japonica": {"花":"4-5"}, // 棣棠
+  "Spiraea salicifolia": {"花":"6-8"}, // 绣线菊
+  "Viburnum macrocephalum f. keteleeri": {"花":"4-5","果":"9-11"}, // 琼花
+  "Viburnum macrocephalum": {"花":"4-5"}, // 绣球荚蒾
+  "Weigela florida": {"花":"4-6"}, // 锦带花
+  "Kolkwitzia amabilis": {"花":"5-6","果":"8-9"}, // 猬实
+  "Viburnum sargentii": {"花":"5-6","叶":"10-11","果":"8-10"}, // 天目琼花
+  "Sorbaria sorbifolia": {"花":"6-8","叶":"4-9"}, // 珍珠梅
+  "Punica granatum": {"花":"5-6","果":"9-10"}, // 石榴
 }

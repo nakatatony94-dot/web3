@@ -4621,5 +4621,226 @@ module.exports = {
       "Autumn, fruit uncommon in cultivation"
     ],
     "area": "Native to the eastern and southeastern United States. Planted in sunny, well-drained borders and on slopes in China."
+  },
+  "Rhododendron × pulchrum": {
+    "name": "Showy azalea",
+    "alias": "Hairy azalea, Rhododendron pulchrum",
+    "family": "Ericaceae",
+    "leaf": "Elliptic",
+    "intro": "This profile uses the vigorous showy azalea to illustrate the Chinese garden group known as Maojuan. Spring-flowering forms also belong to the wider seasonal category of spring azaleas.",
+    "features": [
+      "Look for brownish hairs on young shoots, leaf stalks and calyces. The leaves tend to be larger than those of small-flowered Kurume azaleas.",
+      "Broad funnel-shaped flowers often have dark spots on the upper lobe of a rosy purple corolla. Small hairy capsules may follow."
+    ],
+    "viewing": [
+      "April–May, large flowers",
+      "April–October, hairy foliage",
+      "September–October, occasional capsules"
+    ],
+    "area": "Widely planted beneath open canopies and on garden slopes in eastern, central and southern China."
+  },
+  "Rhododendron Kurume Group": {
+    "name": "Spring azalea",
+    "alias": "Kurume azalea, spring-flowering azaleas",
+    "family": "Ericaceae",
+    "leaf": "Obovate",
+    "intro": "Spring azalea is a seasonal garden term that also covers some large-flowered azaleas. The small-flowered Kurume Group illustrates one form of this diverse category.",
+    "features": [
+      "Small leaves cluster at the ends of densely branching shoots. At peak bloom the mass of small funnels can almost hide the foliage.",
+      "Compare the flowers with new shoots. Many spring azaleas peak before much shoot growth, whereas Satsuki azaleas often bloom after new leaves expand."
+    ],
+    "viewing": [
+      "March–May, often April",
+      "April–October, dense leaves",
+      "Autumn, fruit set varies"
+    ],
+    "area": "Kurume azaleas were selected in Japan. They grow in parks, courtyards and containers in the lower Yangtze region."
+  },
+  "Rhododendron Satsuki Group": {
+    "name": "Satsuki azalea",
+    "alias": "Summer azalea, late-flowering azalea",
+    "family": "Ericaceae",
+    "leaf": "Lanceolate",
+    "intro": "Satsuki azaleas represent the later-flowering garden azaleas known in China as Xiajuan. New leaves usually expand before the main flush of bloom.",
+    "features": [
+      "Compact plants have densely branched shoots and narrow, rather thick green leaves. Buds and fresh leaves often share the same shoot.",
+      "White, pink and red flowers may carry stripes or patches. Patterns can vary on one plant, so check the season as well."
+    ],
+    "viewing": [
+      "May–July, after leaf expansion",
+      "April–October, dense foliage",
+      "Autumn, occasional capsules"
+    ],
+    "area": "Selected in Japan and cultivated in borders and bonsai collections in the Yangtze basin and farther south."
+  },
+  "Forsythia viridissima": {
+    "name": "Greenstem forsythia",
+    "alias": "Green-stemmed forsythia",
+    "family": "Oleaceae",
+    "leaf": "Lanceolate",
+    "intro": "Golden flowers line upright green branches in early spring. The deciduous shrub often flowers before its leaves have fully expanded.",
+    "features": [
+      "Young shoots are often four-angled. The opposite narrow leaves carry most of their teeth near the tip.",
+      "Count four long corolla lobes. The upright shoots and narrow leaves help separate it from weeping forsythia. Pointed capsules follow."
+    ],
+    "viewing": [
+      "March–April, golden flowers",
+      "April–October, narrow leaves",
+      "August–November, pointed capsules"
+    ],
+    "area": "Native to hillsides and stream valleys in eastern and central China. Often planted in flowering hedges."
+  },
+  "Kerria japonica": {
+    "name": "Japanese kerria",
+    "alias": "Japanese rose, Easter rose",
+    "family": "Rosaceae",
+    "leaf": "Ovate",
+    "intro": "Long green canes arch out from the base of this deciduous shrub. They stay conspicuous after the leaves fall.",
+    "features": [
+      "Strong lateral veins give the alternate leaves a pleated surface. Follow a vein to the sharply double-toothed margin.",
+      "Single flowers have five yellow petals around many stamens. Double forms resemble pompons and rarely set the small dark achenes."
+    ],
+    "viewing": [
+      "April–May, yellow flowers",
+      "April–October, pleated leaves",
+      "Summer, achenes on single forms"
+    ],
+    "area": "Found along woodland margins in central, eastern and southwestern China and planted beside ponds and rocks."
+  },
+  "Spiraea salicifolia": {
+    "name": "Willowleaf spirea",
+    "alias": "Willow-leaved meadowsweet",
+    "family": "Rosaceae",
+    "leaf": "Lanceolate",
+    "intro": "This upright deciduous shrub bears pink plumes at the tips of the current season’s growth in summer.",
+    "features": [
+      "Narrow willow-like leaves alternate along the stem. Each is a single blade with fine teeth, unlike the divided leaves of false spirea.",
+      "Long stamens give the dense upright flower clusters a fuzzy outline. Thunberg spirea has white flowers along arching spring shoots."
+    ],
+    "viewing": [
+      "June–August, pink plumes",
+      "May–September, willow-like leaves",
+      "August–October, small follicles"
+    ],
+    "area": "Found on riverbanks and moist meadows in northeastern, northern and parts of northwestern China. Also grown in gardens."
+  },
+  "Viburnum macrocephalum f. keteleeri": {
+    "name": "Chinese lacecap viburnum",
+    "alias": "Keteleer's viburnum, Qionghua",
+    "family": "Viburnaceae",
+    "leaf": "Elliptic",
+    "intro": "A ring of conspicuous white flowers attracts visitors to the small fertile flowers in the middle of each cluster. This shrub may retain some leaves in mild winters.",
+    "features": [
+      "The opposite oval leaves have fine teeth and usually lack the three distinct lobes of Sargent viburnum.",
+      "Often about eight sterile flowers circle a flat centre. Fertile flowers there produce oval drupes that change from red to black."
+    ],
+    "viewing": [
+      "April–May, white lacecaps",
+      "April–October, oval leaves",
+      "September–November, red to black fruit"
+    ],
+    "area": "Found in parts of eastern and central China and long cultivated in gardens around Yangzhou in Jiangsu."
+  },
+  "Viburnum macrocephalum": {
+    "name": "Chinese snowball viburnum",
+    "alias": "Chinese snowball bush",
+    "family": "Viburnaceae",
+    "leaf": "Ovate",
+    "intro": "This profile covers the sterile garden form. Rounded flower heads open pale green and turn white as they expand, sometimes weighing down the branch tips.",
+    "features": [
+      "Look for opposite oval leaves with finely toothed edges on a tall framework of woody stems.",
+      "Large sterile flowers fill the entire ball. Chinese lacecap viburnum retains a centre of small fertile flowers. The all-sterile form normally bears no fruit."
+    ],
+    "viewing": [
+      "April–May, green to white flower heads",
+      "April–October, opposite leaves",
+      "Normally fruitless in this sterile form"
+    ],
+    "area": "Cultivated in Chinese parks and courtyards, especially in Jiangsu, Zhejiang and Jiangxi."
+  },
+  "Weigela florida": {
+    "name": "Weigela",
+    "alias": "Old-fashioned weigela",
+    "family": "Caprifoliaceae",
+    "leaf": "Elliptic",
+    "intro": "Arching branches carry rows of pink funnels on short lateral shoots in late spring. The display follows the curve of the long stems.",
+    "features": [
+      "Opposite leaves have pointed tips, short stalks and toothed margins. Flowers often cluster in small groups close to the leaves.",
+      "A long floral tube flares into five lobes. Slender capsules contrast with the bristly fruits of beautybush."
+    ],
+    "viewing": [
+      "April–June, pink flowers",
+      "April–October, serrated leaves",
+      "September–October, slender capsules"
+    ],
+    "area": "Native to northern and northeastern China and the Korean Peninsula. Found at woodland edges and planted in mixed borders."
+  },
+  "Kolkwitzia amabilis": {
+    "name": "Beautybush",
+    "alias": "Beauty bush, Linnaea amabilis",
+    "family": "Caprifoliaceae",
+    "leaf": "Ovate",
+    "intro": "This deciduous shrub is native only to China. Pale pink flowers cover arching branches in late spring. Its Chinese name refers to the hedgehog-like surface of the fruit.",
+    "features": [
+      "The pointed oval leaves grow in pairs. Paired pink bells widen abruptly above a narrow base and show yellow or orange markings in the throat.",
+      "Look for paired dry fruits surrounded by stiff bristles and often tipped by persistent sepals."
+    ],
+    "viewing": [
+      "May–June, patterned flowers",
+      "April–October, opposite leaves",
+      "August–September, bristly fruit"
+    ],
+    "area": "Grows on slopes and in scrub in Shanxi, Shaanxi, Gansu, Henan, Hubei and Anhui."
+  },
+  "Viburnum sargentii": {
+    "name": "Sargent viburnum",
+    "alias": "Sargent cranberrybush, Viburnum opulus subsp. sargentii",
+    "family": "Viburnaceae",
+    "leaf": "Palmately lobed",
+    "intro": "This deciduous shrub carries flat white flower clusters in early summer. Bunches of scarlet drupes often coincide with autumn leaf colour.",
+    "features": [
+      "The opposite leaves usually have three maple-like lobes. Look for small glands near the top of the leaf stalk.",
+      "Large sterile florets surround a fertile centre. Lobed leaves and round fruit that stays red at maturity help distinguish it from Chinese lacecap viburnum."
+    ],
+    "viewing": [
+      "May–June, white lacecaps",
+      "October–November, autumn colour",
+      "August–October, red drupes"
+    ],
+    "area": "Found in moist valleys and woodland margins in northern and northeastern China and mountain areas of the Yangtze basin."
+  },
+  "Sorbaria sorbifolia": {
+    "name": "False spirea",
+    "alias": "Ural false spirea, ash-leaved spirea",
+    "family": "Rosaceae",
+    "leaf": "Pinnate",
+    "intro": "This deciduous shrub spreads by suckers. Rounded buds on upright summer plumes look like strings of pearls before the white flowers open.",
+    "features": [
+      "Trace the central leaf stalk to see pairs of narrow, sharply toothed leaflets and one terminal leaflet.",
+      "Many stamens project beyond five white petals. The divided leaves distinguish it from the simple-leaved willowleaf spirea even before flowering."
+    ],
+    "viewing": [
+      "June–August, white plumes",
+      "April–September, pinnate leaves",
+      "September–October, brown follicles"
+    ],
+    "area": "Found along streams and woodland margins in northeastern and northern China. Often planted in groups near water."
+  },
+  "Punica granatum": {
+    "name": "Pomegranate",
+    "alias": "Common pomegranate",
+    "family": "Lythraceae",
+    "leaf": "Oblong",
+    "intro": "A deciduous shrub or small tree, the pomegranate often has several trunks. The thick calyx of the scarlet summer flower remains on the swelling fruit.",
+    "features": [
+      "Glossy narrow leaves grow opposite one another or in clusters. Some shoots end in spines. Crinkled petals emerge from a thick floral cup.",
+      "Persistent sepals form a crown on the fruit. Membranes separate chambers filled with fleshy-coated seeds. Double-flowered forms may set little fruit."
+    ],
+    "viewing": [
+      "May–June, scarlet flowers",
+      "April–October, glossy leaves",
+      "September–October, ripe fruit"
+    ],
+    "area": "Native from western Asia toward northwestern South Asia and long grown in Chinese orchards, courtyards and parks."
   }
 }
