@@ -152,6 +152,28 @@ body:has(dialog[open]){overflow:hidden}
 
 /* Daily botanical profile */
 #daily{margin:34px 0 42px}
+#monthly{margin:32px 0}
+.month-groups,.month-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.month-groups>div{background:#fffef9;border:1px solid #dfe3d7;border-radius:15px;padding:14px}
+.month-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.month-head h3{font-size:20px;margin:0;color:#96445b}
+.month-groups>div:nth-child(2) h3{color:#366540}
+.month-groups>div:last-child h3{color:#975127}
+.month-head button{font-size:13px;color:#315c45;min-height:32px}
+.month-picks{gap:9px}
+.month-picks a{color:#203f32;text-align:center;text-decoration:none;font-size:14px;overflow-wrap:anywhere}
+.month-picks img{aspect-ratio:1;object-fit:contain;border-radius:9px;margin-bottom:7px}
+.month-picks a:hover,.month-head button:hover{text-decoration:underline}
+.row{scroll-margin-top:16px}
+@media(max-width:940px){
+ .month-groups{grid-template-columns:1fr;gap:10px}
+ .month-groups>div{padding:10px 14px}
+ .month-head{margin-bottom:6px}
+ .month-head h3{font-size:18px}
+ .month-picks img{max-height:110px}
+ #monthly .daily-heading{flex-wrap:wrap;gap:8px}
+ #monthly h2{font-size:21px}
+}
 .daily-heading{display:flex;align-items:center;gap:18px;margin-bottom:18px}
 .daily-heading:before{content:"";width:4px;height:25px;background:#436a45;border-radius:4px}
 .daily-heading:after{content:"";flex:1;border-bottom:1px solid #dadfd1}

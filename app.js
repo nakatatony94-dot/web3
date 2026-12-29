@@ -11,12 +11,6 @@ const periods = {春季:[3,4,5], 夏季:[6,7,8], 秋季:[9,10,11], 冬季:[12,1,
 const currentMonth = Number(new Intl.DateTimeFormat('en-US',{month:'numeric',timeZone:'Asia/Shanghai'}).format(new Date()))
 let favorites = new Set(), page = 0, category = '', type = '', leaf = '', period = ''
 
-function inWindow(range, month){
-  return range.split(',').some(span=>{
-    const [start,end=start] = span.split('-').map(Number)
-    return start<=end ? month>=start && month<=end : month>=start || month<=end
-  })
-}
 function visibleTags(p){
   if(page!==SEASON) return p[8]
   const calendar = viewingCalendar[p[1]]
@@ -78,10 +72,11 @@ function show(content){
   $('dialog').showModal()
   $('dialog').scrollTop = 0
 }
-function reset(index){
+function reset(index,tag=''){
   page=index
   period=currentMonth+'月'
-  category=type=leaf=$('input').value=''
+  type=leaf=$('input').value=''
+  category=tag
   render()
 }
 function render(){
@@ -103,6 +98,7 @@ function render(){
   syncGuideQuery()
   const matches = guideSearch($('input').value)
   $('#daily').hidden = !!(page || type || $('input').value.trim() || !dailyId)
+  monthly.hidden = !!(page || type || $('input').value.trim())
   const list = plants.filter(p=>(page!==FAVORITES || favorites.has(p[1])) &&
     (category ? visibleTags(p).includes(category) : visibleTags(p).length>0) && (!type || type===p[3]) && (!leaf || leaf===p[4]) &&
     matches(p[1]))
@@ -185,6 +181,9 @@ async function dailyPick(random = false){
     copy.append(link)
   } catch { /* Keep the catalog summary if the detail page is unavailable. */ }
 }
+const monthly=monthlyGuide(currentMonth,false,plants.map(p=>({
+  latin:p[1],name:p[0],img:p[7],href:plantSlug(p[1])+'.html',tags:p[8]
+})),tag=>reset(SEASON,tag))
 setupHomeControls('下一条', '回到顶部', () => dailyPick(true))
 dailyPick()
 setInterval(dailyPick,60000)

@@ -13,10 +13,7 @@ function active(c,m,tag=''){
   return Array.from(c.querySelectorAll('.tags span')).some(t=>{
     if(t.textContent==='Thallus')return !tag||tag==='Thallus'
     const range=viewingCalendar[c.dataset.latin]?.[t.dataset.tag[1]]
-    return (!tag||tag===t.textContent)&&range?.split(',').some(part=>{
-      const [a,b=a]=part.split('-').map(Number)
-      return a<=b?m>=a&&m<=b:m>=a||m<=b
-    })
+    return (!tag||tag===t.textContent)&&range&&inWindow(range,m)
   })
 }
 function filters(selector,items,change){
@@ -45,9 +42,10 @@ for(const card of cards){
   b.className='save'
   card.append(b)
 }
-function reset(i){
+function reset(i,tag=''){
   page=i
-  $('input').value=type=leaf=feature=''
+  $('input').value=type=leaf=''
+  feature=tag
   period=String(month)
   render()
 }
@@ -57,6 +55,7 @@ function render(){
   const matches=guideSearch($('input').value)
   const q=$('input').value.trim().toLowerCase()
   $('#daily').hidden=!!(page||q||type)
+  monthly.hidden=!!(page||q||type)
   $('.row h2').textContent=['Plant guide','Identify','Features','Seasons','Favorites'][page]
   tabs.forEach((b,i)=>{b.classList.toggle('on',page===i);b.setAttribute('aria-pressed',page===i)})
   $('#types').hidden=page===2||page===3
@@ -92,6 +91,11 @@ function render(){
   $('#empty').hidden=!!count
 }
 const allPlants=cards.filter(c=>c.dataset.type!=='Lichen')
+const monthly=monthlyGuide(month,true,allPlants.map(c=>({
+  latin:c.dataset.latin,name:window.guideNames[c.dataset.latin][6],
+  img:c.querySelector('img').getAttribute('src'),href:c.querySelector('a').getAttribute('href'),
+  tags:Array.from(c.querySelectorAll('.tags span'),t=>t.dataset.tag)
+})),tag=>reset(3,tag))
 const pool=allPlants.filter(c=>active(c,month))
 let pick
 function showPick(){
