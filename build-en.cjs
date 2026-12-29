@@ -28,16 +28,23 @@ const lang=(en,id)=>'<span class="language">'+(en?
   '<b>中文</b> <a lang="en" href="en/'+id+'.html">EN</a>')+'</span>'
 const alternates=slug=>'<link rel="alternate" hreflang="zh-CN" href="'+root+slug+'"><link rel="alternate" hreflang="en" href="'+root+'en/'+slug+'">'
 const links={ 'plants.ces.ncsu.edu':'NC State Extension','www.iplant.cn':'iPlant China','www.gdaas.cn':'Guangdong Academy of Agricultural Sciences','www.htu.edu.cn':'Henan Normal University' }
+const icons=prefix=>['rel="icon" sizes="16x16 32x32 48x48" href="'+prefix+'favicon.ico"',
+  'rel="icon" type="image/svg+xml" sizes="any" href="'+prefix+'favicon.svg"',
+  'rel="apple-touch-icon" sizes="180x180" href="'+prefix+'apple-touch-icon.png"']
+  .map(attrs=>'<link '+attrs+'>').join('\n')
 function header(id,title,desc,entity){
   const slug=id==='index'?'':id,url=root+'en/'+slug
-  const cn=read(id+'.html')
+  let cn=read(id+'.html')
   if(!cn.includes('class="language"')){
-    save(id+'.html',cn.replace('<title>',alternates(slug)+'\n<title>')
-      .replace('</div></header>',lang(false,id)+'</div></header><script defer src="i18n.js"></script>'))
+    cn=cn.replace('<title>',alternates(slug)+'\n<title>')
+      .replace('</div></header>',lang(false,id)+'</div></header><script defer src="i18n.js"></script>')
   }
+  if(!cn.includes('href="favicon.svg"')) cn=cn.replace('<title>',icons('')+'\n<title>')
+  save(id+'.html',cn)
   const json={'@context':'https://schema.org','@type':slug?'WebPage':'CollectionPage',url,name:title,description:desc,inLanguage:'en',mainEntity:entity}
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+${icons('../')}
 <title>${title}</title><meta name="description" content="${desc}">
 <link rel="canonical" href="${url}">${alternates(slug)}
 <script type="application/ld+json">${JSON.stringify(json)}</script>
