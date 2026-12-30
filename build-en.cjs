@@ -80,8 +80,14 @@ function viewingNote(id){
 const foot='<footer>City Flora · <a href="index.html">English guide</a> · <a lang="zh-CN" href="../index.html?lang=zh">完整中文图鉴</a></footer></body></html>'
 fs.mkdirSync('en',{recursive:true})
 let cards=''
+const recommendations=require('./related.cjs')(profiles,plants,read)
 for(const p of profiles){
   const {id,latin,name,zh,img}=p
+  const [zhRelated,enRelated]=recommendations(p)
+  const original=read(id+'.html')
+  const updated=original.replace(/(?:<div class="related">[\s\S]*?)?<h2>参考资料<\/h2>/,()=>zhRelated+'<h2>参考资料</h2>')
+  if(!updated.includes(zhRelated))throw Error('Missing references heading: '+id)
+  save(id+'.html',updated)
   const compareId=read(id+'.html').match(/<a href="([a-z0-9-]+)\.html">对照观察/)?.[1]
   const related=compareId && profiles.find(item=>item.id===compareId)
   const comparison=related?'<p><a href="'+related.id+'.html">Compare with '+related.name+'</a></p>':''
@@ -99,7 +105,7 @@ for(const p of profiles){
   save('en/'+id+'.html',head+`<main class="wrap"><aside><img src="../${img}" alt="${name} illustration">AI illustration for reference</aside>
 <div><h1>${name} <small lang="zh-CN">${zh}</small></h1>${body}
 <h2>Field photographs</h2>${gallery}
-<h2>References</h2>${refs}</div></main>`+foot)
+${enRelated}<h2>References</h2>${refs}</div></main>`+foot)
   cards+=`<div class="card" data-latin="${latin}" data-search="${p.alias} ${p.aliases}" data-family="${p.family}" data-type="${p.type}" data-leaf="${p.leaf}"><a class="open" href="${id}.html"><img loading="lazy" src="../${img}" alt="${name}"><h3><small>${p.type}</small>${name} <span lang="zh-CN">${zh}</span></h3><i>${latin}</i>${tags(p)}</a><template><h3>${name} <span lang="zh-CN">${zh}</span></h3>${body.replaceAll('<h2>','<h4>').replaceAll('</h2>','</h4>')}<a class="daily-link" href="${id}.html">Full profile →</a></template></div>\n`
 }
 const home=header('index','City Flora | An illustrated guide to urban plants','Identify plants in city gardens and streets by their leaves, flowers and fruit. Explore the seasons of the Yangtze basin.',{'@type':'ItemList',numberOfItems:profiles.length,itemListElement:profiles.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.name,url:root+'en/'+p.id}))})

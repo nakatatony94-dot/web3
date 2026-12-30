@@ -38,11 +38,23 @@ function verify(){
     }
     if(habit!=='地衣')assert(cache[id]&&read(id+'.html').includes(cache[id])&&!cache[id].includes('photos/'),id+' daily')
   }
+  const relatedIds=new Map()
   for(const prefix of ['','en/']){
     const home=read(prefix+'index.html')
     assert.equal(home.match(/class="card"/g).length,plants.length)
     for(const slug of ['',...ids]){
       const file=prefix+(slug||'index')+'.html',html=read(file),url=root+prefix+slug
+      if(slug){
+        const blocks=html.split('<div class="related-grid">')
+        assert.equal(blocks.length,2,file+' related section')
+        const grid=blocks[1].split('</div>')[0]
+        const targets=Array.from(grid.matchAll(/<a href="([^"]+)\.html">/g),m=>m[1])
+        assert(targets.length>=3&&targets.length<=5&&new Set(targets).size===targets.length,file+' related count')
+        assert(targets.every(t=>t!==slug&&ids.includes(t)),file+' related target')
+        assert.equal((grid.match(/<span>[^<]+<\/span>/g)||[]).length,targets.length,file+' related reasons')
+        if(prefix)assert.deepEqual(targets,relatedIds.get(slug),file+' bilingual recommendations')
+        else relatedIds.set(slug,targets)
+      }
       assert(urls.has(url)&&html.includes('rel="canonical" href="'+url+'"'),file+' URL')
       assert(home.includes('href="'+(slug||'index')+'.html"'),file+' card')
       for(const lang of ['zh-CN','en','x-default']){
