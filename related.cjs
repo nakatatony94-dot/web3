@@ -1,5 +1,9 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['榧树 红豆杉 矮紫杉','条形叶排成两列，可比较叶尖和假种皮','Two rows of narrow leaves. Compare leaf tips and seed coverings.'],
+  ['连香树 紫荆','叶基常呈心形，可对照叶缘的细齿','Heart-shaped leaf bases. Look for teeth along the margin.'],
+  ['龟背竹 红掌','肉穗花序外有醒目的佛焰苞','A conspicuous spathe surrounds the spadix'],
+  ['四照花 红瑞木','单叶对生，侧脉向叶尖弯曲','Opposite leaves with veins arching toward the tip'],
   ['络石 扶芳藤','叶片对生，可观察叶缘有无细齿','Opposite leaves. Compare the edges for fine teeth.'],
   ['常春藤 爬山虎','攀援枝常见三裂叶，攀附方式不同','Often three-lobed. Compare rootlets with adhesive discs.'],
   ['络石 扶芳藤 常春藤 薜荔','常绿藤本，借气生根攀附','Evergreen climbers that cling by aerial roots'],

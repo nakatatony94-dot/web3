@@ -5335,5 +5335,73 @@ module.exports = {
       "Mar–May the following spring"
     ],
     "area": "Native to central, southern and southwestern China. It climbs trees and rocks in moist forests and covers shaded garden walls."
+  },
+  "Cercidiphyllum japonicum": {
+    "name": "Katsura tree",
+    "alias": "Katsura",
+    "family": "Cercidiphyllaceae",
+    "leaf": "Heart-shaped",
+    "intro": "A deciduous tree with distinct long and short shoots. Leaves turn yellow to orange in autumn and can smell of caramel as they dry on the ground.",
+    "features": [
+      "Nearly round leaves on short shoots often have a heart-shaped base. Several veins radiate from the petiole. Rounded teeth distinguish the margins from the smooth edges of Chinese redbud.",
+      "Tiny petal-free flowers appear around leaf emergence. Female trees bear clusters of slightly curved follicles resembling miniature pods."
+    ],
+    "viewing": [
+      "Apr",
+      "Oct–Nov",
+      "Aug–Sep"
+    ],
+    "area": "Native to China and Japan. In China it grows in moist mountain valleys, along streams and at woodland edges."
+  },
+  "Cornus kousa": {
+    "name": "Kousa dogwood",
+    "alias": "Chinese dogwood",
+    "family": "Cornaceae",
+    "leaf": "Ovate",
+    "intro": "A deciduous small tree or shrub with spreading tiers of branches. White displays sit just above the leaves in late spring and early summer.",
+    "features": [
+      "Four pointed white bracts surround a tight greenish head of tiny flowers. The white parts are not petals.",
+      "Opposite leaves have veins curving toward the tip. A round red fruit with a knobbly surface hangs from a long stalk in autumn."
+    ],
+    "viewing": [
+      "May–Jun",
+      "Oct–Nov",
+      "Sep–Oct"
+    ],
+    "area": "Native to East Asia, including China, Japan and the Korean Peninsula. Found at woodland edges and in valleys, and planted in gardens."
+  },
+  "Monstera deliciosa": {
+    "name": "Swiss cheese plant",
+    "alias": "Monstera, Mexican breadfruit",
+    "family": "Araceae",
+    "leaf": "Pinnately divided",
+    "intro": "An evergreen climbing herb with thick stems and long aerial roots. Young leaves are usually entire and heart-shaped. Larger leaves develop splits and holes as the plant climbs.",
+    "features": [
+      "Look for both deep cuts from the margin and enclosed oval holes near the midrib. Low light may delay the appearance of holes.",
+      "A creamy spathe surrounds a stout spadix. The closely packed fruits form a cylinder with polygonal scales."
+    ],
+    "viewing": [
+      "August–September, rare indoors",
+      "Year-round",
+      "The following year, rare indoors"
+    ],
+    "area": "Native to tropical forests from southern Mexico into Central America. Usually grown indoors or under glass in the Yangtze basin."
+  },
+  "Torreya grandis": {
+    "name": "Chinese nutmeg yew",
+    "alias": "Chinese torreya",
+    "family": "Taxaceae",
+    "leaf": "Linear",
+    "intro": "An evergreen conifer with a broad crown and flat sprays of foliage. Selected forms have long been cultivated for their seeds in eastern China.",
+    "features": [
+      "The stiff linear leaves end abruptly in a sharp point. Two pale stomatal bands run along the underside. Chinese yew generally has softer leaves.",
+      "An oval seed is completely enclosed by a fleshy covering that turns pale purplish brown with a waxy bloom. The red cup of Chinese yew leaves the seed tip exposed."
+    ],
+    "viewing": [
+      "Apr",
+      "Year-round",
+      "October of the following year"
+    ],
+    "area": "Endemic to China. It grows in mountain forests in Zhejiang, Anhui, southern Jiangsu, Jiangxi and Fujian, among other provinces."
   }
 }

@@ -315,4 +315,8 @@ const viewingCalendar = {
   "Trachelospermum jasminoides": {"花":"5-6","叶":"1-12","果":"9-10"}, // 络石
   "Euonymus fortunei": {"花":"6","叶":"1-12","果":"10"}, // 扶芳藤
   "Hedera nepalensis var. sinensis": {"花":"9-11","叶":"1-12","果":"3-5"}, // 常春藤
+  "Cercidiphyllum japonicum": {"花":"4","叶":"10-11","果":"8-9"}, // 连香树
+  "Cornus kousa": {"花":"5-6","叶":"10-11","果":"9-10"}, // 四照花
+  "Monstera deliciosa": {"叶":"1-12"}, // 龟背竹
+  "Torreya grandis": {"花":"4","叶":"1-12","果":"10"}, // 榧树
 }
