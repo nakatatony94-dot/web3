@@ -72,7 +72,9 @@ function show(content){
   $('dialog').showModal()
   $('dialog').scrollTop = 0
 }
+const discovery=setupDiscovery(false,render)
 function reset(index,tag=''){
+  discovery.reset()
   page=index
   period=currentMonth+'月'
   type=leaf=$('input').value=''
@@ -97,11 +99,13 @@ function render(){
   }
   syncGuideQuery()
   const matches = guideSearch($('input').value)
-  $('#daily').hidden = !!(page || type || $('input').value.trim() || !dailyId)
-  monthly.hidden = !!(page || type || $('input').value.trim())
+  monthly.hidden = !!(page || type || $('input').value.trim() || discovery.active)
+  $('#daily').hidden = monthly.hidden || !dailyId
   const list = plants.filter(p=>(page!==FAVORITES || favorites.has(p[1])) &&
     (category ? visibleTags(p).includes(category) : visibleTags(p).length>0) && (!type || type===p[3]) && (!leaf || leaf===p[4]) &&
-    matches(p[1]))
+    matches(p[1]) && discovery.matches(p[1]))
+  discovery.update(list.length)
+  if(discovery.newest)list.reverse()
   const sort=$('select').selectedIndex
   if(sort) list.sort((a,b)=>a[sort===1?0:2].localeCompare(b[sort===1?0:2],'zh-CN'))
   $('#count').textContent='共 '+list.length+' 种'

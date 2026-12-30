@@ -5284,5 +5284,56 @@ module.exports = {
       "April–July in Hong Kong"
     ],
     "area": "Native to moist forests in Queensland, Australia. Planted along streets and in gardens in Fujian, Guangdong, Guangxi and Hainan."
+  },
+  "Trachelospermum jasminoides": {
+    "name": "Star jasmine",
+    "alias": "Confederate jasmine",
+    "family": "Apocynaceae",
+    "leaf": "Elliptic",
+    "intro": "This evergreen woody climber trails across the ground or clings to trunks and rocks with aerial roots. Fragrant white flowers open in clusters in early summer.",
+    "features": [
+      "Glossy leaves grow in opposite pairs. Their smooth margins distinguish them from the finely toothed leaves of wintercreeper.",
+      "Five corolla lobes sweep in one direction like a pinwheel. Long paired follicles split to release seeds with silky white tufts."
+    ],
+    "viewing": [
+      "May–Jun",
+      "Year-round",
+      "Sep–Oct"
+    ],
+    "area": "Common in the Yangtze basin and southern China on woodland margins and rocky slopes. Gardens use it on walls and as ground cover."
+  },
+  "Euonymus fortunei": {
+    "name": "Wintercreeper",
+    "alias": "Climbing euonymus",
+    "family": "Celastraceae",
+    "leaf": "Elliptic",
+    "intro": "An evergreen woody climber that roots along trailing shoots. Short aerial roots fasten stems to bark or masonry. Mature branches often project away from the support into the light.",
+    "features": [
+      "Opposite oval leaves have fine, shallow teeth along their margins. Look for rows of rootlets on the side facing the trunk.",
+      "Small yellow-green flowers usually have four petals. Rounded capsules split in autumn to reveal orange-red arils."
+    ],
+    "viewing": [
+      "June",
+      "Year-round",
+      "October"
+    ],
+    "area": "Found in woods and on slopes and rock faces in eastern, central and southwestern China. Often planted under trees or trained up walls."
+  },
+  "Hedera nepalensis var. sinensis": {
+    "name": "Chinese ivy",
+    "alias": "Hedera sinensis",
+    "family": "Araliaceae",
+    "leaf": "Triangular-ovate",
+    "intro": "This evergreen woody climber grips bark and rock with short aerial roots. A single plant can bear two strikingly different leaf shapes on climbing and flowering shoots.",
+    "features": [
+      "Leaves are alternate. Climbing shoots often have triangular leaves with three shallow lobes. Leaves on flowering shoots are usually longer and unlobed. Boston ivy climbs with adhesive discs at the tips of tendrils.",
+      "Small greenish flowers form rounded umbels in autumn. Clusters of spherical fruits ripen to a dark colour the following spring."
+    ],
+    "viewing": [
+      "Sep–Nov",
+      "Year-round",
+      "Mar–May the following spring"
+    ],
+    "area": "Native to central, southern and southwestern China. It climbs trees and rocks in moist forests and covers shaded garden walls."
   }
 }

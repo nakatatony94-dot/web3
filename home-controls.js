@@ -1,3 +1,65 @@
+function setupDiscovery(en,render){
+  const bar=document.createElement('div')
+  bar.className='discovery'
+  const labels=en?['Families & genera','Latest 12','Random plant','All families','All genera','Reset']:
+    ['科属目录','最近收录 12 种','随机漫游','全部科','全部属','重置']
+  bar.innerHTML=`<button aria-expanded="false" aria-controls="taxonomy">${labels[0]}</button>
+    <button aria-pressed="false">${labels[1]}</button><button>${labels[2]} ↗</button>
+    <div id="taxonomy" hidden><select aria-label="${labels[3]}"></select><select aria-label="${labels[4]}"></select><button>${labels[5]}</button></div>`
+  document.querySelector('#types').before(bar)
+  const [toggle,recent,random,clear]=bar.querySelectorAll('button')
+  const panel=bar.lastElementChild
+  const [family,genus]=panel.querySelectorAll('select')
+  const rows=Object.values(window.guideNames)
+  const latest=new Set(rows.slice(-12).map(r=>r[1]))
+  const familyOf=r=>r[en?8:2]
+  const genusOf=r=>(en?'':r.at(-1)+' · ')+r[1].split(' ')[0]
+  function options(select,items,key,label){
+    const counts=new Map()
+    for(const row of items)counts.set(key(row),(counts.get(key(row))||0)+1)
+    select.replaceChildren(new Option(label+' ('+counts.size+')',''))
+    for(const name of [...counts.keys()].sort((a,b)=>a.localeCompare(b,en?'en':'zh-CN')))
+      select.add(new Option(name+' · '+counts.get(name),name))
+  }
+  options(family,rows,familyOf,labels[3])
+  const inFamily=r=>!family.value||familyOf(r)===family.value
+  const fill=()=>options(genus,rows.filter(inFamily),genusOf,labels[4])
+  fill()
+  function expand(open){
+    panel.hidden=!open
+    toggle.setAttribute('aria-expanded',open)
+  }
+  toggle.onclick=()=>expand(panel.hidden)
+  family.onchange=()=>{fill();render()}
+  genus.onchange=()=>render()
+  function clearTaxonomy(){family.value='';fill()}
+  clear.onclick=()=>{clearTaxonomy();render()}
+  const sort=document.querySelector('.row select')
+  let newest=false
+  function setRecent(on){
+    newest=on
+    recent.setAttribute('aria-pressed',on)
+  }
+  recent.onclick=()=>{sort.selectedIndex=0;setRecent(!newest);render()}
+  random.onclick=()=>{
+    const links=bar.parentElement.querySelectorAll('#grid .card:not([hidden]) a.open')
+    if(links.length)links[Math.floor(Math.random()*links.length)].click()
+  }
+  return {
+    reset(){clearTaxonomy();expand(false);setRecent(false)},
+    get active(){return newest||family.value||genus.value},
+    get newest(){return newest},
+    matches(latin){
+      const row=window.guideNames[latin]
+      return (!newest||latest.has(latin))&&inFamily(row)&&(!genus.value||genusOf(row)===genus.value)
+    },
+    update(count){
+      random.disabled=!count
+      toggle.textContent=[labels[0],family.value,genus.value].filter(Boolean).join(' · ')
+    }
+  }
+}
+
 function inWindow(range, month){
   return range.split(',').some(span=>{
     const [start,end=start] = span.split('-').map(Number)

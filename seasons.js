@@ -312,4 +312,7 @@ const viewingCalendar = {
   "Cunninghamia lanceolata": {"叶":"1-12","果":"10-11"}, // 杉木
   "Cycas revoluta": {"叶":"1-12","果":"10-11"}, // 苏铁
   "Archontophoenix alexandrae": {"叶":"1-12"}, // 假槟榔
+  "Trachelospermum jasminoides": {"花":"5-6","叶":"1-12","果":"9-10"}, // 络石
+  "Euonymus fortunei": {"花":"6","叶":"1-12","果":"10"}, // 扶芳藤
+  "Hedera nepalensis var. sinensis": {"花":"9-11","叶":"1-12","果":"3-5"}, // 常春藤
 }

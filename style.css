@@ -194,6 +194,18 @@ body:has(dialog[open]){overflow:hidden}
 .daily-next:hover{background:#edf3e8;color:#204e36}
 .back-top{position:fixed;z-index:20;right:clamp(14px,3vw,36px);bottom:calc(22px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;background:#28593f;color:white;box-shadow:0 3px 12px #173e2e36}
 .back-top[hidden]{display:none}
+.discovery{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.discovery button{padding:10px 15px;border:1px solid #cddcca;border-radius:10px;color:#27553f;background:#f0f5eb;font-size:15px}
+.discovery button:is(:hover,[aria-expanded=true],[aria-pressed=true]){background:#28593f;color:white}
+.discovery button:disabled{opacity:.45;cursor:default}
+#taxonomy:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;width:100%;padding:6px 0}
+#taxonomy select{min-width:0;margin:0;flex:1;max-width:320px;background:white}
+@media(max-width:600px){
+ .discovery{gap:5px}
+ .discovery button{padding:9px 6px;font-size:13px;flex:auto;min-height:40px}
+ #taxonomy select{flex:1 1 38%;font-size:14px;padding:5px}
+ #taxonomy button{flex:none}
+}
 .back-top:hover{background:#20472f;color:white}
 @media(max-width:480px){
  #daily .daily-heading{gap:7px;flex-wrap:wrap}

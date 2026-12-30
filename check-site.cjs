@@ -33,6 +33,8 @@ function verify(){
   const cache=vm.runInNewContext(read('daily-local.js'),{window:{}})
   for(const [zh,latin,family,habit,,aliases] of plants){
     const id=plantSlug(latin),e=en[latin]
+    const genus=records[latin].at(-1)
+    assert(genus.endsWith('属')&&matches(genus)(latin),latin+' genus index')
     for(const query of [zh,latin,e.name,e.alias,family,e.family,...aliases.split(' ').filter(Boolean)]){
       assert(matches(query)(latin),latin+' search '+query)
     }

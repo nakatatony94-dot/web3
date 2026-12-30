@@ -1,5 +1,8 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['络石 扶芳藤','叶片对生，可观察叶缘有无细齿','Opposite leaves. Compare the edges for fine teeth.'],
+  ['常春藤 爬山虎','攀援枝常见三裂叶，攀附方式不同','Often three-lobed. Compare rootlets with adhesive discs.'],
+  ['络石 扶芳藤 常春藤 薜荔','常绿藤本，借气生根攀附','Evergreen climbers that cling by aerial roots'],
   ['银杏 无患子 金钱松 白桦','秋叶转为金黄色','Leaves turn golden yellow in autumn'],
   ['鸡爪槭 黄栌 乌桕 枫香 三角枫','秋季叶片可转为鲜红色','Foliage can turn bright red in autumn'],
   ['白玉兰 紫玉兰 二乔玉兰','早春大花常先于叶片开放','Large spring flowers often open before the leaves'],

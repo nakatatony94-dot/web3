@@ -42,7 +42,9 @@ for(const card of cards){
   b.className='save'
   card.append(b)
 }
+const discovery=setupDiscovery(true,render)
 function reset(i,tag=''){
+  discovery.reset()
   page=i
   $('input').value=type=leaf=''
   feature=tag
@@ -54,8 +56,8 @@ function render(){
   syncGuideQuery()
   const matches=guideSearch($('input').value)
   const q=$('input').value.trim().toLowerCase()
-  $('#daily').hidden=!!(page||q||type)
-  monthly.hidden=!!(page||q||type)
+  monthly.hidden=!!(page||q||type||discovery.active)
+  $('#daily').hidden=monthly.hidden
   $('.row h2').textContent=['Plant guide','Identify','Features','Seasons','Favorites'][page]
   tabs.forEach((b,i)=>{b.classList.toggle('on',page===i);b.setAttribute('aria-pressed',page===i)})
   $('#types').hidden=page===2||page===3
@@ -72,6 +74,8 @@ function render(){
   let count=0
   const sort=$('select').selectedIndex
   const list=cards.slice()
+  const order=discovery.newest?-1-sort:sort
+  if(discovery.newest)list.reverse()
   if(sort)list.sort((a,b)=>(sort===1?a.querySelector('img').alt:a.dataset.family).localeCompare(sort===1?b.querySelector('img').alt:b.dataset.family))
   for(const c of list){
     const d=c.dataset,on=saved.has(d.latin),b=c.querySelector('.save')
@@ -79,14 +83,15 @@ function render(){
     b.setAttribute('aria-label',(on?'Remove from favorites: ':'Save: ')+d.latin)
     b.setAttribute('aria-pressed',on)
     const ms=seasons[period]||[Number(period)]
-    c.hidden=!!((page===4&&!on)||(type&&type!==d.type)||(leaf&&leaf!==d.leaf)||
+    c.hidden=!!(!discovery.matches(d.latin)||(page===4&&!on)||(type&&type!==d.type)||(leaf&&leaf!==d.leaf)||
        (feature&&!c.querySelector('.tags').textContent.includes(feature))||
        (page===3&&!ms.some(m=>active(c,m,feature)))||!matches(d.latin))
     for(const t of c.querySelectorAll('.tags span'))t.hidden=page===3&&!ms.some(m=>active(c,m,t.textContent))
     if(!c.hidden)count++
-    if(sort!==previousSort) $('#grid').append(c)
+    if(order!==previousSort) $('#grid').append(c)
   }
-  previousSort=sort
+  previousSort=order
+  discovery.update(count)
   $('#count').textContent=count+(count===1?' entry':' entries')
   $('#empty').hidden=!!count
 }

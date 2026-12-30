@@ -2,7 +2,9 @@ const escapeAttr=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAl
 module.exports=function writeMeta({plants,profiles,root,read,save}){
   const records={}
   profiles.forEach((p,i)=>{
-    records[p.latin]=[...plants[i].slice(0,6),p.name,p.alias,p.family,p.leaf,p.type,...plants[i][8]]
+    const genus=read(p.id+'.html').match(/<p>[^<>]*?\/\s*([^<>/]+属)\s*\//)?.[1]
+    if(!genus)throw Error('Missing genus: '+p.id)
+    records[p.latin]=[...plants[i].slice(0,6),p.name,p.alias,p.family,p.leaf,p.type,...plants[i][8],genus]
   })
   save('search-index.js','window.guideNames='+JSON.stringify(records,null,1)+'\n')
   const urls=[]
