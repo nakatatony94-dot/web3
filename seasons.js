@@ -286,4 +286,30 @@ const viewingCalendar = {
   "Viburnum sargentii": {"花":"5-6","叶":"10-11","果":"8-10"}, // 天目琼花
   "Sorbaria sorbifolia": {"花":"6-8","叶":"4-9"}, // 珍珠梅
   "Punica granatum": {"花":"5-6","果":"9-10"}, // 石榴
+  "Dracaena trifasciata": {"叶":"1-12"}, // 虎皮兰
+  "Schlumbergera truncata": {"花":"11-3","叶":"1-12"}, // 蟹爪兰
+  "Hypericum monogynum": {"花":"5-8"}, // 金丝桃
+  "Hypericum patulum": {"花":"5-7"}, // 金丝梅
+  "Abelia biflora": {"花":"4-5"}, // 六道木
+  "Abelia × grandiflora": {"花":"6-10","叶":"4-11"}, // 大花六道木
+  "Buddleja lindleyana": {"花":"5-9"}, // 醉鱼草
+  "Adinandra millettii": {"花":"5-7","叶":"1-12","果":"9-11"}, // 黄瑞木
+  "Vitex negundo var. cannabifolia": {"花":"6-8","叶":"5-9","果":"9-11"}, // 牡荆
+  "Plumbago auriculata": {"花":"5-10","叶":"4-10"}, // 蓝雪花
+  "Serissa japonica": {"花":"5-7","叶":"4-11"}, // 六月雪
+  "Caryopteris × clandonensis 'Worcester Gold'": {"花":"8-10","叶":"4-9"}, // 金叶莸
+  "Callicarpa bodinieri": {"花":"6-8","果":"9-12"}, // 紫珠
+  "Clerodendrum trichotomum": {"花":"7-9","果":"9-11"}, // 海州常山
+  "Aglaia odorata": {"花":"5-10","叶":"1-12"}, // 米兰
+  "Magnolia × soulangeana": {"花":"2-4","叶":"4-10","果":"9-10"}, // 二乔玉兰
+  "Lonicera maackii": {"花":"4-6","果":"8-10"}, // 金银木
+  "Sambucus williamsii": {"花":"4-5","叶":"4-9","果":"8-10"}, // 接骨木
+  "Amorpha fruticosa": {"花":"5-7","叶":"5-9","果":"9-10"}, // 紫穗槐
+  "Ficus carica": {"叶":"4-10","果":"7-10"}, // 无花果
+  "Nymphaea tetragona": {"花":"6-8","叶":"5-10"}, // 睡莲
+  "Photinia × fraseri": {"花":"5-7","叶":"3-5,9-10","果":"9-10"}, // 红叶石楠
+  "Koelreuteria paniculata": {"花":"6-8","叶":"10-11","果":"9-10"}, // 栾树
+  "Cunninghamia lanceolata": {"叶":"1-12","果":"10-11"}, // 杉木
+  "Cycas revoluta": {"叶":"1-12","果":"10-11"}, // 苏铁
+  "Archontophoenix alexandrae": {"叶":"1-12"}, // 假槟榔
 }

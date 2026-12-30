@@ -90,7 +90,7 @@ for(const p of profiles){
   const gallery=photoTools.markup(id,name,photoTools.list(id),true)
   const lichen=p.type==='Lichen'
   const conifer=['Pinaceae','Cupressaceae'].includes(p.family)
-  const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
+  const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(id==='cycas-revoluta'?['Reproductive structures','Foliage','Seeds'][i]:id==='cunninghamia-lanceolata'&&i===0?'Pollen cones':i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
   const body=`<i lang="la">${latin}</i>${tags(p)}<p>${p.family} · ${latin.split(' ')[0]} · ${p.type}<br>Other name · ${p.alias}</p>
 <h2>${lichen?'Lichen biology':'Botanical description'}</h2><p>${p.intro}</p>
 <h2>How to identify it</h2><ul>${p.features.map(f=>'<li>'+f+'</li>').join('')}</ul>${comparison}

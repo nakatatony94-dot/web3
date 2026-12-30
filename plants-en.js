@@ -4842,5 +4842,447 @@ module.exports = {
       "September–October, ripe fruit"
     ],
     "area": "Native from western Asia toward northwestern South Asia and long grown in Chinese orchards, courtyards and parks."
+  },
+  "Dracaena trifasciata": {
+    "name": "Snake plant",
+    "alias": "Mother-in-law’s tongue, Sansevieria trifasciata",
+    "family": "Asparagaceae",
+    "leaf": "Sword-shaped",
+    "intro": "This evergreen perennial spreads by underground rhizomes. New fans of leaves arise beside older ones. Mature indoor plants occasionally produce a slender flowering stalk.",
+    "features": [
+      "Stiff fleshy blades taper to a point. Look for irregular grey-green bands across each blade. Some cultivars also have yellow margins.",
+      "Clusters of greenish white flowers line the stalk. Narrow floral lobes curl backwards, revealing long stamens."
+    ],
+    "viewing": [
+      "Occasional in late spring or summer, variable indoors",
+      "Banded leaves year-round",
+      "Orange-red berries are rare indoors"
+    ],
+    "area": "Native to tropical Africa. Commonly grown indoors or under glass in the Yangtze basin."
+  },
+  "Schlumbergera truncata": {
+    "name": "Thanksgiving cactus",
+    "alias": "Crab cactus, false Christmas cactus",
+    "family": "Cactaceae",
+    "leaf": "Flattened stem segments",
+    "intro": "This Brazilian cactus grows on trees. The green leaf-like pads are flattened stem segments. Flowers emerge at the tips of the arching chains of segments.",
+    "features": [
+      "Each segment has forward-pointing teeth along its sides and a truncated tip. The joints between segments are narrow.",
+      "The flower tube slopes to one side. The layered petals sweep back around projecting stamens and a long style. Segment shape helps identify plants of different colours."
+    ],
+    "viewing": [
+      "November–March, chiefly in winter",
+      "Green stem segments year-round",
+      "Berries may follow pollination but are rare indoors"
+    ],
+    "area": "Native to humid mountain forests of southeastern Brazil. Usually grown indoors or in greenhouses in the Yangtze basin."
+  },
+  "Hypericum monogynum": {
+    "name": "Goldencup St John’s wort",
+    "alias": "Chinese St John's wort, gold silk flower",
+    "family": "Hypericaceae",
+    "leaf": "Oblong",
+    "intro": "This spreading shrub bears yellow flowers at the shoot tips in early summer. Numerous slender stamens fan out from each centre like golden threads.",
+    "features": [
+      "Smooth-edged oblong leaves grow in opposite pairs with very short stalks. The slender outer branches often arch downwards.",
+      "Viewed from the side, the long stamens can project beyond the five spreading petals. In Hypericum patulum the shorter stamens sit inside a deeper cup."
+    ],
+    "viewing": [
+      "May–August, radiating stamens",
+      "April–October, arching leafy stems",
+      "August–September, egg-shaped capsules"
+    ],
+    "area": "Found on slopes, woodland edges and streamsides in eastern, central and southwestern China. Often planted beside garden ponds."
+  },
+  "Hypericum patulum": {
+    "name": "Goldencup hypericum",
+    "alias": "Spreading St John's wort",
+    "family": "Hypericaceae",
+    "leaf": "Ovate",
+    "intro": "Many branches spread from the base of this shrub. Five broad golden petals form a shallow cup around a dense tuft of short stamens.",
+    "features": [
+      "The opposite oval leaves are paler beneath. Flowers occur singly or in small groups at the shoot tips.",
+      "The rounded petals overlap and curve upwards. The stamens are noticeably shorter than the petals, unlike the long spreading threads of Hypericum monogynum."
+    ],
+    "viewing": [
+      "May–July, cupped flowers",
+      "April–October, oval leaves",
+      "August–October, browning capsules"
+    ],
+    "area": "Found on slopes and in scrub in central and southwestern China. Widely planted in garden borders across the Yangtze basin."
+  },
+  "Abelia biflora": {
+    "name": "Twinflower abelia",
+    "alias": "Two-flowered abelia, Zabelia biflora",
+    "family": "Caprifoliaceae",
+    "leaf": "Oblong",
+    "intro": "Longitudinal grooves mark the stems of this deciduous shrub. In spring, pairs of slender flowers often appear at the tips of short shoots.",
+    "features": [
+      "Most leaves grow opposite one another. The oblong to lance-shaped blades are paler beneath, with fine hairs along the veins.",
+      "White to pale pink tubular flowers often come in pairs. The sepals remain on the slender fruit. Glossy abelia usually flowers later in larger clusters."
+    ],
+    "viewing": [
+      "April–May, paired flowers",
+      "May–September, leaf veins",
+      "August–September, persistent sepals on fruit"
+    ],
+    "area": "Found in hillside scrub and along woodland edges in northern China and the southern part of northeastern China, especially in cool mountain habitats."
+  },
+  "Abelia × grandiflora": {
+    "name": "Glossy abelia",
+    "alias": "Large-flowered abelia, Linnaea × grandiflora",
+    "family": "Caprifoliaceae",
+    "leaf": "Ovate",
+    "intro": "Long stems arch outwards on this garden hybrid. It can retain foliage in mild winters. Pink sepals remain after the flowers drop, extending the display.",
+    "features": [
+      "Small glossy leaves with sparse teeth grow in pairs. Fresh twigs are often reddish brown and carry groups of flowers at their tips.",
+      "White or pink-tinged funnels leave star-shaped sepals behind. The clusters are fuller and the flowering season longer than in twinflower abelia."
+    ],
+    "viewing": [
+      "June–October, white flowers and pink sepals",
+      "April–November, glossy foliage",
+      "Autumn, showy sepals and inconspicuous fruit"
+    ],
+    "area": "A cultivated hybrid widely used in flowering hedges, roadside beds and parks throughout the Yangtze basin."
+  },
+  "Buddleja lindleyana": {
+    "name": "Lindley’s butterfly bush",
+    "alias": "Chinese butterfly bush, Buddleia lindleyana",
+    "family": "Scrophulariaceae",
+    "leaf": "Lanceolate",
+    "intro": "This woody shrub bears long arching sprays of purple flowers in summer. Buds and open flowers often share the same tapering spray.",
+    "features": [
+      "Opposite leaves vary from oval to lance-shaped and are paler below. Young shoots have four angles edged by narrow wings.",
+      "Many flowers face one side of the spray. Each slender curved tube opens into four short lobes. Small dry capsules follow."
+    ],
+    "viewing": [
+      "May–September, arching purple sprays",
+      "April–October, opposite leaves",
+      "September–November, ripening capsules"
+    ],
+    "area": "Native to eastern, central and southern China. Look for it in scrub along roads, stream banks and hillsides, as well as in gardens."
+  },
+  "Adinandra millettii": {
+    "name": "Millett’s adinandra",
+    "alias": "Chinese adinandra",
+    "family": "Pentaphylacaceae",
+    "leaf": "Elliptic",
+    "intro": "An evergreen shrub or small tree with nodding flowers best seen from beneath the branches.",
+    "features": [
+      "Glossy alternate leaves taper to a point and have finely toothed edges.",
+      "White flowers usually hang singly from leaf axils. The round berries ripen black above persistent sepals."
+    ],
+    "viewing": [
+      "May–Jul",
+      "Year-round",
+      "Sep–Nov"
+    ],
+    "area": "Evergreen woods and forest margins in the warm humid hills of southeastern and southern China."
+  },
+  "Vitex negundo var. cannabifolia": {
+    "name": "Cutleaf chastetree",
+    "alias": "Hemp-leaved chaste tree",
+    "family": "Lamiaceae",
+    "leaf": "Palmately compound",
+    "intro": "A deciduous shrub with branching sprays of pale violet flowers above hand-shaped leaves in summer.",
+    "features": [
+      "Opposite leaves usually divide into five toothed leaflets. The middle one is longest.",
+      "The middle lobe of the lower lip is enlarged. Small dark drupes follow in autumn."
+    ],
+    "viewing": [
+      "Jun–Aug",
+      "May–Sep",
+      "Sep–Nov"
+    ],
+    "area": "Sunny slopes and roadsides from northern China through eastern and central China to the southwest."
+  },
+  "Plumbago auriculata": {
+    "name": "Cape leadwort",
+    "alias": "Blue plumbago",
+    "family": "Plumbaginaceae",
+    "leaf": "Obovate",
+    "intro": "A sprawling shrub with sky-blue clusters. Buds and fully open flowers often share the same shoot tip.",
+    "features": [
+      "The alternate leaves sometimes have small ear-like lobes near the base.",
+      "Five flat lobes spread from a long slender tube. Sticky glandular hairs cover the calyx."
+    ],
+    "viewing": [
+      "May–Oct",
+      "Apr–Oct",
+      "Autumn, persistent calyces"
+    ],
+    "area": "Native to South Africa. Grown outdoors in southern China and in frost-protected containers in the Yangtze basin."
+  },
+  "Serissa japonica": {
+    "name": "Snowrose",
+    "alias": "Tree of a thousand stars, Serissa foetida",
+    "family": "Rubiaceae",
+    "leaf": "Elliptic",
+    "intro": "A finely branched shrub often trained as bonsai. Tiny white flowers dot the canopy in early summer.",
+    "features": [
+      "Small smooth-edged leaves grow in pairs with bristly stipules between the stalks.",
+      "White or pinkish flowers appear at the shoot tips or in leaf axils. The petal lobes often have notched tips."
+    ],
+    "viewing": [
+      "May–Jul",
+      "Apr–Nov",
+      "Autumn, small fruit"
+    ],
+    "area": "Stream banks and hillside scrub in the Yangtze basin and farther south in China."
+  },
+  "Caryopteris × clandonensis 'Worcester Gold'": {
+    "name": "Worcester Gold bluebeard",
+    "alias": "Golden blue mist shrub",
+    "family": "Lamiaceae",
+    "leaf": "Lanceolate",
+    "intro": "This garden selection combines golden young foliage with tiers of violet-blue flower clusters in late summer.",
+    "features": [
+      "Opposite leaves have scattered teeth. Fresh growth is brighter in sun and greener in shade.",
+      "Look for a fringed lower lip and projecting stamens. Some stems may die back in winter."
+    ],
+    "viewing": [
+      "Aug–Oct",
+      "Apr–Sep",
+      "Autumn, inconspicuous dry fruit"
+    ],
+    "area": "A garden hybrid grown in sunny borders and on well-drained banks."
+  },
+  "Callicarpa bodinieri": {
+    "name": "Bodinier’s beautyberry",
+    "alias": "Bodinier beautyberry",
+    "family": "Lamiaceae",
+    "leaf": "Elliptic",
+    "intro": "A deciduous shrub whose small summer flowers give way to vivid purple fruit that can persist after leaf fall.",
+    "features": [
+      "The toothed leaves grow in pairs. Flower clusters arise from the leaf axils at successive nodes.",
+      "Round fruits gather close to the nodes, unlike the terminal red sprays of heavenly bamboo."
+    ],
+    "viewing": [
+      "Jun–Aug",
+      "Spring to autumn, opposite leaves",
+      "Sep–Dec"
+    ],
+    "area": "Woodland edges, ravines and scrub in central, southwestern and parts of southeastern China."
+  },
+  "Clerodendrum trichotomum": {
+    "name": "Harlequin glorybower",
+    "alias": "Peanut butter tree",
+    "family": "Lamiaceae",
+    "leaf": "Ovate",
+    "intro": "A deciduous shrub or small tree with fragrant white flowers in late summer. The calyx opens and reddens as the fruit develops.",
+    "features": [
+      "Broad opposite leaves have long stalks and a distinctive smell when bruised.",
+      "Long stamens project from white flowers. In autumn a blue drupe sits in the centre of a red five-pointed calyx."
+    ],
+    "viewing": [
+      "Jul–Sep",
+      "Spring to autumn, opposite leaves",
+      "Sep–Nov"
+    ],
+    "area": "Woodland margins and roadsides across much of China, Japan and the Korean Peninsula."
+  },
+  "Aglaia odorata": {
+    "name": "Chinese perfume plant",
+    "alias": "Chinese rice flower, mock lime",
+    "family": "Meliaceae",
+    "leaf": "Pinnate",
+    "intro": "An evergreen shrub or small tree that flowers in repeated flushes in warmth. Tiny flowers tucked among the leaves give off a strong scent.",
+    "features": [
+      "Each alternate leaf usually has three to five glossy leaflets and a narrow wing along the central stalk.",
+      "The yellow petals curve inward, giving even open flowers a bead-like shape. Potted specimens seldom fruit."
+    ],
+    "viewing": [
+      "May–Oct",
+      "Year-round",
+      "Rare in containers"
+    ],
+    "area": "Found in southern China and Southeast Asia. Often grown in containers and sheltered indoors in winter in the Yangtze region."
+  },
+  "Magnolia × soulangeana": {
+    "name": "Saucer magnolia",
+    "alias": "Tulip magnolia",
+    "family": "Magnoliaceae",
+    "leaf": "Obovate",
+    "intro": "This garden hybrid of Yulan and lily magnolias often develops several trunks. Large cups open on bare branches in early spring.",
+    "features": [
+      "The outer surfaces of the tepals often fade from deep pink at the base to pale tips. The inside is usually white.",
+      "Furry scales protect flower buds. Alternate leaves broaden towards the tip. Some trees bear knobbly aggregate fruits in autumn."
+    ],
+    "viewing": [
+      "Feb–Apr",
+      "Apr–Oct",
+      "Sep–Oct"
+    ],
+    "area": "Widely planted in temperate gardens worldwide and in parks and campuses across the lower Yangtze region."
+  },
+  "Lonicera maackii": {
+    "name": "Amur honeysuckle",
+    "alias": "Maack’s honeysuckle",
+    "family": "Caprifoliaceae",
+    "leaf": "Ovate",
+    "intro": "An upright deciduous shrub whose fragrant white flowers age to yellow. Both colours often share a branch before red berries take their place.",
+    "features": [
+      "Opposite leaves taper to long points. Look for pairs of two-lipped flowers where leaves meet the stem.",
+      "Self-supporting branches and red berries distinguish it from the twining stems and black berries of Japanese honeysuckle."
+    ],
+    "viewing": [
+      "Apr–Jun",
+      "Spring to autumn, opposite leaves",
+      "Aug–Oct"
+    ],
+    "area": "Native to woodland edges and scrub in northeastern, northern and central China. Often planted in hedges."
+  },
+  "Sambucus williamsii": {
+    "name": "Chinese red elder",
+    "alias": "Williams’ elder",
+    "family": "Viburnaceae",
+    "leaf": "Pinnate",
+    "intro": "A deciduous shrub or small tree. Dense clusters of pink buds open to creamy flowers as the new leaves unfold.",
+    "features": [
+      "Opposite compound leaves usually carry five to seven unevenly toothed leaflets including a single terminal leaflet.",
+      "Many branches form a roughly conical flower cluster at the shoot tip. Small fruits often ripen red in dense bunches."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Apr–Sep",
+      "Aug–Oct"
+    ],
+    "area": "Woodland margins, slopes and valleys from northeastern and northern China to the Yangtze basin."
+  },
+  "Amorpha fruticosa": {
+    "name": "False indigo bush",
+    "alias": "Desert false indigo",
+    "family": "Fabaceae",
+    "leaf": "Pinnate",
+    "intro": "Upright stems rise from the base of this deciduous shrub. Orange anthers stand out against deep purple flower spikes in early summer.",
+    "features": [
+      "Alternate compound leaves bear numerous smooth-edged oval leaflets and a single leaflet at the tip.",
+      "Each flower has just one purple petal around the stamens. The short curved pods contrast with the long flat pods of black locust."
+    ],
+    "viewing": [
+      "May–Jul",
+      "May–Sep",
+      "Sep–Oct"
+    ],
+    "area": "Native to North America and introduced across China along riverbanks, road embankments and slopes."
+  },
+  "Ficus carica": {
+    "name": "Common fig",
+    "alias": "Edible fig",
+    "family": "Moraceae",
+    "leaf": "Palmately lobed",
+    "intro": "The pear-shaped structure on this deciduous shrub or small tree encloses many tiny flowers. A small opening at the tip leads into the chamber.",
+    "features": [
+      "Alternate rough leaves usually have three to five lobes with stout veins radiating from the stalk.",
+      "Figs develop in the leaf axils and may ripen green or purple. A cut fig reveals the many tiny fruits formed from individual flowers."
+    ],
+    "viewing": [
+      "Spring and summer, flowers concealed inside the fig",
+      "Apr–Oct",
+      "Jul–Oct"
+    ],
+    "area": "Long cultivated in western Asia and the Mediterranean region and widely grown in Chinese orchards and gardens."
+  },
+  "Nymphaea tetragona": {
+    "name": "Pygmy water lily",
+    "alias": "Dwarf water lily",
+    "family": "Nymphaeaceae",
+    "leaf": "Ovate to elliptic",
+    "intro": "This small white water lily grows from a rhizome in submerged mud. Separate leaf stalks and flower stalks reach the surface. Garden ponds also contain many colourful hybrids.",
+    "features": [
+      "A deep notch runs from the floating leaf edge to the stalk attachment. A lotus leaf has a nearly central stalk and lacks this notch.",
+      "White flowers open close to the water around yellow stamens. Fruits develop underwater without an exposed lotus seed head."
+    ],
+    "viewing": [
+      "Jun–Aug",
+      "May–Oct",
+      "Late summer to autumn, submerged fruits"
+    ],
+    "area": "Temperate and cool regions of the Northern Hemisphere, including ponds and sheltered lake margins in China."
+  },
+  "Photinia × fraseri": {
+    "name": "Red tip photinia",
+    "alias": "Fraser photinia",
+    "family": "Rosaceae",
+    "leaf": "Elliptic",
+    "intro": "This evergreen hybrid is widely clipped into hedges. New leaves emerge scarlet and mature to green. Pruning can prompt another flush of red shoots.",
+    "features": [
+      "Follow a branch from the glossy toothed red leaves at its tip to the older dark green leaves below.",
+      "Unclipped shoots can bear clusters of white flowers and small pomes. Chinese photinia also has reddish young leaves, so check planting records for confirmation."
+    ],
+    "viewing": [
+      "May–Jul",
+      "March–May and September–October, red shoots",
+      "Sep–Oct"
+    ],
+    "area": "A garden hybrid widely planted in hedges, road medians and massed borders in the Yangtze basin."
+  },
+  "Koelreuteria paniculata": {
+    "name": "Golden rain tree",
+    "alias": "Panicled goldenrain tree",
+    "family": "Sapindaceae",
+    "leaf": "Pinnate",
+    "intro": "This deciduous tree carries yellow flower sprays above its crown in summer. Papery capsules hang like little lanterns in autumn.",
+    "features": [
+      "Leaves are usually once pinnate with coarsely toothed or lobed leaflets. Some divide again, but the second branching is usually more pronounced in Chinese flame tree.",
+      "Petals often show orange-red marks at the base. The inflated capsule splits into three papery valves around round black seeds."
+    ],
+    "viewing": [
+      "Jun–Aug",
+      "Oct–Nov",
+      "Sep–Oct"
+    ],
+    "area": "Found on slopes and woodland margins from northern to southwestern China. Widely planted for street and garden shade."
+  },
+  "Cunninghamia lanceolata": {
+    "name": "Chinese fir",
+    "alias": "China fir",
+    "family": "Cupressaceae",
+    "leaf": "Lanceolate",
+    "intro": "A straight evergreen trunk supports tiers of spreading branches. Young trees have a tapered crown. Dead sprays often remain attached to the lower trunk.",
+    "features": [
+      "The flattened narrow leaves curve slightly upwards to sharp tips. Two pale stomatal bands flank the midrib underneath.",
+      "Pollen cones cluster near shoot tips. Rounded seed cones have overlapping pointed scales. Chinese cedar has shorter, awl-shaped leaves arranged around the twig."
+    ],
+    "viewing": [
+      "March–April, pollen clusters",
+      "Year-round",
+      "Oct–Nov"
+    ],
+    "area": "Widely planted on warm humid hillsides and along mountain roads in the Yangtze basin and southern China."
+  },
+  "Cycas revoluta": {
+    "name": "Sago cycad",
+    "alias": "Sago palm, Japanese cycad",
+    "family": "Cycadaceae",
+    "leaf": "Pinnate",
+    "intro": "This evergreen cycad has a stout trunk covered in old leaf bases. Successive crowns of stiff feather-like leaves arch outwards from the top.",
+    "features": [
+      "Narrow leaflets have a prominent midrib and distinctly rolled-under margins. They form two regular rows along the central axis.",
+      "Male and female structures occur on separate plants. Males produce an upright pollen cone. Females carry seeds along the margins of loosely arranged megasporophylls. The orange-red covering is a seed coat."
+    ],
+    "viewing": [
+      "June–July on some mature plants",
+      "Year-round",
+      "Oct–Nov"
+    ],
+    "area": "Native to parts of coastal and island East Asia. Common in southern Chinese gardens and overwintered under shelter in colder areas."
+  },
+  "Archontophoenix alexandrae": {
+    "name": "Alexandra palm",
+    "alias": "Alexander palm, king palm",
+    "family": "Arecaceae",
+    "leaf": "Pinnate",
+    "intro": "This evergreen palm has a single ringed grey trunk. Tightly wrapped leaf sheaths form a smooth green cylinder just below the crown.",
+    "features": [
+      "The trunk often widens near the ground. Long feather-like leaves have narrow leaflets that are green above and silvery white beneath.",
+      "Branched sprays of cream flowers emerge below the green crownshaft. The small oval fruits ripen bright red in hanging clusters."
+    ],
+    "viewing": [
+      "Around April in Hong Kong",
+      "Year-round",
+      "April–July in Hong Kong"
+    ],
+    "area": "Native to moist forests in Queensland, Australia. Planted along streets and in gardens in Fujian, Guangdong, Guangxi and Hainan."
   }
 }
