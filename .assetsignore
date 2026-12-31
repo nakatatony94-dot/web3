@@ -7,6 +7,7 @@
 **/.gitkeep
 .wrangler/
 node_modules/
+vendor/
 .vscode/
 AGENTS.md
 *.cjs

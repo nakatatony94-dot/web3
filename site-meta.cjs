@@ -39,9 +39,26 @@ module.exports=function writeMeta({plants,profiles,root,read,save}){
       const block=['<!-- share:start -->','<link rel="alternate" hreflang="x-default" href="'+root+slug+'">',
         meta,'<meta name="twitter:card" content="summary_large_image">','<!-- share:end -->'].join('\n')
       html=html.replace(schema,()=>block+'\n<script type="application/ld+json">'+JSON.stringify(json).replaceAll('<','\\u003c')+'</script>')
+      if(p){
+        const zhIntro=read(id+'.html').match(/<h2>[^<]*介绍<\/h2><p>(.*?)<\/p>/)?.[1]
+        if(!zhIntro)throw Error('Missing introduction: '+id)
+        html=html.replace(/<script defer src="(?:\.\.\/|en\/)?media\.js" data-card="[^"]*"><\/script>/g,'')
+          .replace('</body>',()=>mediaScript(p,zhIntro,url,en?'../':'')+'</body>')
+      }
       save(file,html)
     }
   }
   save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
     urls.map(url=>'  <url><loc>'+url+'</loc></url>').join('\n')+'\n</urlset>\n')
+}
+const QRCode=require('./vendor/QRCode')
+function mediaScript(p,zhIntro,url,prefix){
+  const qr=new QRCode(-1,0) // automatic version, medium error correction
+  qr.addData(url)
+  qr.make()
+  const bits=Buffer.alloc(Math.ceil(qr.moduleCount**2/8))
+  qr.modules.flat().forEach((on,i)=>{if(on)bits[i>>3]|=1<<(i%8)})
+  const {zh,name,latin,id,intro}=p
+  const data={zh,name,latin,id,intro,zhIntro,size:qr.moduleCount,code:bits.toString('base64')}
+  return '<script defer src="'+prefix+'media.js" data-card="'+escapeAttr(JSON.stringify(data))+'"></script>'
 }

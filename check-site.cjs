@@ -47,6 +47,15 @@ function verify(){
     for(const slug of ['',...ids]){
       const file=prefix+(slug||'index')+'.html',html=read(file),url=root+prefix+slug
       if(slug){
+        const scripts=[...html.matchAll(/<script defer src="(?:\.\.\/)?media\.js" data-card="([^"]+)"/g)]
+        assert.equal(scripts.length,1,file+' media script')
+        const data=JSON.parse(scripts[0][1].replaceAll('&quot;','"').replaceAll('&lt;','<').replaceAll('&amp;','&'))
+        assert(data.id===slug&&data.zh&&data.name&&data.zhIntro&&data.intro,file+' bilingual card')
+        const qr=new (require('./vendor/QRCode'))(-1,0)
+        qr.addData(url)
+        qr.make()
+        const bits=Buffer.from(data.code,'base64')
+        assert(data.size===qr.moduleCount&&qr.modules.flat().every((dark,i)=>dark===!!(bits[i>>3]&(1<<(i%8)))),file+' QR target')
         const blocks=html.split('<div class="related-grid">')
         assert.equal(blocks.length,2,file+' related section')
         const grid=blocks[1].split('</div>')[0]

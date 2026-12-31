@@ -66,6 +66,38 @@ body:has(dialog[open]){overflow:hidden}
 .profile header{border-bottom:1px solid #dedfd4}
 .profile main{max-width:1010px;display:grid;grid-template-columns:34% 1fr;gap:7%;margin-top:48px}
 .profile aside{text-align:center;color:#71796c;font-size:13px}
+.profile aside img,.gallery img{cursor:zoom-in}
+.media-actions,.media-tools,.media-head{display:flex;align-items:center;justify-content:center;gap:8px}
+.media-actions{flex-wrap:wrap;margin:14px 0 6px}
+.media-actions button,.media-modal button,.media-modal .media-tools a{
+  min-height:42px;min-width:42px;border-radius:22px;background:#edf3e8;color:#25543d;
+  border:1px solid #cadac6;font:15px Arial,"Microsoft YaHei",sans-serif;padding:8px 15px;text-decoration:none
+}
+.media-actions button:last-child,.media-modal .media-tools a{background:#25543d;color:white;border-color:#25543d}
+.media-actions button:hover,.media-modal button:hover,.media-modal .media-tools a:hover{filter:brightness(.93)}
+.media-modal{width:min(1160px,96vw);max-width:96vw;max-height:96vh;max-height:96dvh;padding:0;background:#fbfaf4}
+.media-modal::backdrop{background:#0c211acc}
+.media-box{display:flex;flex-direction:column;height:92vh;height:92dvh}
+.media-head{justify-content:space-between;padding:8px 14px}
+.media-head strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.media-head button{font-size:24px;padding:0;flex:none}
+.media-tools{flex-wrap:wrap;padding:10px;font-size:14px}
+.media-tools button:disabled{opacity:.45}
+.media-tools output{text-align:center;min-width:54px}
+.media-tools small{flex-basis:100%;text-align:center;font:13px Arial,sans-serif;color:#526751;background:none;margin:0;padding:0}
+.media-tools span:empty{display:none}
+.lens,.card-preview{display:grid;place-items:center;flex:1;min-height:0;overflow:hidden;background:#e9ebe1;grid-template:100% / 100%}
+.lens{touch-action:none;cursor:grab;user-select:none}
+.lens:active{cursor:grabbing}
+.lens img,.card-preview img,.card-preview canvas{width:auto;height:auto;aspect-ratio:auto;max-width:100%;max-height:100%;min-width:0;min-height:0}
+.lens img{pointer-events:none}
+.media-modal:has(.card-preview){width:min(640px,96vw)}
+.card-preview{padding:10px}
+.card-preview>*{box-shadow:0 2px 14px #14332624}
+@media(max-width:700px){
+ .media-actions button{width:100%;padding:6px 2px;font-size:13px}
+ .media-head{font-size:14px}
+}
 .profile aside img{aspect-ratio:auto;border-radius:16px;margin-bottom:12px}
 .profile i{display:block;margin:8px 0;font-size:21px}
 .profile h2{font-size:23px;margin:28px 0 12px;border-top:1px solid #dedfd4;padding-top:24px}
