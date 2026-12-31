@@ -10,7 +10,7 @@ try{saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{}
 const seasons={Spring:[3,4,5],Summer:[6,7,8],Autumn:[9,10,11],Winter:[12,1,2]}
 const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
 function active(c,m,tag=''){
-  return Array.from(c.querySelectorAll('.tags span')).some(t=>{
+  return Array.from(c.querySelectorAll('.tags [data-tag]')).some(t=>{
     if(t.textContent==='Thallus')return !tag||tag==='Thallus'
     const range=viewingCalendar[c.dataset.latin]?.[t.dataset.tag[1]]
     return (!tag||tag===t.textContent)&&range&&inWindow(range,m)
@@ -43,7 +43,11 @@ for(const card of cards){
   card.append(b)
 }
 const discovery=setupDiscovery(true,render)
+const landscape=setupLandscape(true,render)
+const LANDSCAPE=4,FAVORITES=5
+if(landscape.initial)page=LANDSCAPE
 function reset(i,tag=''){
+  landscape.reset()
   discovery.reset()
   page=i
   $('input').value=type=leaf=''
@@ -58,9 +62,10 @@ function render(){
   const q=$('input').value.trim().toLowerCase()
   monthly.hidden=!!(page||q||type||discovery.active)
   $('#daily').hidden=monthly.hidden
-  $('.row h2').textContent=['Plant guide','Identify','Features','Seasons','Favorites'][page]
+  $('.row h2').textContent=page===LANDSCAPE?'Landscape uses':tabs[page].textContent
+  landscape.update(page===LANDSCAPE)
   tabs.forEach((b,i)=>{b.classList.toggle('on',page===i);b.setAttribute('aria-pressed',page===i)})
-  $('#types').hidden=page===2||page===3
+  $('#types').hidden=page===2||page===3||page===LANDSCAPE
   $('#leaves').hidden=page!==1
   $('#calendar').hidden=page!==3
   $('#ornamental').hidden=page!==2&&page!==3
@@ -83,10 +88,16 @@ function render(){
     b.setAttribute('aria-label',(on?'Remove from favorites: ':'Save: ')+d.latin)
     b.setAttribute('aria-pressed',on)
     const ms=seasons[period]||[Number(period)]
-    c.hidden=!!(!discovery.matches(d.latin)||(page===4&&!on)||(type&&type!==d.type)||(leaf&&leaf!==d.leaf)||
+    c.hidden=!!(!landscape.matches(d.latin)||!discovery.matches(d.latin)||(page===FAVORITES&&!on)||(type&&type!==d.type)||(leaf&&leaf!==d.leaf)||
        (feature&&!c.querySelector('.tags').textContent.includes(feature))||
        (page===3&&!ms.some(m=>active(c,m,feature)))||!matches(d.latin))
-    for(const t of c.querySelectorAll('.tags span'))t.hidden=page===3&&!ms.some(m=>active(c,m,t.textContent))
+    const tags=c.querySelector('.tags')
+    tags.hidden=page===LANDSCAPE
+    const useTags=c.querySelector('.use-tags')
+    if(page===LANDSCAPE&&!c.hidden){
+      if(!useTags)tags.insertAdjacentHTML('afterend',landscape.tags(d.latin))
+    }else useTags?.remove()
+    for(const t of tags.children)t.hidden=page===3&&!ms.some(m=>active(c,m,t.textContent))
     if(!c.hidden)count++
     if(order!==previousSort) $('#grid').append(c)
   }

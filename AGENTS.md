@@ -22,3 +22,6 @@
 - 内容变动后运行 node build-site.cjs，同步双语索引、中文名录和计数、英文页面、分享信息、站点地图及离线推荐。不得运行旧版 build.cjs 重建正文。不要手工修改 en/*.html、search-index.js 或 daily-local.js。
 - 仅调整照片时执行 node update-photos.cjs，然后 node check-site.cjs。今日推荐不加载照片。实拍图集使用 gallery.cjs 统一生成。
 - 发布前检查双语搜索、筛选、语言切换和手机布局，保留 .assetsignore，按用户原有 GitHub Desktop 流程发布。详见 网站维护说明.md。
+## 园林应用
+
+每次新增、改名或删除植物都要同步维护 landscape.cjs，以学名为键，逐条核对常见用途。可多选行道树、景观树、果树、绿篱植物、观赏花卉、垂直绿化、地被植物、水生及湿生植物。仅供野生识别、无常规园林用途的植物使用空数组，地衣使用 null。运行 node build-site.cjs 自动更新双语详情、筛选和搜索。核对分类及返回链接，避免把观果植物直接视作果树。

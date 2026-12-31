@@ -41,12 +41,22 @@ function verify(){
     if(habit!=='地衣')assert(cache[id]&&read(id+'.html').includes(cache[id])&&!cache[id].includes('photos/'),id+' daily')
   }
   const relatedIds=new Map()
+  const landscape=require('./landscape.cjs')
+  const useById=new Map(plants.map(([,latin])=>[plantSlug(latin),landscape.uses[latin]]))
   for(const prefix of ['','en/']){
     const home=read(prefix+'index.html')
     assert.equal(home.match(/class="card"/g).length,plants.length)
     for(const slug of ['',...ids]){
       const file=prefix+(slug||'index')+'.html',html=read(file),url=root+prefix+slug
       if(slug){
+        const uses=useById.get(slug)
+        const sections=[...html.matchAll(/<div class="landscape-profile">([\s\S]*?)<\/div>/g)]
+        assert.equal(sections.length,uses===null?0:1,file+' landscape section')
+        if(uses!==null){
+          const links=[...sections[0][1].matchAll(/href="index\.html\?use=([A-Z])#landscape">([^<]+)<\/a>/g)]
+          assert.deepEqual(links.map(([,key])=>landscape.labels[key][0]),uses,file+' use links')
+          for(const [,key,label] of links)assert.equal(label,landscape.labels[key][prefix?1:0],file+' use language')
+        }
         const scripts=[...html.matchAll(/<script defer src="(?:\.\.\/)?media\.js" data-card="([^"]+)"/g)]
         assert.equal(scripts.length,1,file+' media script')
         const data=JSON.parse(scripts[0][1].replaceAll('&quot;','"').replaceAll('&lt;','<').replaceAll('&amp;','&'))

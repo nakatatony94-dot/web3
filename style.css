@@ -314,3 +314,24 @@ body:has(dialog[open]){overflow:hidden}
  #about{font-size:12px}
  .profile header .brand svg{display:none}
 }
+#landscape:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;scroll-margin-top:16px}
+#landscape button,.landscape-profile a{border:1px solid #cadbc8;border-radius:24px;padding:10px 17px;font-size:15px;color:#27553f}
+#landscape button:hover,.landscape-profile a:hover{background:#e5f0df}
+#landscape p{width:100%;font-size:14px;line-height:1.6;color:#526751;margin:4px 0 12px}
+.landscape-profile a{display:inline-block;background:#eef4e8;text-decoration:none;margin:0 3px 6px 0}
+.use-tags [data-use=F]{background:#faedf0;color:#894760}
+.use-tags [data-use=R]{background:#fff0da;color:#895522}
+.use-tags [data-use=W]{background:#e1f0f4;color:#295b6b}
+.use-tags [data-use=V],.use-tags [data-use=G]{background:#f2f1db;color:#5b5b24}
+@media(min-width:1081px){header nav{gap:clamp(14px,1.9vw,34px);margin-right:0;white-space:nowrap}}
+@media(max-width:680px){
+ #landscape:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ #landscape button{padding:6px 2px;font-size:13px;min-height:42px;border-radius:10px}
+ #landscape p{grid-column:1/-1;font-size:13px}
+ .use-tags span{overflow-wrap:anywhere}
+}
+@media(max-width:485px){
+ header .wrap nav{display:grid;grid-template-columns:repeat(3,1fr);height:auto;gap:0;font-size:14px}
+ header nav button{height:40px}
+ header nav .on:after{bottom:2px}
+}

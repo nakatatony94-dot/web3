@@ -51,7 +51,7 @@ ${icons('../')}
 <link rel="stylesheet" href="../style.css"><script defer src="../i18n.js"></script></head>
 <body class="english ${slug?'profile':''}"><header><div class="wrap">
 <a href="index.html" class="brand">${read('index.html').match(/<svg .*?<\/svg>/)[0]}City Flora</a>
-${slug?'<a href="index.html">← Guide</a>':'<nav>'+['Guide','Identify','Features','Seasons','Favorites'].map((t,i)=>'<button'+(i?'':' class="on"')+'>'+t+'</button>').join('')+'</nav><button id="about">About</button>'}
+${slug?'<a href="index.html">← Guide</a>':'<nav>'+['Guide','Identify','Features','Seasons','Landscape','Favorites'].map((t,i)=>'<button'+(i?'':' class="on"')+'>'+t+'</button>').join('')+'</nav><button id="about">About</button>'}
 ${lang(true,id)}</div></header>`
 }
 const tags=p=>'<span class="tags">'+p.tags.map(t=>'<span data-tag="'+t+'">'+names[t]+'</span>').join('')+'</span>'

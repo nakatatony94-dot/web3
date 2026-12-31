@@ -5,7 +5,7 @@ const countSpecies = entries => new Set(entries.map(p=>p[1])).size
 $('#species-total').textContent = countSpecies(plants.filter(p=>p[3]!=='地衣'))
 $('#lichen-total').textContent = countSpecies(plants.filter(p=>p[3]==='地衣'))
 const key = 'urban-flora.favorites'
-const SEASON = 3, FAVORITES = 4
+const SEASON = 3, LANDSCAPE = 4, FAVORITES = 5
 const months = Array.from({length:12}, (_,i)=>i+1)
 const periods = {春季:[3,4,5], 夏季:[6,7,8], 秋季:[9,10,11], 冬季:[12,1,2]}
 const currentMonth = Number(new Intl.DateTimeFormat('en-US',{month:'numeric',timeZone:'Asia/Shanghai'}).format(new Date()))
@@ -73,7 +73,10 @@ function show(content){
   $('dialog').scrollTop = 0
 }
 const discovery=setupDiscovery(false,render)
+const landscape=setupLandscape(false,render)
+if(landscape.initial)page=LANDSCAPE
 function reset(index,tag=''){
+  landscape.reset()
   discovery.reset()
   page=index
   period=currentMonth+'月'
@@ -88,7 +91,8 @@ function render(){
     b.setAttribute('aria-pressed',page===i)
   })
   $('.row h2').textContent = page ? tabs[page].textContent : '植物名录'
-  $('#types').hidden = page===2 || page===SEASON
+  $('#types').hidden = page===2 || page===SEASON || page===LANDSCAPE
+  landscape.update(page===LANDSCAPE)
   $('#calendar').hidden = page!==SEASON
   $('#ornamental').hidden = page!==2 && page!==SEASON
   const selected={types:type,leaves:leaf,ornamental:category,seasons:period,months:period}
@@ -104,7 +108,7 @@ function render(){
   $('#daily').hidden = monthly.hidden || !dailyId
   const list = plants.filter(p=>(page!==FAVORITES || favorites.has(p[1])) &&
     (category ? visibleTags(p).includes(category) : visibleTags(p).length>0) && (!type || type===p[3]) && (!leaf || leaf===p[4]) &&
-    matches(p[1]) && discovery.matches(p[1]))
+    matches(p[1]) && discovery.matches(p[1]) && landscape.matches(p[1]))
   discovery.update(list.length)
   if(discovery.newest)list.reverse()
   const sort=$('select').selectedIndex
@@ -116,7 +120,7 @@ function render(){
   for(const p of list){
     const card=document.createElement('div')
     card.className='card'
-    const tags=page===SEASON ? seasonalTags(visibleTags(p),p) : tagMarkup(p[8])
+    const tags=page===LANDSCAPE ? landscape.tags(p[1]) : page===SEASON ? seasonalTags(visibleTags(p),p) : tagMarkup(p[8])
     card.innerHTML=`<a class="open" href="${plantSlug(p[1])}.html"><img loading="lazy" decoding="async" alt="${p[0]}（${p[1]}）示意图" data-src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i>${tags}</a>`
     
     card.append(favoriteButton(p))

@@ -1,3 +1,4 @@
+window.landscapeIndex={"labels":{"S":["行道树","Street Trees"],"T":["景观树","Ornamental Trees"],"R":["果树","Fruit Trees"],"H":["绿篱植物","Hedge Plants"],"F":["观赏花卉","Ornamental Flowers"],"V":["垂直绿化","Vertical Greening"],"G":["地被植物","Ground Covers"],"W":["水生及湿生植物","Aquatic & Wetland Plants"]},"codes":{"Ginkgo biloba":"ST","Magnolia denudata":"ST","Cinnamomum camphora":"ST","Acer palmatum":"T","Osmanthus fragrans":"STH","Rosa chinensis":"HF","Hydrangea macrophylla":"F","Taraxacum mongolicum":"G","Zelkova serrata":"ST","Celtis sinensis":"ST","Triadica sebifera":"ST","Catalpa bungei":"ST","Taxodium ascendens":"TW","Pterocarya stenoptera":"ST","Acer buergerianum":"ST","Liquidambar formosana":"ST","Ligustrum lucidum":"STH","Quercus rubra":"ST","Salix babylonica":"STW","Albizia julibrissin":"ST","Metasequoia glyptostroboides":"STW","Broussonetia papyrifera":"T","Ulmus pumila":"ST","Styphnolobium japonicum":"ST","Firmiana simplex":"ST","Platanus x acerifolia":"ST","Pseudocydonia sinensis":"RT","Magnolia grandiflora":"ST","Koelreuteria bipinnata":"ST","Melia azedarach":"ST","Bombax ceiba":"ST","Aesculus chinensis":"ST","Sapindus mukorossi":"ST","Delonix regia":"ST","Nandina domestica":"TH","Ilex cornuta":"TH","Chimonanthus praecox":"TF","Prunus mume":"RTF","Ulmus parvifolia":"ST","Liriodendron chinense":"ST","Hibiscus mutabilis":"TF","Camellia japonica":"THF","Rhododendron simsii":"HF","Lagerstroemia indica":"STF","Loropetalum chinense var. rubrum":"TH","Pittosporum tobira":"TH","Gardenia jasminoides":"HF","Magnolia figo":"THF","Magnolia liliiflora":"TF","Fatsia japonica":"G","Elaeocarpus decipiens":"ST","Prunus salicina":"RT","Prunus persica":"RTF","Prunus armeniaca":"RTF","Cerasus serrulata var. lannesiana":"STF","Malus spectabilis":"TF","Begonia grandis":"FG","Wisteria sinensis":"VF","Forsythia suspensa":"HF","Jasminum nudiflorum":"FG","Paeonia suffruticosa":"F","Campsis grandiflora":"VF","Rosa multiflora":"VHF","Paeonia lactiflora":"F","Rosa rugosa":"HF","Tulipa gesneriana":"F","Fraxinus chinensis":"ST","Quercus acutissima":"ST","Pistacia chinensis":"ST","Acer truncatum":"ST","Acer mono":"ST","Tilia tuan":"ST","Catalpa ovata":"ST","Paulownia tomentosa":"T","Morus alba":"RT","Castanea mollissima":"RT","Photinia serratifolia":"TH","Pinus bungeana":"T","Mangifera indica":"SRT","Ficus virens var. sublanceolata":"ST","Cercis chinensis":"TF","Bougainvillea spectabilis":"VHF","Taxodium distichum":"TW","Nerium oleander":"HF","Camptotheca acuminata":"ST","Populus alba":"ST","Populus gansuensis":"ST","Populus euphratica":"T","Litchi chinensis":"RT","Eriobotrya japonica":"SRT","Citrus reticulata":"RT","Citrus maxima":"RT","Dimocarpus longan":"RT","Ligustrum quihoui":"H","Ilex chinensis":"TH","Buxus sinica var. parvifolia":"H","Euonymus alatus":"TH","Pyracantha fortuneana":"TH","Malus domestica":"RT","Ficus religiosa":"ST","Nelumbo nucifera":"FW","Alcea rosea":"F","Lonicera japonica":"VFG","Miscanthus sinensis":"G","Miscanthus sacchariflorus":"W","Phragmites australis":"W","Cortaderia selloana":"F","Calliandra haematocephala":"TF","Euphorbia pulcherrima":"F","Jasminum sambac":"F","Magnolia × alba":"ST","Viola tricolor":"F","Salvia splendens":"F","Helianthus annuus":"F","Narcissus tazetta var. chinensis":"F","Canna indica":"FW","Impatiens balsamina":"F","Juniperus chinensis":"TH","Platycladus orientalis":"TH","Cedrus deodara":"T","Pinus massoniana":"T","Pinus tabuliformis":"T","Papaver rhoeas":"F","Hemerocallis fulva":"FG","Zephyranthes candida":"FG","Lycoris radiata":"FG","Ipomoea nil":"VF","Matthiola incana":"F","Diospyros kaki":"RT","Cotinus coggygria":"T","Parthenocissus tricuspidata":"VG","Prunus cerasifera f. atropurpurea":"ST","Rhus typhina":"T","Prunus × yedoensis":"STF","Acorus calamus":"W","Ficus pumila":"VG","Xanthium strumarium":"","Typha orientalis":"W","Usnea longissima":null,"Tribulus terrestris":"","Thalia dealbata":"FW","Lythrum salicaria":"FW","Iris laevigata":"FW","Pontederia cordata":"FW","Acorus tatarinowii":"GW","Pieris japonica":"TF","Hamamelis mollis":"TF","Ophiopogon japonicus":"G","Chaenomeles speciosa":"HF","Polygonum hydropiper":"W","Polygonum orientale":"FW","Bauhinia × blakeana":"STF","Bauhinia variegata":"STF","Cymbidium goeringii":"F","Chrysanthemum × morifolium":"F","Pinus pinea":"T","Prunus japonica":"HF","Salvia rosmarinus":"HG","Murraya paniculata":"THF","Salvia japonica":"FG","Plantago asiatica":"G","Tradescantia virginiana":"FG","Hosta longipes":"FG","Liriope spicata":"G","Lilium lancifolium":"F","Narcissus pseudonarcissus":"F","Mirabilis jalapa":"F","Portulaca grandiflora":"FG","Cleome houtteana":"F","Anthurium andraeanum":"F","Acer saccharum":"ST","Quercus alba":"ST","Quercus virginiana":"ST","Yucca brevifolia":"T","Sequoia sempervirens":"T","Sequoiadendron giganteum":"T","Pseudotsuga menziesii":"T","Pseudolarix amabilis":"T","Pinus thunbergii":"T","Olea europaea":"RT","Paubrasilia echinata":"T","Syringa oblata":"TF","Cymbidium faberi":"F","Ficus microcarpa":"ST","Camellia sasanqua":"THF","Ruellia simplex":"FG","Ligustrum × vicaryi":"H","Salvia leucantha":"F","Nassella tenuissima":"G","Musa basjoo":"T","Verbena officinalis":"F","Cosmos bipinnatus":"F","Zinnia elegans":"F","Tagetes erecta":"F","Hibiscus syriacus":"THF","Muhlenbergia capillaris":"F","Dianthus chinensis":"FG","Verbena × hybrida":"FG","Berberis thunbergii var. atropurpurea":"H","Euonymus japonicus":"H","Buxus sinica":"H","Iris germanica":"FG","Lilium brownii var. viridulum":"F","Ficus altissima":"ST","Ceiba speciosa":"STF","Dracontomelon duperreanum":"SRT","Roystonea regia":"ST","Hibiscus rosa-sinensis":"THF","Pinus sylvestris var. mongolica":"T","Picea asperata":"T","Betula platyphylla":"ST","Salix matsudana":"ST","Prunus sibirica":"RTF","Prunus davidiana":"STF","Syringa amurensis":"STF","Ulmus pumila 'Jinye'":"ST","Ligustrum obtusifolium":"H","Cornus alba":"TH","Spiraea thunbergii":"HF","Forsythia mandshurica":"HF","Clivia miniata":"F","Phalaenopsis aphrodite":"F","Hylotelephium erythrostictum":"FG","Hosta plantaginea":"FG","Symphyotrichum novi-belgii":"F","Orychophragmus violaceus":"FG","Dendrobium nobile":"F","Prunus triloba":"TF","Rosa xanthina":"HF","Rosa Floribunda Group":"HF","Euonymus japonicus 'Aureomarginatus'":"H","Malus micromalus":"TF","Ixora chinensis":"HF","Codiaeum variegatum":"H","Schefflera heptaphylla":"TH","Ficus microcarpa 'Golden Leaves'":"TH","Ehretia microphylla":"H","Jacaranda mimosifolia":"STF","Cinnamomum japonicum":"ST","Celtis tetrandra":"ST","Taxus chinensis":"TH","Podocarpus macrophyllus":"TH","Araucaria cunninghamii":"T","Cryptomeria fortunei":"ST","Abies fabri":"T","Larix gmelinii":"T","Chionanthus retusus":"STF","Liriodendron tulipifera":"ST","Bischofia polycarpa":"ST","Tamarix ramosissima":"TH","Robinia pseudoacacia":"ST","Viburnum odoratissimum var. awabuki":"TH","Ailanthus altissima":"ST","Toona sinensis":"ST","Eucommia ulmoides":"ST","Eucalyptus globulus":"ST","Juglans regia":"RT","Morella rubra":"RT","Crataegus pinnatifida":"RTF","Pyrus pyrifolia":"RTF","Ziziphus jujuba":"RT","Mahonia fortunei":"H","Distylium racemosum":"H","Aucuba japonica 'Variegata'":"H","Ilex crenata 'Convexa'":"H","Ilex cornuta 'Fortunei'":"H","Juniperus sabina":"G","Juniperus procumbens":"G","Taxus cuspidata var. nana":"GH","Yucca gloriosa":"TF","Platycladus orientalis 'Sieboldii'":"TH","Yucca filamentosa":"FG","Rhododendron × pulchrum":"HF","Rhododendron Kurume Group":"HF","Rhododendron Satsuki Group":"HF","Forsythia viridissima":"HF","Kerria japonica":"HF","Spiraea salicifolia":"HF","Viburnum macrocephalum f. keteleeri":"TF","Viburnum macrocephalum":"TF","Weigela florida":"HF","Kolkwitzia amabilis":"TF","Viburnum sargentii":"T","Sorbaria sorbifolia":"TF","Punica granatum":"RTF","Dracaena trifasciata":"G","Schlumbergera truncata":"F","Hypericum monogynum":"FG","Hypericum patulum":"HF","Abelia biflora":"H","Abelia × grandiflora":"HF","Buddleja lindleyana":"F","Adinandra millettii":"T","Vitex negundo var. cannabifolia":"TH","Plumbago auriculata":"VF","Serissa japonica":"HF","Caryopteris × clandonensis 'Worcester Gold'":"FG","Callicarpa bodinieri":"T","Clerodendrum trichotomum":"TF","Aglaia odorata":"TF","Magnolia × soulangeana":"TF","Lonicera maackii":"TH","Sambucus williamsii":"T","Amorpha fruticosa":"H","Ficus carica":"RT","Nymphaea tetragona":"FW","Photinia × fraseri":"H","Koelreuteria paniculata":"ST","Cunninghamia lanceolata":"T","Cycas revoluta":"T","Archontophoenix alexandrae":"ST","Trachelospermum jasminoides":"VG","Euonymus fortunei":"VG","Hedera nepalensis var. sinensis":"VG","Cercidiphyllum japonicum":"ST","Cornus kousa":"TF","Monstera deliciosa":"V","Torreya grandis":"T","Juniperus chinensis 'Kaizuka'":"TH","Trachycarpus fortunei":"ST","Livistona chinensis":"ST","Dypsis lutescens":"T","Caryota maxima":"T","Phoenix canariensis":"ST","Rhapis excelsa":"TH","Phyllostachys edulis":"T","Bambusa multiplex 'Fernleaf'":"H","Phyllostachys nigra":"T","Bambusa ventricosa":"T","Acer rubrum":"ST","Acer palmatum 'Atropurpureum'":"T","Buxus bodinieri":"H","Pinus parviflora":"T","Nageia nagi":"T","Magnolia chapensis":"ST","Plumeria rubra 'Acutifolia'":"TF","Petunia × hybrida":"FG","Dahlia pinnata":"F"}};
 window.guideNames={
  "Ginkgo biloba": [
   "银杏",
@@ -12,6 +13,10 @@ window.guideNames={
   "Fan-shaped",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "银杏属"
  ],
  "Magnolia denudata": [
@@ -27,6 +32,10 @@ window.guideNames={
   "Obovate",
   "Tree",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "木兰属"
  ],
  "Cinnamomum camphora": [
@@ -43,6 +52,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "樟属"
  ],
  "Acer palmatum": [
@@ -59,6 +72,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "槭属"
  ],
  "Osmanthus fragrans": [
@@ -74,6 +89,12 @@ window.guideNames={
   "Elliptic",
   "Shrub",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "木犀属"
  ],
  "Rosa chinensis": [
@@ -89,6 +110,10 @@ window.guideNames={
   "Pinnate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蔷薇属"
  ],
  "Hydrangea macrophylla": [
@@ -104,6 +129,8 @@ window.guideNames={
   "Ovate",
   "Shrub",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "绣球属"
  ],
  "Taraxacum mongolicum": [
@@ -120,6 +147,8 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏果植物",
+  "地被植物",
+  "Ground Covers",
   "蒲公英属"
  ],
  "Zelkova serrata": [
@@ -135,6 +164,10 @@ window.guideNames={
   "Elliptic",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榉属"
  ],
  "Celtis sinensis": [
@@ -151,6 +184,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "朴属"
  ],
  "Triadica sebifera": [
@@ -167,6 +204,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "乌桕属"
  ],
  "Catalpa bungei": [
@@ -183,6 +224,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "梓属"
  ],
  "Taxodium ascendens": [
@@ -198,6 +243,10 @@ window.guideNames={
   "Scale-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "落羽杉属"
  ],
  "Pterocarya stenoptera": [
@@ -214,6 +263,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "枫杨属"
  ],
  "Acer buergerianum": [
@@ -230,6 +283,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "槭属"
  ],
  "Liquidambar formosana": [
@@ -246,6 +303,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "枫香树属"
  ],
  "Ligustrum lucidum": [
@@ -263,6 +324,12 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "女贞属"
  ],
  "Quercus rubra": [
@@ -279,6 +346,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "栎属"
  ],
  "Salix babylonica": [
@@ -294,6 +365,12 @@ window.guideNames={
   "Lance-shaped",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "柳属"
  ],
  "Albizia julibrissin": [
@@ -310,6 +387,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "合欢属"
  ],
  "Metasequoia glyptostroboides": [
@@ -325,6 +406,12 @@ window.guideNames={
   "Linear",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "水杉属"
  ],
  "Broussonetia papyrifera": [
@@ -341,6 +428,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "构属"
  ],
  "Ulmus pumila": [
@@ -357,6 +446,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榆属"
  ],
  "Styphnolobium japonicum": [
@@ -374,6 +467,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "槐属"
  ],
  "Firmiana simplex": [
@@ -390,6 +487,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "梧桐属"
  ],
  "Platanus x acerifolia": [
@@ -406,6 +507,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "悬铃木属"
  ],
  "Pseudocydonia sinensis": [
@@ -422,6 +527,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "木瓜属"
  ],
  "Magnolia grandiflora": [
@@ -439,6 +548,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "木兰属"
  ],
  "Koelreuteria bipinnata": [
@@ -456,6 +569,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "栾树属"
  ],
  "Melia azedarach": [
@@ -472,6 +589,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "楝属"
  ],
  "Bombax ceiba": [
@@ -487,6 +608,10 @@ window.guideNames={
   "Palmately compound",
   "Tree",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "木棉属"
  ],
  "Aesculus chinensis": [
@@ -504,6 +629,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "七叶树属"
  ],
  "Sapindus mukorossi": [
@@ -520,6 +649,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "无患子属"
  ],
  "Delonix regia": [
@@ -537,6 +670,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "凤凰木属"
  ],
  "Nandina domestica": [
@@ -553,6 +690,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "南天竹属"
  ],
  "Ilex cornuta": [
@@ -569,6 +710,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "冬青属"
  ],
  "Chimonanthus praecox": [
@@ -584,6 +729,10 @@ window.guideNames={
   "Elliptic",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蜡梅属"
  ],
  "Prunus mume": [
@@ -600,6 +749,12 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Ulmus parvifolia": [
@@ -615,6 +770,10 @@ window.guideNames={
   "Elliptic",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榆属"
  ],
  "Liriodendron chinense": [
@@ -631,6 +790,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "鹅掌楸属"
  ],
  "Hibiscus mutabilis": [
@@ -646,6 +809,10 @@ window.guideNames={
   "Palmately lobed",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "木槿属"
  ],
  "Camellia japonica": [
@@ -662,6 +829,12 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "山茶属"
  ],
  "Rhododendron simsii": [
@@ -677,6 +850,10 @@ window.guideNames={
   "Obovate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "杜鹃花属"
  ],
  "Lagerstroemia indica": [
@@ -692,6 +869,12 @@ window.guideNames={
   "Elliptic",
   "Shrub",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "紫薇属"
  ],
  "Loropetalum chinense var. rubrum": [
@@ -708,6 +891,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "檵木属"
  ],
  "Pittosporum tobira": [
@@ -725,6 +912,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "海桐花属"
  ],
  "Gardenia jasminoides": [
@@ -741,6 +932,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "栀子属"
  ],
  "Magnolia figo": [
@@ -756,6 +951,12 @@ window.guideNames={
   "Elliptic",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "木兰属"
  ],
  "Magnolia liliiflora": [
@@ -771,6 +972,10 @@ window.guideNames={
   "Obovate",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "木兰属"
  ],
  "Fatsia japonica": [
@@ -788,6 +993,8 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "地被植物",
+  "Ground Covers",
   "八角金盘属"
  ],
  "Elaeocarpus decipiens": [
@@ -804,6 +1011,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "杜英属"
  ],
  "Prunus salicina": [
@@ -820,6 +1031,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "李属"
  ],
  "Prunus persica": [
@@ -836,6 +1051,12 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Prunus armeniaca": [
@@ -852,6 +1073,12 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Cerasus serrulata var. lannesiana": [
@@ -867,6 +1094,12 @@ window.guideNames={
   "Ovate",
   "Tree",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "樱属"
  ],
  "Malus spectabilis": [
@@ -883,6 +1116,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "苹果属"
  ],
  "Begonia grandis": [
@@ -899,6 +1136,10 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "秋海棠属"
  ],
  "Wisteria sinensis": [
@@ -915,6 +1156,10 @@ window.guideNames={
   "Climber",
   "赏叶植物",
   "赏花植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "观赏花卉",
+  "Ornamental Flowers",
   "紫藤属"
  ],
  "Forsythia suspensa": [
@@ -930,6 +1175,10 @@ window.guideNames={
   "Ovate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "连翘属"
  ],
  "Jasminum nudiflorum": [
@@ -945,6 +1194,10 @@ window.guideNames={
   "Trifoliate",
   "Shrub",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "素馨属"
  ],
  "Paeonia suffruticosa": [
@@ -960,6 +1213,8 @@ window.guideNames={
   "Biternate",
   "Shrub",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "芍药属"
  ],
  "Campsis grandiflora": [
@@ -975,6 +1230,10 @@ window.guideNames={
   "Pinnate",
   "Climber",
   "赏花植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "观赏花卉",
+  "Ornamental Flowers",
   "凌霄属"
  ],
  "Rosa multiflora": [
@@ -991,6 +1250,12 @@ window.guideNames={
   "Climber",
   "赏花植物",
   "赏果植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蔷薇属"
  ],
  "Paeonia lactiflora": [
@@ -1006,6 +1271,8 @@ window.guideNames={
   "Biternate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "芍药属"
  ],
  "Rosa rugosa": [
@@ -1022,6 +1289,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蔷薇属"
  ],
  "Tulipa gesneriana": [
@@ -1037,6 +1308,8 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "郁金香属"
  ],
  "Fraxinus chinensis": [
@@ -1053,6 +1326,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "梣属"
  ],
  "Quercus acutissima": [
@@ -1069,6 +1346,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "栎属"
  ],
  "Pistacia chinensis": [
@@ -1085,6 +1366,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "黄连木属"
  ],
  "Acer truncatum": [
@@ -1101,6 +1386,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "槭属"
  ],
  "Acer mono": [
@@ -1117,6 +1406,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "槭属"
  ],
  "Tilia tuan": [
@@ -1133,6 +1426,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "椴树属"
  ],
  "Catalpa ovata": [
@@ -1150,6 +1447,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "梓属"
  ],
  "Paulownia tomentosa": [
@@ -1166,6 +1467,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
   "泡桐属"
  ],
  "Morus alba": [
@@ -1182,6 +1485,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "桑属"
  ],
  "Castanea mollissima": [
@@ -1198,6 +1505,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "栗属"
  ],
  "Photinia serratifolia": [
@@ -1215,6 +1526,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "石楠属"
  ],
  "Pinus bungeana": [
@@ -1230,6 +1545,8 @@ window.guideNames={
   "Needle-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "松属"
  ],
  "Mangifera indica": [
@@ -1246,6 +1563,12 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "杧果属"
  ],
  "Ficus virens var. sublanceolata": [
@@ -1262,6 +1585,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榕属"
  ],
  "Cercis chinensis": [
@@ -1277,6 +1604,10 @@ window.guideNames={
   "Heart-shaped",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "紫荆属"
  ],
  "Bougainvillea spectabilis": [
@@ -1292,6 +1623,12 @@ window.guideNames={
   "Ovate",
   "Climber",
   "赏花植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "叶子花属"
  ],
  "Taxodium distichum": [
@@ -1307,6 +1644,10 @@ window.guideNames={
   "Linear",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "落羽杉属"
  ],
  "Nerium oleander": [
@@ -1322,6 +1663,10 @@ window.guideNames={
   "Lance-shaped",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "夹竹桃属"
  ],
  "Camptotheca acuminata": [
@@ -1338,6 +1683,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "喜树属"
  ],
  "Populus alba": [
@@ -1353,6 +1702,10 @@ window.guideNames={
   "Palmately lobed",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "杨属"
  ],
  "Populus gansuensis": [
@@ -1368,6 +1721,10 @@ window.guideNames={
   "Ovate",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "杨属"
  ],
  "Populus euphratica": [
@@ -1383,6 +1740,8 @@ window.guideNames={
   "Ovate",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "杨属"
  ],
  "Litchi chinensis": [
@@ -1399,6 +1758,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "荔枝属"
  ],
  "Eriobotrya japonica": [
@@ -1416,6 +1779,12 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "枇杷属"
  ],
  "Citrus reticulata": [
@@ -1432,6 +1801,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "柑橘属"
  ],
  "Citrus maxima": [
@@ -1448,6 +1821,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "柑橘属"
  ],
  "Dimocarpus longan": [
@@ -1464,6 +1841,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "龙眼属"
  ],
  "Ligustrum quihoui": [
@@ -1481,6 +1862,8 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "女贞属"
  ],
  "Ilex chinensis": [
@@ -1497,6 +1880,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "冬青属"
  ],
  "Buxus sinica var. parvifolia": [
@@ -1512,6 +1899,8 @@ window.guideNames={
   "Obovate",
   "Shrub",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
   "黄杨属"
  ],
  "Euonymus alatus": [
@@ -1528,6 +1917,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "卫矛属"
  ],
  "Pyracantha fortuneana": [
@@ -1544,6 +1937,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "火棘属"
  ],
  "Malus domestica": [
@@ -1560,6 +1957,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "苹果属"
  ],
  "Ficus religiosa": [
@@ -1575,6 +1976,10 @@ window.guideNames={
   "Heart-shaped",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榕属"
  ],
  "Nelumbo nucifera": [
@@ -1592,6 +1997,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "莲属"
  ],
  "Alcea rosea": [
@@ -1607,6 +2016,8 @@ window.guideNames={
   "Palmately lobed",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蜀葵属"
  ],
  "Lonicera japonica": [
@@ -1622,6 +2033,12 @@ window.guideNames={
   "Ovate",
   "Climber",
   "赏花植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "忍冬属"
  ],
  "Miscanthus sinensis": [
@@ -1638,6 +2055,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "地被植物",
+  "Ground Covers",
   "芒属"
  ],
  "Miscanthus sacchariflorus": [
@@ -1654,6 +2073,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "芒属"
  ],
  "Phragmites australis": [
@@ -1670,6 +2091,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "芦苇属"
  ],
  "Cortaderia selloana": [
@@ -1686,6 +2109,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蒲苇属"
  ],
  "Calliandra haematocephala": [
@@ -1701,6 +2126,10 @@ window.guideNames={
   "Bipinnate",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "朱缨花属"
  ],
  "Euphorbia pulcherrima": [
@@ -1717,6 +2146,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "大戟属"
  ],
  "Jasminum sambac": [
@@ -1732,6 +2163,8 @@ window.guideNames={
   "Ovate",
   "Shrub",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "素馨属"
  ],
  "Magnolia × alba": [
@@ -1747,6 +2180,10 @@ window.guideNames={
   "Lance-shaped",
   "Tree",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "木兰属"
  ],
  "Viola tricolor": [
@@ -1762,6 +2199,8 @@ window.guideNames={
   "Ovate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "堇菜属"
  ],
  "Salvia splendens": [
@@ -1777,6 +2216,8 @@ window.guideNames={
   "Ovate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "鼠尾草属"
  ],
  "Helianthus annuus": [
@@ -1793,6 +2234,8 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏果植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "向日葵属"
  ],
  "Narcissus tazetta var. chinensis": [
@@ -1808,6 +2251,8 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "水仙属"
  ],
  "Canna indica": [
@@ -1824,6 +2269,10 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "美人蕉属"
  ],
  "Impatiens balsamina": [
@@ -1839,6 +2288,8 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "凤仙花属"
  ],
  "Juniperus chinensis": [
@@ -1854,6 +2305,10 @@ window.guideNames={
   "Scale-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "圆柏属"
  ],
  "Platycladus orientalis": [
@@ -1869,6 +2324,10 @@ window.guideNames={
   "Scale-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "侧柏属"
  ],
  "Cedrus deodara": [
@@ -1884,6 +2343,8 @@ window.guideNames={
   "Needle-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "雪松属"
  ],
  "Pinus massoniana": [
@@ -1899,6 +2360,8 @@ window.guideNames={
   "Needle-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "松属"
  ],
  "Pinus tabuliformis": [
@@ -1914,6 +2377,8 @@ window.guideNames={
   "Needle-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "松属"
  ],
  "Papaver rhoeas": [
@@ -1929,6 +2394,8 @@ window.guideNames={
   "Pinnately lobed",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "罂粟属"
  ],
  "Hemerocallis fulva": [
@@ -1945,6 +2412,10 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "萱草属"
  ],
  "Zephyranthes candida": [
@@ -1960,6 +2431,10 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "葱莲属"
  ],
  "Lycoris radiata": [
@@ -1975,6 +2450,10 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "石蒜属"
  ],
  "Ipomoea nil": [
@@ -1990,6 +2469,10 @@ window.guideNames={
   "Palmately lobed",
   "Climber",
   "赏花植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "观赏花卉",
+  "Ornamental Flowers",
   "番薯属"
  ],
  "Matthiola incana": [
@@ -2005,6 +2488,8 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "紫罗兰属"
  ],
  "Diospyros kaki": [
@@ -2021,6 +2506,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "柿属"
  ],
  "Cotinus coggygria": [
@@ -2037,6 +2526,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
   "黄栌属"
  ],
  "Parthenocissus tricuspidata": [
@@ -2052,6 +2543,10 @@ window.guideNames={
   "Palmately lobed",
   "Climber",
   "赏叶植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "地被植物",
+  "Ground Covers",
   "地锦属"
  ],
  "Prunus cerasifera f. atropurpurea": [
@@ -2068,6 +2563,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "李属"
  ],
  "Rhus typhina": [
@@ -2084,6 +2583,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "盐肤木属"
  ],
  "Prunus × yedoensis": [
@@ -2099,6 +2600,12 @@ window.guideNames={
   "Ovate",
   "Tree",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Acorus calamus": [
@@ -2114,6 +2621,8 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏叶植物",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "菖蒲属"
  ],
  "Ficus pumila": [
@@ -2130,6 +2639,10 @@ window.guideNames={
   "Climber",
   "赏叶植物",
   "赏果植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "地被植物",
+  "Ground Covers",
   "榕属"
  ],
  "Xanthium strumarium": [
@@ -2161,6 +2674,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏果植物",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "香蒲属"
  ],
  "Usnea longissima": [
@@ -2208,6 +2723,10 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "再力花属"
  ],
  "Lythrum salicaria": [
@@ -2223,6 +2742,10 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "千屈菜属"
  ],
  "Iris laevigata": [
@@ -2239,6 +2762,10 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "鸢尾属"
  ],
  "Pontederia cordata": [
@@ -2255,6 +2782,10 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "梭鱼草属"
  ],
  "Acorus tatarinowii": [
@@ -2270,6 +2801,10 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏叶植物",
+  "地被植物",
+  "Ground Covers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "菖蒲属"
  ],
  "Pieris japonica": [
@@ -2286,6 +2821,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "马醉木属"
  ],
  "Hamamelis mollis": [
@@ -2302,6 +2841,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "金缕梅属"
  ],
  "Ophiopogon japonicus": [
@@ -2318,6 +2861,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏果植物",
+  "地被植物",
+  "Ground Covers",
   "沿阶草属"
  ],
  "Chaenomeles speciosa": [
@@ -2334,6 +2879,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "木瓜属"
  ],
  "Polygonum hydropiper": [
@@ -2349,6 +2898,8 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "蓼属"
  ],
  "Polygonum orientale": [
@@ -2364,6 +2915,10 @@ window.guideNames={
   "Broadly ovate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "蓼属"
  ],
  "Bauhinia × blakeana": [
@@ -2380,6 +2935,12 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "羊蹄甲属"
  ],
  "Bauhinia variegata": [
@@ -2396,6 +2957,12 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "羊蹄甲属"
  ],
  "Cymbidium goeringii": [
@@ -2412,6 +2979,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "兰属"
  ],
  "Chrysanthemum × morifolium": [
@@ -2427,6 +2996,8 @@ window.guideNames={
   "Pinnately lobed",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "菊属"
  ],
  "Pinus pinea": [
@@ -2442,6 +3013,8 @@ window.guideNames={
   "Needle-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "松属"
  ],
  "Prunus japonica": [
@@ -2458,6 +3031,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Salvia rosmarinus": [
@@ -2474,6 +3051,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "地被植物",
+  "Ground Covers",
   "鼠尾草属"
  ],
  "Murraya paniculata": [
@@ -2491,6 +3072,12 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "九里香属"
  ],
  "Salvia japonica": [
@@ -2506,6 +3093,10 @@ window.guideNames={
   "Pinnate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "鼠尾草属"
  ],
  "Plantago asiatica": [
@@ -2523,6 +3114,8 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "地被植物",
+  "Ground Covers",
   "车前属"
  ],
  "Tradescantia virginiana": [
@@ -2538,6 +3131,10 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "紫露草属"
  ],
  "Hosta longipes": [
@@ -2554,6 +3151,10 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "玉簪属"
  ],
  "Liriope spicata": [
@@ -2571,6 +3172,8 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "地被植物",
+  "Ground Covers",
   "山麦冬属"
  ],
  "Lilium lancifolium": [
@@ -2586,6 +3189,8 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "百合属"
  ],
  "Narcissus pseudonarcissus": [
@@ -2601,6 +3206,8 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "水仙属"
  ],
  "Mirabilis jalapa": [
@@ -2617,6 +3224,8 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏果植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "紫茉莉属"
  ],
  "Portulaca grandiflora": [
@@ -2632,6 +3241,10 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "马齿苋属"
  ],
  "Cleome houtteana": [
@@ -2648,6 +3261,8 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏果植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "白花菜属"
  ],
  "Anthurium andraeanum": [
@@ -2664,6 +3279,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "花烛属"
  ],
  "Acer saccharum": [
@@ -2680,6 +3297,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "槭属"
  ],
  "Quercus alba": [
@@ -2696,6 +3317,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "栎属"
  ],
  "Quercus virginiana": [
@@ -2712,6 +3337,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "栎属"
  ],
  "Yucca brevifolia": [
@@ -2729,6 +3358,8 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "丝兰属"
  ],
  "Sequoia sempervirens": [
@@ -2744,6 +3375,8 @@ window.guideNames={
   "Linear",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "北美红杉属"
  ],
  "Sequoiadendron giganteum": [
@@ -2759,6 +3392,8 @@ window.guideNames={
   "Awl-shaped",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "巨杉属"
  ],
  "Pseudotsuga menziesii": [
@@ -2774,6 +3409,8 @@ window.guideNames={
   "Linear",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "黄杉属"
  ],
  "Pseudolarix amabilis": [
@@ -2789,6 +3426,8 @@ window.guideNames={
   "Linear",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "金钱松属"
  ],
  "Pinus thunbergii": [
@@ -2804,6 +3443,8 @@ window.guideNames={
   "Needle-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "松属"
  ],
  "Olea europaea": [
@@ -2821,6 +3462,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "木犀榄属"
  ],
  "Paubrasilia echinata": [
@@ -2838,6 +3483,8 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "巴西苏木属"
  ],
  "Syringa oblata": [
@@ -2853,6 +3500,10 @@ window.guideNames={
   "Heart-shaped",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "丁香属"
  ],
  "Cymbidium faberi": [
@@ -2869,6 +3520,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "兰属"
  ],
  "Ficus microcarpa": [
@@ -2884,6 +3537,10 @@ window.guideNames={
   "Elliptic",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榕属"
  ],
  "Camellia sasanqua": [
@@ -2900,6 +3557,12 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "山茶属"
  ],
  "Ruellia simplex": [
@@ -2915,6 +3578,10 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "芦莉草属"
  ],
  "Ligustrum × vicaryi": [
@@ -2931,6 +3598,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
   "女贞属"
  ],
  "Salvia leucantha": [
@@ -2946,6 +3615,8 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "鼠尾草属"
  ],
  "Nassella tenuissima": [
@@ -2962,6 +3633,8 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏叶植物",
+  "地被植物",
+  "Ground Covers",
   "侧针茅属"
  ],
  "Musa basjoo": [
@@ -2978,6 +3651,8 @@ window.guideNames={
   "Herb",
   "赏叶植物",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
   "芭蕉属"
  ],
  "Verbena officinalis": [
@@ -2993,6 +3668,8 @@ window.guideNames={
   "Pinnately lobed",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "马鞭草属"
  ],
  "Cosmos bipinnatus": [
@@ -3008,6 +3685,8 @@ window.guideNames={
   "Pinnately lobed",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "秋英属"
  ],
  "Zinnia elegans": [
@@ -3023,6 +3702,8 @@ window.guideNames={
   "Ovate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "百日菊属"
  ],
  "Tagetes erecta": [
@@ -3038,6 +3719,8 @@ window.guideNames={
   "Pinnately lobed",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "万寿菊属"
  ],
  "Hibiscus syriacus": [
@@ -3053,6 +3736,12 @@ window.guideNames={
   "Diamond-shaped",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "木槿属"
  ],
  "Muhlenbergia capillaris": [
@@ -3068,6 +3757,8 @@ window.guideNames={
   "Linear",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "乱子草属"
  ],
  "Dianthus chinensis": [
@@ -3083,6 +3774,10 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "石竹属"
  ],
  "Verbena × hybrida": [
@@ -3098,6 +3793,10 @@ window.guideNames={
   "Ovate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "马鞭草属"
  ],
  "Berberis thunbergii var. atropurpurea": [
@@ -3115,6 +3814,8 @@ window.guideNames={
   "赏叶植物",
   "赏果植物",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
   "小檗属"
  ],
  "Euonymus japonicus": [
@@ -3131,6 +3832,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "卫矛属"
  ],
  "Buxus sinica": [
@@ -3146,6 +3849,8 @@ window.guideNames={
   "Obovate",
   "Shrub",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
   "黄杨属"
  ],
  "Iris germanica": [
@@ -3162,6 +3867,10 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "鸢尾属"
  ],
  "Lilium brownii var. viridulum": [
@@ -3177,6 +3886,8 @@ window.guideNames={
   "Lance-shaped",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "百合属"
  ],
  "Ficus altissima": [
@@ -3193,6 +3904,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榕属"
  ],
  "Ceiba speciosa": [
@@ -3210,6 +3925,12 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "吉贝属"
  ],
  "Dracontomelon duperreanum": [
@@ -3226,6 +3947,12 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "人面子属"
  ],
  "Roystonea regia": [
@@ -3242,6 +3969,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "王棕属"
  ],
  "Hibiscus rosa-sinensis": [
@@ -3258,6 +3989,12 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "木槿属"
  ],
  "Pinus sylvestris var. mongolica": [
@@ -3274,6 +4011,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "松属"
  ],
  "Picea asperata": [
@@ -3290,6 +4029,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "云杉属"
  ],
  "Betula platyphylla": [
@@ -3306,6 +4047,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "桦木属"
  ],
  "Salix matsudana": [
@@ -3321,6 +4066,10 @@ window.guideNames={
   "Lanceolate",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "柳属"
  ],
  "Prunus sibirica": [
@@ -3337,6 +4086,12 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Prunus davidiana": [
@@ -3352,6 +4107,12 @@ window.guideNames={
   "Lanceolate",
   "Tree",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Syringa amurensis": [
@@ -3367,6 +4128,12 @@ window.guideNames={
   "Ovate",
   "Tree",
   "赏花植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "丁香属"
  ],
  "Ulmus pumila 'Jinye'": [
@@ -3382,6 +4149,10 @@ window.guideNames={
   "Ovate",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "榆属"
  ],
  "Ligustrum obtusifolium": [
@@ -3399,6 +4170,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "女贞属"
  ],
  "Cornus alba": [
@@ -3416,6 +4189,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "山茱萸属"
  ],
  "Spiraea thunbergii": [
@@ -3432,6 +4209,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "绣线菊属"
  ],
  "Forsythia mandshurica": [
@@ -3447,6 +4228,10 @@ window.guideNames={
   "Broadly ovate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "连翘属"
  ],
  "Clivia miniata": [
@@ -3464,6 +4249,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "君子兰属"
  ],
  "Phalaenopsis aphrodite": [
@@ -3480,6 +4267,8 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蝴蝶兰属"
  ],
  "Hylotelephium erythrostictum": [
@@ -3496,6 +4285,10 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "八宝属"
  ],
  "Hosta plantaginea": [
@@ -3512,6 +4305,10 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "玉簪属"
  ],
  "Symphyotrichum novi-belgii": [
@@ -3527,6 +4324,8 @@ window.guideNames={
   "Lanceolate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "联毛紫菀属"
  ],
  "Orychophragmus violaceus": [
@@ -3542,6 +4341,10 @@ window.guideNames={
   "Pinnately lobed",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "诸葛菜属"
  ],
  "Dendrobium nobile": [
@@ -3557,6 +4360,8 @@ window.guideNames={
   "Oblong",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "石斛属"
  ],
  "Prunus triloba": [
@@ -3572,6 +4377,10 @@ window.guideNames={
   "Obovate",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "李属"
  ],
  "Rosa xanthina": [
@@ -3588,6 +4397,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蔷薇属"
  ],
  "Rosa Floribunda Group": [
@@ -3603,6 +4416,10 @@ window.guideNames={
   "Pinnately compound",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蔷薇属"
  ],
  "Euonymus japonicus 'Aureomarginatus'": [
@@ -3619,6 +4436,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "卫矛属"
  ],
  "Malus micromalus": [
@@ -3635,6 +4454,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "苹果属"
  ],
  "Ixora chinensis": [
@@ -3650,6 +4473,10 @@ window.guideNames={
   "Lanceolate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "龙船花属"
  ],
  "Codiaeum variegatum": [
@@ -3665,6 +4492,8 @@ window.guideNames={
   "Elliptic",
   "Shrub",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
   "变叶木属"
  ],
  "Schefflera heptaphylla": [
@@ -3682,6 +4511,10 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "鹅掌柴属"
  ],
  "Ficus microcarpa 'Golden Leaves'": [
@@ -3697,6 +4530,10 @@ window.guideNames={
   "Elliptic",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "榕属"
  ],
  "Ehretia microphylla": [
@@ -3714,6 +4551,8 @@ window.guideNames={
   "赏叶植物",
   "赏花植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "厚壳树属"
  ],
  "Jacaranda mimosifolia": [
@@ -3731,6 +4570,12 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蓝花楹属"
  ],
  "Cinnamomum japonicum": [
@@ -3747,6 +4592,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "樟属"
  ],
  "Celtis tetrandra": [
@@ -3763,6 +4612,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "朴属"
  ],
  "Taxus chinensis": [
@@ -3779,6 +4632,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "红豆杉属"
  ],
  "Podocarpus macrophyllus": [
@@ -3795,6 +4652,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "罗汉松属"
  ],
  "Araucaria cunninghamii": [
@@ -3810,6 +4671,8 @@ window.guideNames={
   "Awl-shaped",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "南洋杉属"
  ],
  "Cryptomeria fortunei": [
@@ -3826,6 +4689,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "柳杉属"
  ],
  "Abies fabri": [
@@ -3842,6 +4709,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "冷杉属"
  ],
  "Larix gmelinii": [
@@ -3858,6 +4727,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "落叶松属"
  ],
  "Chionanthus retusus": [
@@ -3874,6 +4745,12 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "流苏树属"
  ],
  "Liriodendron tulipifera": [
@@ -3891,6 +4768,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "鹅掌楸属"
  ],
  "Bischofia polycarpa": [
@@ -3907,6 +4788,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "重阳木属"
  ],
  "Tamarix ramosissima": [
@@ -3923,6 +4808,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "柽柳属"
  ],
  "Robinia pseudoacacia": [
@@ -3940,6 +4829,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "刺槐属"
  ],
  "Viburnum odoratissimum var. awabuki": [
@@ -3957,6 +4850,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "荚蒾属"
  ],
  "Ailanthus altissima": [
@@ -3973,6 +4870,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "臭椿属"
  ],
  "Toona sinensis": [
@@ -3989,6 +4890,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "香椿属"
  ],
  "Eucommia ulmoides": [
@@ -4005,6 +4910,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "杜仲属"
  ],
  "Eucalyptus globulus": [
@@ -4020,6 +4929,10 @@ window.guideNames={
   "Lanceolate",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "桉属"
  ],
  "Juglans regia": [
@@ -4036,6 +4949,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "胡桃属"
  ],
  "Morella rubra": [
@@ -4052,6 +4969,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "杨梅属"
  ],
  "Crataegus pinnatifida": [
@@ -4069,6 +4990,12 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "山楂属"
  ],
  "Pyrus pyrifolia": [
@@ -4085,6 +5012,12 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "梨属"
  ],
  "Ziziphus jujuba": [
@@ -4101,6 +5034,10 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "枣属"
  ],
  "Mahonia fortunei": [
@@ -4118,6 +5055,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "十大功劳属"
  ],
  "Distylium racemosum": [
@@ -4134,6 +5073,8 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
   "蚊母树属"
  ],
  "Aucuba japonica 'Variegata'": [
@@ -4150,6 +5091,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "桃叶珊瑚属"
  ],
  "Ilex crenata 'Convexa'": [
@@ -4166,6 +5109,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "冬青属"
  ],
  "Ilex cornuta 'Fortunei'": [
@@ -4182,6 +5127,8 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "冬青属"
  ],
  "Juniperus sabina": [
@@ -4197,6 +5144,8 @@ window.guideNames={
   "Scale-like",
   "Shrub",
   "赏叶植物",
+  "地被植物",
+  "Ground Covers",
   "圆柏属"
  ],
  "Juniperus procumbens": [
@@ -4212,6 +5161,8 @@ window.guideNames={
   "Needle-like",
   "Shrub",
   "赏叶植物",
+  "地被植物",
+  "Ground Covers",
   "圆柏属"
  ],
  "Taxus cuspidata var. nana": [
@@ -4228,6 +5179,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "地被植物",
+  "Ground Covers",
+  "绿篱植物",
+  "Hedge Plants",
   "红豆杉属"
  ],
  "Yucca gloriosa": [
@@ -4244,6 +5199,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "丝兰属"
  ],
  "Platycladus orientalis 'Sieboldii'": [
@@ -4259,6 +5218,10 @@ window.guideNames={
   "Scale-like",
   "Shrub",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "侧柏属"
  ],
  "Yucca filamentosa": [
@@ -4275,6 +5238,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "丝兰属"
  ],
  "Rhododendron × pulchrum": [
@@ -4290,6 +5257,10 @@ window.guideNames={
   "Elliptic",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "杜鹃花属"
  ],
  "Rhododendron Kurume Group": [
@@ -4305,6 +5276,10 @@ window.guideNames={
   "Obovate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "杜鹃花属"
  ],
  "Rhododendron Satsuki Group": [
@@ -4320,6 +5295,10 @@ window.guideNames={
   "Lanceolate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "杜鹃花属"
  ],
  "Forsythia viridissima": [
@@ -4335,6 +5314,10 @@ window.guideNames={
   "Lanceolate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "连翘属"
  ],
  "Kerria japonica": [
@@ -4350,6 +5333,10 @@ window.guideNames={
   "Ovate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "棣棠花属"
  ],
  "Spiraea salicifolia": [
@@ -4365,6 +5352,10 @@ window.guideNames={
   "Lanceolate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "绣线菊属"
  ],
  "Viburnum macrocephalum f. keteleeri": [
@@ -4381,6 +5372,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "荚蒾属"
  ],
  "Viburnum macrocephalum": [
@@ -4396,6 +5391,10 @@ window.guideNames={
   "Ovate",
   "Shrub",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "荚蒾属"
  ],
  "Weigela florida": [
@@ -4411,6 +5410,10 @@ window.guideNames={
   "Elliptic",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "锦带花属"
  ],
  "Kolkwitzia amabilis": [
@@ -4427,6 +5430,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "猬实属"
  ],
  "Viburnum sargentii": [
@@ -4444,6 +5451,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "荚蒾属"
  ],
  "Sorbaria sorbifolia": [
@@ -4460,6 +5469,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "珍珠梅属"
  ],
  "Punica granatum": [
@@ -4476,6 +5489,12 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "石榴属"
  ],
  "Dracaena trifasciata": [
@@ -4491,6 +5510,8 @@ window.guideNames={
   "Sword-shaped",
   "Herb",
   "赏叶植物",
+  "地被植物",
+  "Ground Covers",
   "龙血树属"
  ],
  "Schlumbergera truncata": [
@@ -4507,6 +5528,8 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "蟹爪兰属"
  ],
  "Hypericum monogynum": [
@@ -4522,6 +5545,10 @@ window.guideNames={
   "Oblong",
   "Shrub",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "金丝桃属"
  ],
  "Hypericum patulum": [
@@ -4537,6 +5564,10 @@ window.guideNames={
   "Ovate",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "金丝桃属"
  ],
  "Abelia biflora": [
@@ -4552,6 +5583,8 @@ window.guideNames={
   "Oblong",
   "Shrub",
   "赏花植物",
+  "绿篱植物",
+  "Hedge Plants",
   "六道木属"
  ],
  "Abelia × grandiflora": [
@@ -4568,6 +5601,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "六道木属"
  ],
  "Buddleja lindleyana": [
@@ -4583,6 +5620,8 @@ window.guideNames={
   "Lanceolate",
   "Shrub",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "醉鱼草属"
  ],
  "Adinandra millettii": [
@@ -4600,6 +5639,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "杨桐属"
  ],
  "Vitex negundo var. cannabifolia": [
@@ -4617,6 +5658,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "牡荆属"
  ],
  "Plumbago auriculata": [
@@ -4633,6 +5678,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "观赏花卉",
+  "Ornamental Flowers",
   "白花丹属"
  ],
  "Serissa japonica": [
@@ -4649,6 +5698,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
+  "观赏花卉",
+  "Ornamental Flowers",
   "六月雪属"
  ],
  "Caryopteris × clandonensis 'Worcester Gold'": [
@@ -4665,6 +5718,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "莸属"
  ],
  "Callicarpa bodinieri": [
@@ -4681,6 +5738,8 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "紫珠属"
  ],
  "Clerodendrum trichotomum": [
@@ -4697,6 +5756,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "大青属"
  ],
  "Aglaia odorata": [
@@ -4713,6 +5776,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "米仔兰属"
  ],
  "Magnolia × soulangeana": [
@@ -4730,6 +5797,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "木兰属"
  ],
  "Lonicera maackii": [
@@ -4746,6 +5817,10 @@ window.guideNames={
   "Shrub",
   "赏花植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "忍冬属"
  ],
  "Sambucus williamsii": [
@@ -4763,6 +5838,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "接骨木属"
  ],
  "Amorpha fruticosa": [
@@ -4780,6 +5857,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "紫穗槐属"
  ],
  "Ficus carica": [
@@ -4796,6 +5875,10 @@ window.guideNames={
   "Shrub",
   "赏叶植物",
   "赏果植物",
+  "果树",
+  "Fruit Trees",
+  "景观树",
+  "Ornamental Trees",
   "榕属"
  ],
  "Nymphaea tetragona": [
@@ -4812,6 +5895,10 @@ window.guideNames={
   "Herb",
   "赏花植物",
   "赏叶植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "水生及湿生植物",
+  "Aquatic & Wetland Plants",
   "睡莲属"
  ],
  "Photinia × fraseri": [
@@ -4829,6 +5916,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "绿篱植物",
+  "Hedge Plants",
   "石楠属"
  ],
  "Koelreuteria paniculata": [
@@ -4846,6 +5935,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "栾树属"
  ],
  "Cunninghamia lanceolata": [
@@ -4862,6 +5955,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "杉木属"
  ],
  "Cycas revoluta": [
@@ -4878,6 +5973,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "苏铁属"
  ],
  "Archontophoenix alexandrae": [
@@ -4893,6 +5990,10 @@ window.guideNames={
   "Pinnate",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "假槟榔属"
  ],
  "Trachelospermum jasminoides": [
@@ -4910,6 +6011,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "地被植物",
+  "Ground Covers",
   "络石属"
  ],
  "Euonymus fortunei": [
@@ -4927,6 +6032,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "地被植物",
+  "Ground Covers",
   "卫矛属"
  ],
  "Hedera nepalensis var. sinensis": [
@@ -4944,6 +6053,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "垂直绿化",
+  "Vertical Greening",
+  "地被植物",
+  "Ground Covers",
   "常春藤属"
  ],
  "Cercidiphyllum japonicum": [
@@ -4961,6 +6074,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "连香树属"
  ],
  "Cornus kousa": [
@@ -4978,6 +6095,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "山茱萸属"
  ],
  "Monstera deliciosa": [
@@ -4993,6 +6114,8 @@ window.guideNames={
   "Pinnately divided",
   "Climber",
   "赏叶植物",
+  "垂直绿化",
+  "Vertical Greening",
   "龟背竹属"
  ],
  "Torreya grandis": [
@@ -5010,6 +6133,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "榧属"
  ],
  "Juniperus chinensis 'Kaizuka'": [
@@ -5025,6 +6150,10 @@ window.guideNames={
   "Scale-like",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "圆柏属"
  ],
  "Trachycarpus fortunei": [
@@ -5042,6 +6171,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "棕榈属"
  ],
  "Livistona chinensis": [
@@ -5057,6 +6190,10 @@ window.guideNames={
   "Palmately lobed",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "蒲葵属"
  ],
  "Dypsis lutescens": [
@@ -5072,6 +6209,8 @@ window.guideNames={
   "Pinnate",
   "Shrub",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "散尾葵属"
  ],
  "Caryota maxima": [
@@ -5087,6 +6226,8 @@ window.guideNames={
   "Bipinnate",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "鱼尾葵属"
  ],
  "Phoenix canariensis": [
@@ -5102,6 +6243,10 @@ window.guideNames={
   "Pinnate",
   "Tree",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "刺葵属"
  ],
  "Rhapis excelsa": [
@@ -5117,6 +6262,10 @@ window.guideNames={
   "Palmately lobed",
   "Shrub",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
+  "绿篱植物",
+  "Hedge Plants",
   "棕竹属"
  ],
  "Phyllostachys edulis": [
@@ -5132,6 +6281,8 @@ window.guideNames={
   "Lanceolate",
   "Bamboo",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "刚竹属"
  ],
  "Bambusa multiplex 'Fernleaf'": [
@@ -5147,6 +6298,8 @@ window.guideNames={
   "Lanceolate",
   "Bamboo",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
   "簕竹属"
  ],
  "Phyllostachys nigra": [
@@ -5162,6 +6315,8 @@ window.guideNames={
   "Lanceolate",
   "Bamboo",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "刚竹属"
  ],
  "Bambusa ventricosa": [
@@ -5177,6 +6332,8 @@ window.guideNames={
   "Lanceolate",
   "Bamboo",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "簕竹属"
  ],
  "Acer rubrum": [
@@ -5194,6 +6351,10 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "槭属"
  ],
  "Acer palmatum 'Atropurpureum'": [
@@ -5211,6 +6372,8 @@ window.guideNames={
   "赏花植物",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "槭属"
  ],
  "Buxus bodinieri": [
@@ -5226,6 +6389,8 @@ window.guideNames={
   "Spatulate",
   "Shrub",
   "赏叶植物",
+  "绿篱植物",
+  "Hedge Plants",
   "黄杨属"
  ],
  "Pinus parviflora": [
@@ -5242,6 +6407,8 @@ window.guideNames={
   "Tree",
   "赏叶植物",
   "赏果植物",
+  "景观树",
+  "Ornamental Trees",
   "松属"
  ],
  "Nageia nagi": [
@@ -5257,6 +6424,8 @@ window.guideNames={
   "Elliptic",
   "Tree",
   "赏叶植物",
+  "景观树",
+  "Ornamental Trees",
   "竹柏属"
  ],
  "Magnolia chapensis": [
@@ -5273,6 +6442,10 @@ window.guideNames={
   "Tree",
   "赏花植物",
   "赏叶植物",
+  "行道树",
+  "Street Trees",
+  "景观树",
+  "Ornamental Trees",
   "木兰属"
  ],
  "Plumeria rubra 'Acutifolia'": [
@@ -5288,6 +6461,10 @@ window.guideNames={
   "Oblong",
   "Tree",
   "赏花植物",
+  "景观树",
+  "Ornamental Trees",
+  "观赏花卉",
+  "Ornamental Flowers",
   "鸡蛋花属"
  ],
  "Petunia × hybrida": [
@@ -5303,6 +6480,10 @@ window.guideNames={
   "Ovate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
+  "地被植物",
+  "Ground Covers",
   "碧冬茄属"
  ],
  "Dahlia pinnata": [
@@ -5318,6 +6499,8 @@ window.guideNames={
   "Pinnate",
   "Herb",
   "赏花植物",
+  "观赏花卉",
+  "Ornamental Flowers",
   "大丽花属"
  ]
 }

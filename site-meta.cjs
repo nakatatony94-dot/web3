@@ -1,12 +1,27 @@
 const escapeAttr=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
+const {labels,uses}=require('./landscape.cjs')
+const keys=new Map(Object.entries(labels).map(([key,[zh]])=>[zh,key]))
+function landscapeBlock(codes,en){
+  if(codes===null)return ''
+  const title=en?'Landscape uses':'园林应用'
+  const links=[...codes].map(key=>'<a href="index.html?use='+key+'#landscape">'+labels[key][Number(en)]+'</a>')
+  const note=en?'Primarily recorded as a wild plant, not recommended for routine planting.':'以野生植物识别为主，不建议作为常规园林植物栽植。'
+  return '<div class="landscape-profile"><h2>'+title+'</h2>'+(links.length?links.join(' '):'<p>'+note+'</p>')+'</div>'
+}
 module.exports=function writeMeta({plants,profiles,root,read,save}){
-  const records={}
+  const records={},codes={}
+  if(Object.keys(uses).length!==profiles.length)throw Error('请同步更新 landscape.cjs 园林应用')
   profiles.forEach((p,i)=>{
     const genus=read(p.id+'.html').match(/<p>[^<>]*?\/\s*([^<>/]+属)\s*\//)?.[1]
     if(!genus)throw Error('Missing genus: '+p.id)
-    records[p.latin]=[...plants[i].slice(0,6),p.name,p.alias,p.family,p.leaf,p.type,...plants[i][8],genus]
+    const tags=uses[p.latin]
+    if(p.type==='Lichen'?tags!==null:!Array.isArray(tags)||tags.some(t=>!keys.has(t))||new Set(tags).size!==tags.length)
+      throw Error('园林应用分类缺失或无效 '+p.latin)
+    codes[p.latin]=tags===null?null:tags.map(t=>keys.get(t)).join('')
+    const terms=(tags||[]).flatMap(t=>labels[keys.get(t)])
+    records[p.latin]=[...plants[i].slice(0,6),p.name,p.alias,p.family,p.leaf,p.type,...plants[i][8],...terms,genus]
   })
-  save('search-index.js','window.guideNames='+JSON.stringify(records,null,1)+'\n')
+  save('search-index.js','window.landscapeIndex='+JSON.stringify({labels,codes})+';\nwindow.guideNames='+JSON.stringify(records,null,1)+'\n')
   const urls=[]
   for(const prefix of ['','en/']){
     const en=!!prefix,lang=en?'en':'zh-CN'
@@ -40,6 +55,8 @@ module.exports=function writeMeta({plants,profiles,root,read,save}){
         meta,'<meta name="twitter:card" content="summary_large_image">','<!-- share:end -->'].join('\n')
       html=html.replace(schema,()=>block+'\n<script type="application/ld+json">'+JSON.stringify(json).replaceAll('<','\\u003c')+'</script>')
       if(p){
+        html=html.replace(/<div class="landscape-profile">[\s\S]*?<\/div>/g,'')
+          .replace('<div class="related">',()=>landscapeBlock(codes[p.latin],en)+'<div class="related">')
         const zhIntro=read(id+'.html').match(/<h2>[^<]*介绍<\/h2><p>(.*?)<\/p>/)?.[1]
         if(!zhIntro)throw Error('Missing introduction: '+id)
         html=html.replace(/<script defer src="(?:\.\.\/|en\/)?media\.js" data-card="[^"]*"><\/script>/g,'')

@@ -181,3 +181,55 @@ function observeGuideImages(grid){
   for(const img of grid.querySelectorAll('img[data-src]'))observer.observe(img)
   return observer
 }
+function setupLandscape(en,render){
+  const {labels,codes}=window.landscapeIndex
+  const all='all',lang=Number(en)
+  const titles={all:en?'All':'全部',...Object.fromEntries(Object.entries(labels).map(([k,v])=>[k,v[lang]]))}
+  const requested=new URLSearchParams(location.search).get('use')
+  const initial=Object.hasOwn(titles,requested)
+  let selected=initial?requested:all
+  const panel=document.createElement('div')
+  panel.id='landscape'
+  panel.setAttribute('role','group')
+  panel.setAttribute('aria-label',en?'Landscape uses':'园林应用')
+  panel.hidden=true
+  document.querySelector('#types').before(panel)
+  for(const [k,label] of Object.entries(titles)){
+    const b=document.createElement('button')
+    b.textContent=label
+    b.dataset.use=k
+    b.onclick=()=>{selected=k;render()}
+    panel.append(b)
+  }
+  const note=document.createElement('p')
+  note.textContent=en?'Plants may have several uses. Suitability varies by climate, site and cultivar.':'同一种植物可有多种用途，实际栽植请结合当地气候、场地和品种。'
+  panel.append(note)
+  function update(active){
+    panel.hidden=!active
+    if(!active)selected=all
+    for(const b of panel.querySelectorAll('button')){
+      b.classList.toggle('active',b.dataset.use===selected)
+      b.setAttribute('aria-pressed',b.dataset.use===selected)
+    }
+    const link=document.querySelector('.language a')
+    for(const el of [location,link]){
+      const url=new URL(el.href)
+      if(active)url.searchParams.set('use',selected)
+      else{
+        url.searchParams.delete('use')
+        if(url.hash==='#landscape')url.hash=''
+      }
+      if(el===link)link.href=url.href
+      else if(url.href!==location.href)try{history.replaceState(history.state,'',url)}catch{}
+    }
+  }
+  return {
+    initial,update,
+    reset(){selected=all},
+    matches(latin){return panel.hidden||codes[latin]!==null&&(selected===all||codes[latin].includes(selected))},
+    tags(latin){
+      const tags=[...(codes[latin]||'')].map(k=>'<span data-use="'+k+'">'+titles[k]+'</span>')
+      return '<span class="tags use-tags">'+(tags.join('')||'<span>'+(en?'Wild plant':'野生识别')+'</span>')+'</span>'
+    }
+  }
+}
