@@ -5743,5 +5743,73 @@ module.exports = {
       "After bloom into autumn, sparse in some double forms"
     ],
     "area": "Native to Mexico and widely cultivated. In the Yangtze basin, flowering may slow in midsummer and resume as autumn temperatures fall."
+  },
+  "Rubus rosifolius var. coronarius": {
+    "name": "Double roseleaf raspberry",
+    "alias": "Tumi, double-flowered roseleaf raspberry",
+    "family": "Rosaceae",
+    "leaf": "Pinnate",
+    "intro": "The literary name tumi has been applied to several late-spring flowers. This profile illustrates one possible match, a double-flowered bramble whose long arching stems can scramble through neighbouring shrubs.",
+    "features": [
+      "A pinnate leaf usually has five to seven narrow, sharply double-toothed leaflets. Scattered prickles grow on the canes.",
+      "Layered white flowers open singly or in pairs above long pointed sepals. Multiflora rose usually carries larger clusters of small flowers."
+    ],
+    "viewing": [
+      "April–May",
+      "April–October",
+      "Grown mainly for its flowers"
+    ],
+    "area": "The typical roseleaf raspberry grows on slopes and woodland edges in southern China. The double form is less common and can be trained on garden supports."
+  },
+  "Maclura tricuspidata": {
+    "name": "Che tree",
+    "alias": "Chinese mulberry, mandarin melon berry, Cudrania tricuspidata",
+    "family": "Moraceae",
+    "leaf": "Ovate",
+    "intro": "A deciduous shrub or small tree with straight thorns and a history of use in living fences. Numerous small flowers share a round head that ripens into an orange-red multiple fruit.",
+    "features": [
+      "Alternate leaves are usually oval or diamond-shaped with smooth margins. Some have three shallow lobes. White mulberry usually has conspicuously toothed leaves.",
+      "Look in the leaf axils for round flower heads. The ripe fruits are nearly spherical, about 2–2.5 cm across, with closely packed facets."
+    ],
+    "viewing": [
+      "May–June",
+      "April–October",
+      "June–August, varying by region"
+    ],
+    "area": "Widespread across northern, eastern, central, southern and southwestern China, on slopes, woodland margins and roadsides and in rural hedges."
+  },
+  "Eupatorium fortunei": {
+    "name": "Fortune’s thoroughwort",
+    "alias": "Peilan, Chinese thoroughwort",
+    "family": "Asteraceae",
+    "leaf": "Deeply three-lobed",
+    "intro": "An aromatic perennial in the daisy family. In late summer and autumn, tiny white or pink-tinged flower heads form a pale haze above the upright stems.",
+    "features": [
+      "Leaves grow in opposite pairs. Mid-stem leaves often split deeply into three lobes with a longer central lobe. Upper leaves may be undivided.",
+      "Many small heads form a nearly flat-topped cluster. Each head contains tubular florets. A tuft of white hairs crowns each small dry fruit."
+    ],
+    "viewing": [
+      "July–October",
+      "May–September",
+      "September–November, white seed tufts"
+    ],
+    "area": "Found in eastern, central and southern China along streams, ditches and damp grassy banks. Also cultivated in aromatic plant collections."
+  },
+  "Angelica dahurica": {
+    "name": "Dahurian angelica",
+    "alias": "Bai Zhi, Dahurian wild angelica",
+    "family": "Apiaceae",
+    "leaf": "Pinnately divided",
+    "intro": "A tall aromatic herb. The broad white flower cluster is a compound umbel. Each ray ends in a smaller umbrella of flower stalks.",
+    "features": [
+      "The thick stem is grooved. Lower leaves are repeatedly divided into coarsely toothed segments. Higher on the stem, the blades shrink and the sheaths swell into conspicuous sacs.",
+      "Each small white flower has five petals. The flattened oval fruit splits into two halves with thin wings along the lateral ribs."
+    ],
+    "viewing": [
+      "July–September",
+      "April–August",
+      "September–October, winged fruit ribs"
+    ],
+    "area": "Occurs on riverbanks and in moist valleys and meadows in northern and northeastern China. Cultivated in Henan, Zhejiang and Sichuan, among other provinces."
   }
 }

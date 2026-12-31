@@ -339,4 +339,8 @@ const viewingCalendar = {
   "Plumeria rubra 'Acutifolia'": {"花":"5-10"}, // 鸡蛋花
   "Petunia × hybrida": {"花":"4-6,9-10"}, // 矮牵牛
   "Dahlia pinnata": {"花":"6-7,9-10"}, // 大丽花
+  "Rubus rosifolius var. coronarius": {"花":"4-5"}, // 荼蘼花
+  "Maclura tricuspidata": {"果":"6-8"}, // 柘树
+  "Eupatorium fortunei": {"花":"7-10"}, // 佩兰
+  "Angelica dahurica": {"花":"7-9"}, // 白芷
 }

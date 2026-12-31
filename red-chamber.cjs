@@ -1,0 +1,26 @@
+// 回次 | 原著名 | 图鉴名（逗号分隔） | 对应层级 | 节选 | 中文导读 | English reading
+const readings=`17|翠竹|毛竹,紫竹|1|有千百竿翠竹遮映。|走近后来黛玉住的潇湘馆，先看见竹影，再看见屋舍。一个“遮”字，把院子的幽静写了出来。书中没有指明竹种。|Bamboo screens the rooms that will become Daiyu’s home. The garden reveals the shade before the house. The species is unspecified.
+17|梨花|梨树|1|有大株梨花并芭蕉。|穿过竹林深处的小门，后园里又是一重景致。梨花的细碎和芭蕉的阔大，恰好落在一起。|A small gate opens onto pear blossom and banana plants. The tiny flowers and broad leaves change the scale of the garden.
+17|杏花|杏树|0|有几百枝杏花，如喷火蒸霞一般。|黄泥矮墙内，大片杏花把几间茅屋衬得像一座村庄。题匾时众人想到“杏花村”，宝玉却从酒旗想到了“杏帘在望”。|Blossom flares above an earthen wall. While others see an apricot village, Baoyu imagines a tavern banner just coming into view.
+17|桑|桑树|1|外面却是桑、榆、槿、柘。|稻香村的篱笆是活的。桑树既能让人想到采桑养蚕，嫩枝又是园中编篱的材料。|Mulberry evokes silkworms and farm work. Here its young shoots also supply material for a living fence.
+17|榆|榆树|1|各色树稚新条，随其曲折。|榆与桑、槿、柘并列。顺着小枝原有的弯曲编下去，田庄的边界便有了不规则的线条。|Elm is one of four trees named along the fence. The gardeners follow the bends of the young branches instead of imposing a straight line.
+17|槿|木槿|1|编就两溜青篱。|读到“槿”，不妨先看枝条。这里写的是青篱，花还没有成为主角。木槿是可供对照的传统篱木。|The passage draws the eye to woven stems rather than blossoms. Rose of Sharon is a familiar hedge plant to compare with the text.
+17|柘|柘树|1|桑、榆、槿、柘|稻香村的青篱里，柘排在四种树的末尾。看一看枝上的直刺，就知道这道活篱笆除了分隔院落，还能拦住穿行的牲畜。|Che is the last of four trees named in the living fence at Rice Fragrance Village. Its straight thorns suggest how the hedge might keep livestock out.
+17|蔷薇|野蔷薇|1|院中满架蔷薇。|贾政一行转过花障，迎面又被青溪拦住。蔷薇架像一扇屏风，遮住了下一段游路。园中品种未明。|A rose trellis conceals the path until the visitors turn and meet a stream. The garden rose is not identified to species.
+17|芭蕉|芭蕉|0|一边种几本芭蕉。|怡红院里，芭蕉和西府海棠分立两边。宝玉题“红香绿玉”，要让蕉叶的绿与海棠的红同入一匾。|Banana foliage faces flowering crabapple across the courtyard. Baoyu wants a single inscription to hold both green and red.
+17|西府海棠|西府海棠|0|其势若伞，丝垂金缕，葩吐丹砂。|先看伞状树冠，再看垂枝和红花，视线由远及近。这里原著直接点出了“西府海棠”的名字。|The eye moves from an umbrella-shaped crown to drooping sprays and vermilion flowers. The text explicitly names Xifu crabapple.
+23|桃花|桃树|0|落得满身满书满地皆是花片。|沁芳闸桥边，宝玉读《会真记》时，风把花瓣吹上书页。黛玉带着花锄走来，两人说起落花究竟该往哪里去。|Peach petals fall over Baoyu’s book by the bridge. Daiyu arrives with a hoe and the two debate what should become of fallen flowers.
+37|白海棠|海棠|1|只弄得两盆。|贾芸送来的两盆白海棠成了诗社的第一道题。书中写明花色，却不足以确定今天的园艺品种，配图只作海棠类参考。|Two pots sent by Jia Yun give the poetry club its first subject. The colour is specified, but the modern cultivar cannot be established from this passage.
+37|梧桐|梧桐|0|独黛玉或抚弄梧桐，或看秋色。|众人埋头构思白海棠诗，黛玉却一会儿摸摸梧桐，一会儿说笑。写诗的从容，藏在这个小动作里。|While the others labour over their poems, Daiyu touches the parasol tree and looks at the autumn colours. A small gesture conveys her ease.
+38|桂花|桂花|0|湘云次日便请贾母等赏桂花。|湘云做东，藕香榭的酒席紧靠坡下两株桂花。坐在水边，赏花、吃蟹、作诗便连成了一件事。|Xiangyun invites the household to enjoy the osmanthus. Two flowering trees by the waterside pavilion bring fragrance to a crab feast and poetry gathering.
+38|茉莉|茉莉|0|拿着花针儿穿茉莉花。|酒席间有人看鸟，有人钓鱼，迎春独坐花阴下穿茉莉。热闹的一页里，留出了一个人的安静。|Among guests fishing and watching birds, Yingchun sits alone threading jasmine blossoms. Her quiet occupation stands out amid the festivities.
+38|菊|菊花|1|欲讯秋情众莫知，喃喃负手扣东篱。|黛玉在《问菊》里把花当作能回答问题的知己。评诗时，《咏菊》《问菊》《菊梦》接连夺得前三。|In her poem Daiyu questions the chrysanthemum as a confidant. Her three poems on the flower take the first three places.
+40|残荷|荷花|0|留得残荷听雨声。|宝玉嫌破荷叶碍眼，黛玉却想留下来听雨。这是小说里黛玉引诗的说法，眼前的荷塘也因此多了一层声音。|Baoyu wants the ragged lotus leaves cleared away. Daiyu quotes a line about hearing rain on them, asking him to imagine the pond through sound.
+49|红梅|梅树|1|有十数枝红梅，如胭脂一般，映着雪色，分外显得精神。|宝玉沿着山脚转过弯，先闻到一股寒香，回头才看见栊翠庵里的红梅。雪铺满了园子，偏是这十几枝胭脂红让他停下脚步。到下一回，宝玉又为折梅走了一趟。|As Baoyu rounds the foot of the hill, a fragrance in the cold air makes him turn. A dozen or so branches of plum blossom, rouge-red against the snow, hold him still outside Green Bower Hermitage. In the next chapter he returns to fetch a branch.
+50|红梅|梅树|1|宝玉笑欣欣擎了一枝红梅进来。|雪中联诗，宝玉受罚到栊翠庵访梅。那枝梅花插进瓶里，又引出了三首分字赋红梅的诗。|Sent out into the snow as a poetic forfeit, Baoyu returns with a branch of red plum blossom. Once in a vase, it prompts three more poems.
+62|芍药|芍药|0|四面芍药花飞了一身。|史湘云醉卧石凳，花瓣落满头发和衣襟，地下的扇子也被埋了一半。她还把花瓣包在帕子里当枕头。|Xiangyun sleeps on a stone bench. Petals cover her hair and half bury her fan. More petals, wrapped in a handkerchief, make a pillow.
+63|牡丹|牡丹|1|艳冠群芳|宝钗在怡红院夜宴上抽得牡丹签。四字题辞把她推到众花之首，签上的旧诗却让宝玉反复低吟。|Baochai draws the tree peony at the birthday feast. Its inscription crowns her above all flowers, but it is the accompanying verse that Baoyu keeps repeating.
+63|荼蘼花|荼蘼花|2|韶华胜极|麝月掣得荼蘼花签。签上说春光正盛，偏偏又让人想到花事将尽。古人笔下的荼蘼有多种解释，这里用重瓣空心泡作对照。|Sheyue draws the tumi lot. Its inscription celebrates spring at its height just as the flowering season draws to a close. Double roseleaf raspberry is one possible reading of this old flower name.
+63|芙蓉|木芙蓉,荷花|2|风露清愁|黛玉抽得芙蓉签。古典诗文中的“芙蓉”既可指荷花，也可指木芙蓉。单看这支签难以定种，读者可对照两种花来读。|Daiyu draws the flower called furong. The name can refer to lotus or to the woody hibiscus. The inscription alone does not settle the identification.
+70|柳絮|垂柳|1|好风凭借力，送我上青云！|同写随风飘散的柳絮，宝钗偏从无根无着处写出乘风而上的力量。配图以垂柳展示柳属植物的形态。|Baochai turns drifting willow down into an image of ascent. Weeping willow illustrates the genus without claiming a precise identification.`.split('\n').map(line=>line.split('|'))
+module.exports=readings

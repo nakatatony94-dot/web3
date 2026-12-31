@@ -335,3 +335,20 @@ body:has(dialog[open]){overflow:hidden}
  header nav button{height:40px}
  header nav .on:after{bottom:2px}
 }
+.novel-entry{display:flex;align-items:center;gap:clamp(12px,3vw,36px);background:#f5efdf;border:1px solid #e3d8be;border-radius:16px;overflow:hidden;padding-right:4%;text-decoration:none;color:#254432}
+.novel-entry img{width:20%;height:164px;object-fit:cover;object-position:50% 33%;mix-blend-mode:multiply;mask-image:linear-gradient(to right,black 70%,transparent)}
+.novel-entry small{display:block;margin:0;padding:0;background:none;color:#903f31;font:13px Arial,sans-serif;letter-spacing:.15em}
+.novel-entry strong{display:block;font:700 32px/1.3 Georgia,SimSun,serif;margin:8px 0}
+.novel-entry span span{font:17px Georgia,SimSun,serif;color:#744a38}
+.novel-entry b{margin-left:auto;white-space:nowrap;font-size:15px}
+.novel-entry:hover,.novel-entry:focus-visible{border-color:#966448}
+#daily[hidden]~.novel-entry{display:none}
+.novel-links a{display:block;font:17px/1.8 Georgia,SimSun,serif;color:#883d30;margin:8px 0}
+@media(max-width:680px){
+ .novel-entry{display:grid;grid-template-columns:28% 1fr;gap:7px 13px;padding:0 10px 0 0}
+ .novel-entry img{width:100%;height:100%;min-height:156px;grid-row:1/3}
+ .novel-entry>span{padding-top:16px}
+ .novel-entry strong{font-size:22px}
+ .novel-entry span span{font-size:14px}
+ .novel-entry b{margin:0 0 14px;font-size:14px}
+}

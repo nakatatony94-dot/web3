@@ -372,5 +372,9 @@ const uses={
   "Plumeria rubra 'Acutifolia'": ["景观树","观赏花卉"], // 鸡蛋花
   "Petunia × hybrida": ["观赏花卉","地被植物"], // 矮牵牛
   "Dahlia pinnata": ["观赏花卉"], // 大丽花
+  "Rubus rosifolius var. coronarius": ["观赏花卉","垂直绿化"], // 荼蘼花
+  "Maclura tricuspidata": ["景观树","绿篱植物"], // 柘树
+  "Eupatorium fortunei": ["观赏花卉","水生及湿生植物"], // 佩兰
+  "Angelica dahurica": ["观赏花卉"], // 白芷
 }
 module.exports={labels,uses}

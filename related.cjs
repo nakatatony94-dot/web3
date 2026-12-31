@@ -1,5 +1,6 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['佩兰 白芷','芳香草本，比较佩兰的密集小花头与白芷的复伞形花序','Aromatic herbs. Compare the clustered flower heads of thoroughwort with the compound umbels of angelica.'],
   ['竹柏 罗汉松','同为常绿裸子植物，比较叶宽和中脉','Evergreen conifers. Compare leaf width and the midrib.'],
   ['乐昌含笑 含笑','叶腋开芳香花，比较株高和花色','Fragrant axillary flowers. Compare height and flower colour.'],
   ['鸡蛋花 夹竹桃','枝顶成簇开花，比较叶序和叶宽','Terminal flower clusters. Compare leaf arrangement and width.'],

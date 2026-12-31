@@ -27,7 +27,7 @@ function verify(){
   const matches=require('./search.js')(records)
   const urls=new Set([...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]))
   const root='https://cityflora.org/'
-  assert.equal(urls.size,2*(plants.length+1))
+  assert.equal(urls.size,2*(plants.length+2))
   assert(read('robots.txt').includes(root+'sitemap.xml'))
   assert(read('.assetsignore').includes('.git/'))
   const cache=vm.runInNewContext(read('daily-local.js'),{window:{}})
@@ -45,10 +45,21 @@ function verify(){
   const useById=new Map(plants.map(([,latin])=>[plantSlug(latin),landscape.uses[latin]]))
   for(const prefix of ['','en/']){
     const home=read(prefix+'index.html')
+    const special=read(prefix+'red-chamber.html')
+    assert(urls.has(root+prefix+'red-chamber')&&home.includes('href="red-chamber.html"'))
+    const stories=[...special.matchAll(/<article id="([^"]+)"/g)]
+    assert.equal(new Set(stories.map(m=>m[1])).size,require('./red-chamber.cjs').length)
+    for(const [,asset] of special.matchAll(/(?:src|href)="([^"#?]+)(?:\?[^"]*)?"/g)){
+      if(!asset.startsWith('https:'))assert(fs.existsSync(path.resolve(prefix,asset)),asset)
+    }
+    for(const [,slug] of special.matchAll(/class="botany" href="([^"]+).html"/g)){
+      assert(read(prefix+slug+'.html').includes('class="novel-links"'),slug)
+    }
     assert.equal(home.match(/class="card"/g).length,plants.length)
     for(const slug of ['',...ids]){
       const file=prefix+(slug||'index')+'.html',html=read(file),url=root+prefix+slug
       if(slug){
+        for(const [,anchor] of html.matchAll(/href="red-chamber.html#([^"]+)"/g))assert(special.includes('id="'+anchor+'"'),file+' novel link')
         const uses=useById.get(slug)
         const sections=[...html.matchAll(/<div class="landscape-profile">([\s\S]*?)<\/div>/g)]
         assert.equal(sections.length,uses===null?0:1,file+' landscape section')

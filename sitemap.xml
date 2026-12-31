@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://cityflora.org/red-chamber</loc></url>
   <url><loc>https://cityflora.org/</loc></url>
   <url><loc>https://cityflora.org/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/magnolia-denudata</loc></url>
@@ -339,6 +340,11 @@
   <url><loc>https://cityflora.org/plumeria-rubra-acutifolia</loc></url>
   <url><loc>https://cityflora.org/petunia-x-hybrida</loc></url>
   <url><loc>https://cityflora.org/dahlia-pinnata</loc></url>
+  <url><loc>https://cityflora.org/rubus-rosifolius-var-coronarius</loc></url>
+  <url><loc>https://cityflora.org/maclura-tricuspidata</loc></url>
+  <url><loc>https://cityflora.org/eupatorium-fortunei</loc></url>
+  <url><loc>https://cityflora.org/angelica-dahurica</loc></url>
+  <url><loc>https://cityflora.org/en/red-chamber</loc></url>
   <url><loc>https://cityflora.org/en/</loc></url>
   <url><loc>https://cityflora.org/en/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/en/magnolia-denudata</loc></url>
@@ -678,4 +684,8 @@
   <url><loc>https://cityflora.org/en/plumeria-rubra-acutifolia</loc></url>
   <url><loc>https://cityflora.org/en/petunia-x-hybrida</loc></url>
   <url><loc>https://cityflora.org/en/dahlia-pinnata</loc></url>
+  <url><loc>https://cityflora.org/en/rubus-rosifolius-var-coronarius</loc></url>
+  <url><loc>https://cityflora.org/en/maclura-tricuspidata</loc></url>
+  <url><loc>https://cityflora.org/en/eupatorium-fortunei</loc></url>
+  <url><loc>https://cityflora.org/en/angelica-dahurica</loc></url>
 </urlset>
