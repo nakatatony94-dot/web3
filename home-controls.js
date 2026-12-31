@@ -165,3 +165,19 @@ function recommendedPlant(all, seasonal, date, current) {
   const choices = other.length ? other : all.filter(item => item !== current)
   return choices[Math.floor(Math.random() * choices.length)] || current
 }
+// Keep full-size catalogue images off the network until their cards approach the viewport.
+function observeGuideImages(grid){
+  if(!('IntersectionObserver' in window)){
+    for(const img of grid.querySelectorAll('img[data-src]'))img.src=img.dataset.src
+    return
+  }
+  const observer=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries){
+      if(!isIntersecting)continue
+      target.src=target.dataset.src
+      observer.unobserve(target)
+    }
+  },{rootMargin:'600px 0px'})
+  for(const img of grid.querySelectorAll('img[data-src]'))observer.observe(img)
+  return observer
+}

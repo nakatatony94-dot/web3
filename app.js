@@ -81,6 +81,7 @@ function reset(index,tag=''){
   category=tag
   render()
 }
+let cardObserver
 function render(){
   tabs.forEach((b,i)=>{
     b.classList.toggle('on',page===i)
@@ -110,16 +111,18 @@ function render(){
   if(sort) list.sort((a,b)=>a[sort===1?0:2].localeCompare(b[sort===1?0:2],'zh-CN'))
   $('#count').textContent='共 '+list.length+' 种'
   const grid=$('#grid')
+  cardObserver?.disconnect()
   grid.replaceChildren()
   for(const p of list){
     const card=document.createElement('div')
     card.className='card'
     const tags=page===SEASON ? seasonalTags(visibleTags(p),p) : tagMarkup(p[8])
-    card.innerHTML=`<a class="open" href="${plantSlug(p[1])}.html"><img alt="${p[0]}（${p[1]}）示意图" src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i>${tags}</a>`
+    card.innerHTML=`<a class="open" href="${plantSlug(p[1])}.html"><img loading="lazy" decoding="async" alt="${p[0]}（${p[1]}）示意图" data-src="${p[7]}"><h3><small>${p[3]}</small>${p[0]}</h3><i>${p[1]}</i>${tags}</a>`
     
     card.append(favoriteButton(p))
     grid.append(card)
   }
+  cardObserver=observeGuideImages(grid)
   if(!list.length){
     const empty=page===FAVORITES && !plants.some(p=>favorites.has(p[1]))
     grid.innerHTML=`<div id="empty"><p>${empty?'点击植物卡片右上角的爱心，即可收藏。':'没有找到符合条件的植物。'}</p><button>${empty?'浏览植物图鉴':'清空筛选'}</button></div>`
@@ -155,6 +158,7 @@ async function dailyPick(random = false){
   dailyId=id
   const art=$('.daily-art'), copy=$('.daily-copy')
   art.href=id+'.html'
+  art.firstElementChild.fetchPriority='high'
   art.firstElementChild.src=p[7]
   art.firstElementChild.alt=p[0]+'水彩示意图'
   copy.innerHTML='<h3>'+p[0]+'</h3><i>'+p[1]+'</i><p>'+p[6]+'</p>'

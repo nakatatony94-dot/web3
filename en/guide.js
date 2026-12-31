@@ -95,10 +95,11 @@ function render(){
   $('#count').textContent=count+(count===1?' entry':' entries')
   $('#empty').hidden=!!count
 }
+observeGuideImages($('#grid'))
 const allPlants=cards.filter(c=>c.dataset.type!=='Lichen')
 const monthly=monthlyGuide(month,true,allPlants.map(c=>({
   latin:c.dataset.latin,name:window.guideNames[c.dataset.latin][6],
-  img:c.querySelector('img').getAttribute('src'),href:c.querySelector('a').getAttribute('href'),
+  img:c.querySelector('img').dataset.src,href:c.querySelector('a').getAttribute('href'),
   tags:Array.from(c.querySelectorAll('.tags span'),t=>t.dataset.tag)
 })),tag=>reset(3,tag))
 const pool=allPlants.filter(c=>active(c,month))
@@ -108,6 +109,8 @@ function showPick(){
   $('.daily-art').href=pick.querySelector('a').href
   const art=pick.querySelector('img').cloneNode()
   art.loading='eager'
+  art.fetchPriority='high'
+  art.src=art.dataset.src
   $('.daily-art').replaceChildren(art)
   $('.daily-copy').replaceChildren(pick.querySelector('template').content.cloneNode(true))
 }

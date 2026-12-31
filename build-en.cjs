@@ -108,7 +108,7 @@ for(const p of profiles){
 <div><h1>${name} <small lang="zh-CN">${zh}</small></h1>${body}
 <h2>Field photographs</h2>${gallery}
 ${enRelated}<h2>References</h2>${refs}</div></main>`+foot)
-  cards+=`<div class="card" data-latin="${latin}" data-search="${p.alias} ${p.aliases}" data-family="${p.family}" data-type="${p.type}" data-leaf="${p.leaf}"><a class="open" href="${id}.html"><img loading="lazy" src="../${img}" alt="${name}"><h3><small>${p.type}</small>${name} <span lang="zh-CN">${zh}</span></h3><i>${latin}</i>${tags(p)}</a><template><h3>${name} <span lang="zh-CN">${zh}</span></h3>${body.replaceAll('<h2>','<h4>').replaceAll('</h2>','</h4>')}<a class="daily-link" href="${id}.html">Full profile →</a></template></div>\n`
+  cards+=`<div class="card" data-latin="${latin}" data-search="${p.alias} ${p.aliases}" data-family="${p.family}" data-type="${p.type}" data-leaf="${p.leaf}"><a class="open" href="${id}.html"><img loading="lazy" decoding="async" data-src="../${img}" alt="${name}"><noscript><img loading="lazy" src="../${img}" alt="${name}"></noscript><h3><small>${p.type}</small>${name} <span lang="zh-CN">${zh}</span></h3><i>${latin}</i>${tags(p)}</a><template><h3>${name} <span lang="zh-CN">${zh}</span></h3>${body.replaceAll('<h2>','<h4>').replaceAll('</h2>','</h4>')}<a class="daily-link" href="${id}.html">Full profile →</a></template></div>\n`
 }
 const home=header('index','City Flora | An illustrated guide to urban plants','Identify plants in city gardens and streets by their leaves, flowers and fruit. Explore the seasons of the Yangtze basin.',{'@type':'ItemList',numberOfItems:profiles.length,itemListElement:profiles.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.name,url:root+'en/'+p.id}))})
 save('en/index.html',home+`
@@ -123,7 +123,7 @@ save('en/index.html',home+`
 <div class="row"><h2>Plant guide</h2><span id="count" aria-live="polite"></span><select aria-label="Sort"><option>Default</option><option>Name</option><option>Family</option></select></div>
 <p class="scope"><a href="../index.html?lang=zh">Browse all ${plants.length} entries in Chinese →</a></p>
 <div id="types"></div><div id="leaves"></div><div id="calendar" hidden><div id="seasons"></div><div id="months"></div><p>Seasonal guide for the Yangtze basin.</p></div><div id="ornamental"></div>
-<div id="grid">${cards}</div><div id="empty" hidden><p>No matching English profiles.</p><button>Show all plants</button></div></main>
+<noscript><style>#grid img[data-src]{display:none}</style></noscript><div id="grid">${cards}</div><div id="empty" hidden><p>No matching English profiles.</p><button>Show all plants</button></div></main>
 <dialog aria-labelledby="title"><button id="close" aria-label="Close">×</button><article><h2 id="title">About City Flora</h2><p>Explore urban plants through botanical illustrations and field notes. The collection includes ${countLabel}. Illustrations are AI-generated and intended as a guide.</p><p>Favorites are shared with the Chinese guide in this browser.</p></article></dialog>
 <script src="../seasons.js"></script><script src="../search-index.js"></script><script src="../search.js"></script><script src="../home-controls.js"></script><script src="guide.js"></script>`+foot)
 require('./site-meta.cjs')({plants,profiles,root,read,save})
