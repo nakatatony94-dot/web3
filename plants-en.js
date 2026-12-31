@@ -5403,5 +5403,345 @@ module.exports = {
       "October of the following year"
     ],
     "area": "Endemic to China. It grows in mountain forests in Zhejiang, Anhui, southern Jiangsu, Jiangxi and Fujian, among other provinces."
+  },
+  "Juniperus chinensis 'Kaizuka'": {
+    "name": "Dragon juniper",
+    "alias": "Hollywood juniper, Kaizuka juniper",
+    "family": "Cupressaceae",
+    "leaf": "Scale-like",
+    "intro": "An evergreen cultivar of Chinese juniper with ascending branches that twist into a narrow, irregular spiral.",
+    "features": [
+      "Follow the rising plumes from the base to the crown. Ordinary Chinese junipers often branch more widely.",
+      "Opposite pairs of scale leaves hug mature twigs. Some plants bear waxy blue-grey seed cones."
+    ],
+    "viewing": [
+      "March–April",
+      "Year-round",
+      "September–October on some plants"
+    ],
+    "area": "Widely planted in Chinese gardens and in rows along paths and entrances."
+  },
+  "Trachycarpus fortunei": {
+    "name": "Windmill palm",
+    "alias": "Chusan palm, Chinese windmill palm",
+    "family": "Arecaceae",
+    "leaf": "Palmately lobed",
+    "intro": "A hardy evergreen palm with a slender solitary trunk wrapped in coarse brown fibres left by old leaf sheaths.",
+    "features": [
+      "The fan blades divide into relatively stiff segments. Chinese fan palm has much longer drooping tips.",
+      "Yellow flower sprays emerge among the leaves in spring. Female trees bear kidney-shaped blue-black fruits with a waxy bloom in autumn."
+    ],
+    "viewing": [
+      "April–May",
+      "Year-round",
+      "October–November"
+    ],
+    "area": "Widespread south of the Qinling Mountains in China. Common in gardens and along paths and waterways in the Yangtze basin."
+  },
+  "Livistona chinensis": {
+    "name": "Chinese fan palm",
+    "alias": "Fountain palm",
+    "family": "Arecaceae",
+    "leaf": "Palmately lobed",
+    "intro": "A solitary evergreen palm whose broad fans form a fountain-like crown. The tips hang well below the rest of each blade.",
+    "features": [
+      "The pleated segments fork into narrow dangling ribbons. Curved spines often line the lower petiole.",
+      "Branched sprays carry tiny pale flowers. Clusters of oval fruits turn from green to blue-green."
+    ],
+    "viewing": [
+      "March–April",
+      "Year-round",
+      "May–September"
+    ],
+    "area": "Common along the coast of southern China, especially in parks and streets in Guangdong. Grown under glass in colder regions."
+  },
+  "Dypsis lutescens": {
+    "name": "Golden cane palm",
+    "alias": "Areca palm, butterfly palm, Chrysalidocarpus lutescens",
+    "family": "Arecaceae",
+    "leaf": "Pinnate",
+    "intro": "An evergreen palm that sends up new canes from its base. Arching fronds spread outward above a cluster of stems of different heights.",
+    "features": [
+      "Look for multiple slender yellow-green canes with pale rings left by fallen leaves.",
+      "Narrow leaflets line a yellowish axis. Mature plants can produce branched sprays of yellow flowers below the leaf sheaths, followed by oval fruits."
+    ],
+    "viewing": [
+      "Around May",
+      "Year-round",
+      "After flowering, rarely indoors"
+    ],
+    "area": "Native to Madagascar. Grown outdoors in southern China and often indoors in the Yangtze basin."
+  },
+  "Caryota maxima": {
+    "name": "Giant fishtail palm",
+    "alias": "Solitary fishtail palm",
+    "family": "Arecaceae",
+    "leaf": "Bipinnate",
+    "intro": "A tall solitary palm with immense twice-divided fronds. Each side branch carries a row of distinctive fishtail-shaped leaflets.",
+    "features": [
+      "Leaflets widen from a narrow base to a ragged slanting edge. A single trunk separates this species from the clustering fishtail palm.",
+      "Long flowering sprays hang in a curtain of slender strands. Round fruits mature from red to purplish black."
+    ],
+    "viewing": [
+      "June–August",
+      "Year-round",
+      "September–December"
+    ],
+    "area": "Found in warm mountain forests of southern and southwestern China and planted in parks in the south."
+  },
+  "Phoenix canariensis": {
+    "name": "Canary Island date palm",
+    "alias": "Canary date palm",
+    "family": "Arecaceae",
+    "leaf": "Pinnate",
+    "intro": "A massive solitary palm with a rounded crown of long arching feather leaves radiating in all directions.",
+    "features": [
+      "Pruned leaf bases often leave a diamond pattern on the trunk. Basal leaflets form stiff spines and the middle leaflets point in several planes.",
+      "Male and female flowers grow on separate trees. Female trees carry drooping orange-red stalks crowded with oval golden-orange fruits."
+    ],
+    "viewing": [
+      "April–May",
+      "Year-round",
+      "September–October"
+    ],
+    "area": "Native to the Canary Islands of Spain. Planted in plazas, avenues and parks in warm coastal cities of China."
+  },
+  "Rhapis excelsa": {
+    "name": "Broadleaf lady palm",
+    "alias": "Lady palm, bamboo palm",
+    "family": "Arecaceae",
+    "leaf": "Palmately lobed",
+    "intro": "A clustering evergreen palm with slender ringed stems. Each cane carries a small crown of fan leaves.",
+    "features": [
+      "The broad segments radiate from one point and end in blunt, ragged tips. Windmill palm has narrower, pointed segments.",
+      "Old sheaths leave a dark mesh of fibres. Small flowers grow in branching sprays and female plants may bear rounded fruits."
+    ],
+    "viewing": [
+      "April–May",
+      "Year-round",
+      "October–December"
+    ],
+    "area": "Widely cultivated in shaded courtyards in southern China and indoors in the Yangtze basin."
+  },
+  "Phyllostachys edulis": {
+    "name": "Moso bamboo",
+    "alias": "Mao bamboo, Phyllostachys pubescens",
+    "family": "Poaceae",
+    "leaf": "Lanceolate",
+    "intro": "A large running bamboo. Underground rhizomes send up spring shoots at intervals, leaving space between the thick culms.",
+    "features": [
+      "Fine hairs cover young culms and wear away with age. The small leaves contrast with the massive stems.",
+      "Thick shoot sheaths bear dark spots and brown hairs. Older culms remain green or grey-green rather than turning black."
+    ],
+    "viewing": [
+      "Rare, no fixed season",
+      "Year-round",
+      "Rare, no fixed season"
+    ],
+    "area": "Extensively grown in and south of the Yangtze basin, forming hillside groves in Zhejiang, Fujian and Jiangxi."
+  },
+  "Bambusa multiplex 'Fernleaf'": {
+    "name": "Fernleaf bamboo",
+    "alias": "Fernleaf hedge bamboo",
+    "family": "Poaceae",
+    "leaf": "Lanceolate",
+    "intro": "A compact cultivar of hedge bamboo. Slender canes crowd together at the base and arch outward into feathery sprays.",
+    "features": [
+      "Short narrow leaves line both sides of the fine branches. Each blade is a separate leaf.",
+      "The stems form a tight clump. In lady palm the broad segments radiate from a single fan blade."
+    ],
+    "viewing": [
+      "Rare, no fixed season",
+      "Year-round",
+      "Rare, no fixed season"
+    ],
+    "area": "The parent species occurs in southern China. This cultivar is grown in gardens and containers, often under cover in colder climates."
+  },
+  "Phyllostachys nigra": {
+    "name": "Black bamboo",
+    "alias": "Purple bamboo",
+    "family": "Poaceae",
+    "leaf": "Lanceolate",
+    "intro": "A running bamboo in which green, mottled and dark culms can stand side by side in one grove.",
+    "features": [
+      "New canes emerge green. Purple-brown spots spread and merge until older stems are glossy purple-black.",
+      "Narrow green leaves contrast with the dark culms. Look for a groove above the branches on one side of each internode."
+    ],
+    "viewing": [
+      "Rare, no fixed season",
+      "Year-round",
+      "Rare, no fixed season"
+    ],
+    "area": "Widely planted in the Yangtze basin and farther south, especially beside garden paths and pale walls."
+  },
+  "Bambusa ventricosa": {
+    "name": "Buddha belly bamboo",
+    "alias": "Buddha’s belly bamboo",
+    "family": "Poaceae",
+    "leaf": "Lanceolate",
+    "intro": "This clumping bamboo can produce both tall cylindrical canes and short canes with conspicuously swollen internodes.",
+    "features": [
+      "The bulge lies between successive nodes and narrows at each end. Lower stems may follow a slight zigzag.",
+      "Narrow leaves grow on the branchlets. Long straight internodes and swollen ones can occur in the same clump."
+    ],
+    "viewing": [
+      "Rare, no fixed season",
+      "Year-round",
+      "Rare, no fixed season"
+    ],
+    "area": "Cultivated in southern Chinese gardens and grown in containers or conservatories elsewhere."
+  },
+  "Acer rubrum": {
+    "name": "Red maple",
+    "alias": "American red maple, swamp maple",
+    "family": "Sapindaceae",
+    "leaf": "Palmately lobed",
+    "intro": "A large deciduous North American tree. Red flower clusters appear in early spring, paired winged fruits follow, and foliage can turn scarlet in autumn.",
+    "features": [
+      "Opposite leaves have three to five broad toothed lobes and pale undersides. The blades are usually green in summer.",
+      "Flowers often precede the leaves. The paired samaras ripen in late spring or early summer, months before those of Japanese maple."
+    ],
+    "viewing": [
+      "March–April",
+      "October–November",
+      "April–June"
+    ],
+    "area": "Native to eastern North America and planted along streets and in Chinese parks. Autumn colour varies with cultivar and site."
+  },
+  "Acer palmatum 'Atropurpureum'": {
+    "name": "Purple-leaved Japanese maple",
+    "alias": "Red Japanese maple, Atropurpureum maple",
+    "family": "Sapindaceae",
+    "leaf": "Palmately lobed",
+    "intro": "This red-leaved cultivar of Japanese maple has a spreading crown and low branches. Purple-red spring leaves can take on green tones in summer.",
+    "features": [
+      "Opposite leaves are deeply cut into five to seven slender pointed lobes with fine teeth. American red maple has broader lobes.",
+      "Small flowers hang beneath new leaves. Paired winged fruits mature in autumn and may remain among the red foliage."
+    ],
+    "viewing": [
+      "April–May",
+      "March–May and October–November",
+      "September–October"
+    ],
+    "area": "A horticultural selection of an East Asian maple, widely planted in gardens and parks throughout the Yangtze basin."
+  },
+  "Buxus bodinieri": {
+    "name": "Bodinier’s boxwood",
+    "alias": "Bodinier box",
+    "family": "Buxaceae",
+    "leaf": "Spatulate",
+    "intro": "An evergreen shrub or small tree with densely branched shoots and opposite short-stalked leaves.",
+    "features": [
+      "Mature blades often resemble narrow spoons, tapering toward the base. The rounded tip may have a shallow notch.",
+      "Tiny yellow-green flowers cluster in the leaf axils in early spring. Three persistent upright styles crown the egg-shaped capsule."
+    ],
+    "viewing": [
+      "February–March",
+      "Year-round",
+      "May–August"
+    ],
+    "area": "Occurs in woodland, scrub and rocky habitats in southern and southwestern China. Also used for hedges and bonsai."
+  },
+  "Pinus parviflora": {
+    "name": "Japanese white pine",
+    "alias": "Five-needle pine, small-flowered pine",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "An evergreen pine with spreading tiers of branches. Dense tufts of short needles give the crown a cloud-like outline.",
+    "features": [
+      "Count five needles arising from one common base. Pale stomatal lines on the inner faces give the foliage a silvery blue cast.",
+      "Pale brown oval cones have rounded scale tips. Japanese black pine has longer stiff needles in pairs."
+    ],
+    "viewing": [
+      "April–May",
+      "Year-round",
+      "September–October of the following year"
+    ],
+    "area": "Native to Japan and cultivated in gardens and as bonsai in the Yangtze basin and elsewhere in China."
+  },
+  "Nageia nagi": {
+    "name": "Nagi tree",
+    "alias": "Asian bayberry, nagi podocarp",
+    "family": "Podocarpaceae",
+    "leaf": "Elliptic",
+    "intro": "An evergreen conifer with a dense crown and unusually broad glossy leaves. Hold a leaf against the light to see its distinctive veins.",
+    "features": [
+      "The leaves grow in opposite pairs. Many fine veins run lengthwise without a prominent midrib. Buddhist pine has narrower leaves with a distinct midrib.",
+      "Short cylindrical pollen cones cluster in leaf axils. Female trees bear round seeds with a waxy dark purple covering and no swollen fleshy base."
+    ],
+    "viewing": [
+      "March–April",
+      "Year-round",
+      "October"
+    ],
+    "area": "Found in evergreen forests of southeastern and southern China and in Japan. Planted for shade in warm humid gardens."
+  },
+  "Magnolia chapensis": {
+    "name": "Chapman’s magnolia",
+    "alias": "Lechang magnolia, Michelia chapensis",
+    "family": "Magnoliaceae",
+    "leaf": "Obovate",
+    "intro": "A tall evergreen magnolia with a straight trunk. Fragrant pale yellow flowers open among the leaves in early spring.",
+    "features": [
+      "Alternate leaves broaden above the middle and narrow abruptly at the tip. Look for a stipule scar on the leaf stalk.",
+      "Flowers arise in leaf axils and usually have six tepals in two whorls. The tall central trunk distinguishes mature trees from the shrubby banana magnolia."
+    ],
+    "viewing": [
+      "March–April",
+      "Year-round",
+      "August–September"
+    ],
+    "area": "Native to southern China, including southern Jiangxi, southern Hunan, Guangdong and Guangxi. Planted along streets and in parks in the Yangtze basin."
+  },
+  "Plumeria rubra 'Acutifolia'": {
+    "name": "White and yellow frangipani",
+    "alias": "Temple tree, white plumeria",
+    "family": "Apocynaceae",
+    "leaf": "Oblong",
+    "intro": "This white-flowered selection has a golden throat. Thick forked branches spread into a low crown with leaves and fragrant flowers clustered at their tips.",
+    "features": [
+      "Large alternate leaves crowd the shoot tips. Numerous nearly parallel side veins curve together near the margin.",
+      "Five overlapping lobes form a pinwheel around the yellow centre. A pair of elongated follicles sometimes develops after flowering."
+    ],
+    "viewing": [
+      "May–October",
+      "May–October",
+      "Occasional after flowering"
+    ],
+    "area": "The species is native to tropical America. Common outdoors in southern China, this selection generally needs winter protection in the Yangtze basin."
+  },
+  "Petunia × hybrida": {
+    "name": "Garden petunia",
+    "alias": "Hybrid petunia, Petunia hybrida",
+    "family": "Solanaceae",
+    "leaf": "Ovate",
+    "intro": "A low spreading garden hybrid in the nightshade family. Trailing forms spill over containers and single flowers open into broad trumpets.",
+    "features": [
+      "Soft glandular hairs cover the stems and oval leaves. Unlike morning glory, the shoots do not twine around supports.",
+      "Flowers usually arise singly in leaf axils. The tube flares into five shallow lobes. A green calyx surrounds the developing capsule."
+    ],
+    "viewing": [
+      "April–June and September–October",
+      "April–October",
+      "Small capsules several weeks after bloom"
+    ],
+    "area": "Derived from South American species and cultivated worldwide. Used in spring and autumn beds, window boxes and hanging baskets in the Yangtze basin."
+  },
+  "Dahlia pinnata": {
+    "name": "Garden dahlia",
+    "alias": "Dahlia, pinnate dahlia",
+    "family": "Asteraceae",
+    "leaf": "Pinnate",
+    "intro": "A perennial herb with clusters of spindle-shaped tuberous roots. Each large head consists of many small florets, with overlapping rows of rays in double forms.",
+    "features": [
+      "Leaves grow in opposite pairs. Lower leaves are often pinnately divided with toothed segments, while upper leaves may be simple.",
+      "Two rows of bracts cup the back of the flower head. Single forms reveal a central disc that is often hidden in double cultivars."
+    ],
+    "viewing": [
+      "June–July and September–October",
+      "May–October",
+      "After bloom into autumn, sparse in some double forms"
+    ],
+    "area": "Native to Mexico and widely cultivated. In the Yangtze basin, flowering may slow in midsummer and resume as autumn temperatures fall."
   }
 }

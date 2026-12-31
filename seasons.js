@@ -319,4 +319,24 @@ const viewingCalendar = {
   "Cornus kousa": {"花":"5-6","叶":"10-11","果":"9-10"}, // 四照花
   "Monstera deliciosa": {"叶":"1-12"}, // 龟背竹
   "Torreya grandis": {"花":"4","叶":"1-12","果":"10"}, // 榧树
+  "Juniperus chinensis 'Kaizuka'": {"叶":"1-12"}, // 龙柏
+  "Trachycarpus fortunei": {"花":"4-5","叶":"1-12","果":"10-11"}, // 棕榈
+  "Livistona chinensis": {"叶":"1-12"}, // 蒲葵
+  "Dypsis lutescens": {"叶":"1-12"}, // 散尾葵
+  "Caryota maxima": {"叶":"1-12"}, // 鱼尾葵
+  "Phoenix canariensis": {"叶":"1-12"}, // 加拿利海枣
+  "Rhapis excelsa": {"叶":"1-12"}, // 棕竹
+  "Phyllostachys edulis": {"叶":"1-12"}, // 毛竹
+  "Bambusa multiplex 'Fernleaf'": {"叶":"1-12"}, // 凤尾竹
+  "Phyllostachys nigra": {"叶":"1-12"}, // 紫竹
+  "Bambusa ventricosa": {"叶":"1-12"}, // 佛肚竹
+  "Acer rubrum": {"花":"3-4","叶":"10-11","果":"4-6"}, // 美国红枫
+  "Acer palmatum 'Atropurpureum'": {"花":"4-5","叶":"3-5,10-11","果":"9-10"}, // 红枫
+  "Buxus bodinieri": {"叶":"1-12"}, // 雀舌黄杨
+  "Pinus parviflora": {"叶":"1-12","果":"9-10"}, // 日本五针松
+  "Nageia nagi": {"叶":"1-12"}, // 竹柏
+  "Magnolia chapensis": {"花":"3-4","叶":"1-12"}, // 乐昌含笑
+  "Plumeria rubra 'Acutifolia'": {"花":"5-10"}, // 鸡蛋花
+  "Petunia × hybrida": {"花":"4-6,9-10"}, // 矮牵牛
+  "Dahlia pinnata": {"花":"6-7,9-10"}, // 大丽花
 }

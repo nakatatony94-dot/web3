@@ -7,7 +7,7 @@ const save = (file,text) => {
 const {plants,plantSlug}=require('node:vm').runInNewContext(read('plants.js')+';({plants,plantSlug})')
 const photoTools=require('./gallery.cjs')
 const root='https://cityflora.org/'
-const names={'藤本':'Climber','地衣':'Lichen','地衣体观赏':'Thallus','乔木':'Tree','灌木':'Shrub','草本':'Herb','赏花植物':'Flowers','赏叶植物':'Foliage','赏果植物':'Fruit'}
+const names={'竹类':'Bamboo','藤本':'Climber','地衣':'Lichen','地衣体观赏':'Thallus','乔木':'Tree','灌木':'Shrub','草本':'Herb','赏花植物':'Flowers','赏叶植物':'Foliage','赏果植物':'Fruit'}
 const labels=['Flowers','Foliage','Fruit']
 const translations=require('./plants-en.js')
 for(const [,latin] of plants){
@@ -56,6 +56,7 @@ ${lang(true,id)}</div></header>`
 }
 const tags=p=>'<span class="tags">'+p.tags.map(t=>'<span data-tag="'+t+'">'+names[t]+'</span>').join('')+'</span>'
 function viewingNote(id){
+  if(['phyllostachys-edulis','phyllostachys-nigra','bambusa-multiplex-fernleaf','bambusa-ventricosa'].includes(id))return '<p class="viewing-note">'+(id==='phyllostachys-edulis'?'Look for spring shoots from March to May.':'Look for foliage and culm features year-round, under cover where winters are cold.')+'</p>'
   if(id==='monstera-deliciosa')return '<p class="viewing-note">Indoor plants are grown for foliage. Flowering and fruiting times refer to mature plants in warm climates.</p>'
   const note=read(id+'.html').match(/class="viewing-note">(.*?)<\/p>/)?.[1]
   if(!note)return ''
@@ -97,7 +98,7 @@ for(const p of profiles){
   const gallery=photoTools.markup(id,name,photoTools.list(id),true)
   const lichen=p.type==='Lichen'
   const conifer=['Pinaceae','Cupressaceae'].includes(p.family)
-  const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(id==='torreya-grandis'?['Pollen cones','Foliage','Seeds'][i]:id==='cycas-revoluta'?['Reproductive structures','Foliage','Seeds'][i]:id==='cunninghamia-lanceolata'&&i===0?'Pollen cones':i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
+  const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(['torreya-grandis','nageia-nagi'].includes(id)?['Pollen cones','Foliage','Seeds'][i]:id==='cycas-revoluta'?['Reproductive structures','Foliage','Seeds'][i]:['cunninghamia-lanceolata','juniperus-chinensis-kaizuka','pinus-parviflora'].includes(id)&&i===0?'Pollen cones':i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
   const body=`<i lang="la">${latin}</i>${tags(p)}<p>${p.family} · ${latin.split(' ')[0]} · ${p.type}<br>Other name · ${p.alias}</p>
 <h2>${lichen?'Lichen biology':'Botanical description'}</h2><p>${p.intro}</p>
 <h2>How to identify it</h2><ul>${p.features.map(f=>'<li>'+f+'</li>').join('')}</ul>${comparison}
