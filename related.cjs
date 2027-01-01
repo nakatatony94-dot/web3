@@ -1,5 +1,15 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['优钵罗花 睡莲','比较蓝紫色的星形花与小型白花','Compare the blue star-shaped flowers with the small white blooms.'],
+  ['贝叶棕 糖棕','贝叶棕在树冠顶端开花，糖棕在叶间开花','Talipot blooms above the crown, palmyra among the leaves.'],
+  ['槟榔 假槟榔','比较树干基部粗细和成熟果实的大小','Compare the trunk bases and the size of ripe fruits.'],
+  ['文殊兰 石蒜','观察花被片形状和花期有无叶片','Compare tepal shape and the presence of leaves at flowering.'],
+  ['姜黄花 地涌金莲','从层叠的苞片间寻找真正的小花','Look for the small flowers between overlapping bracts.'],
+  ['地涌金莲 芭蕉','比较直立与下垂的花序','Compare upright and hanging inflorescences.'],
+  ['娑罗树 七叶树','娑罗树是互生单叶，七叶树是对生掌状复叶','Sal has alternate simple leaves. Chinese horse chestnut has opposite palmate leaves.'],
+  ['檀香 沉香','檀香叶对生，沉香叶互生，侧脉细密','Sandalwood has opposite leaves. Chinese agarwood has alternate leaves with fine veins.'],
+  ['无忧树 合欢','比较一回和二回羽状复叶','Compare once-pinnate and twice-pinnate leaves.'],
+  ['昙花 蟹爪兰','比较扁平枝的长度和边缘形状','Compare the length and edges of the flattened stems.'],
   ['佩兰 白芷','芳香草本，比较佩兰的密集小花头与白芷的复伞形花序','Aromatic herbs. Compare the clustered flower heads of thoroughwort with the compound umbels of angelica.'],
   ['竹柏 罗汉松','同为常绿裸子植物，比较叶宽和中脉','Evergreen conifers. Compare leaf width and the midrib.'],
   ['乐昌含笑 含笑','叶腋开芳香花，比较株高和花色','Fragrant axillary flowers. Compare height and flower colour.'],

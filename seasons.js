@@ -343,4 +343,16 @@ const viewingCalendar = {
   "Maclura tricuspidata": {"果":"6-8"}, // 柘树
   "Eupatorium fortunei": {"花":"7-10"}, // 佩兰
   "Angelica dahurica": {"花":"7-9"}, // 白芷
+  "Musella lasiocarpa": {"花":"4-10","叶":"4-11"}, // 地涌金莲
+  "Curcuma longa": {"花":"7-9"}, // 姜黄花
+  "Crinum asiaticum": {"花":"5-9","叶":"1-12"}, // 文殊兰
+  "Borassus flabellifer": {"叶":"1-12","果":"5-8"}, // 糖棕
+  "Areca catechu": {"叶":"1-12","果":"8-11"}, // 槟榔
+  "Corypha umbraculifera": {"叶":"1-12"}, // 贝叶棕
+  "Nymphaea nouchali": {"花":"6-9","叶":"5-10"}, // 优钵罗花
+  "Epiphyllum oxypetalum": {"花":"6-10"}, // 昙花
+  "Shorea robusta": {"叶":"4-11","果":"5-6"}, // 娑罗树
+  "Saraca asoca": {"花":"2-5","叶":"1-12"}, // 无忧树
+  "Aquilaria sinensis": {"叶":"1-12","果":"7"}, // 沉香
+  "Santalum album": {"叶":"1-12"}, // 檀香
 }

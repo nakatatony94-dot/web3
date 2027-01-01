@@ -15,6 +15,10 @@ function sources(){
   for(const [zh,latin,,,,,,img] of plants){
     const id=plantSlug(latin)
     assert(en[latin] && viewingCalendar[latin],latin)
+    // Catch swapped language fields before generating profiles and share cards.
+    assert(/[a-z]{3}/i.test(en[latin].intro),latin+' missing English introduction')
+    const distribution=read(id+'.html').match(/<h2>分布区域<\/h2>\s*<p>(.*?)<\/p>/s)?.[1]
+    assert(distribution && /\p{Script=Han}/u.test(distribution),id+' missing Chinese distribution')
     assert(read(id+'.html').includes('<h1>'+zh+'</h1>'),id)
     assert(rows.some(line=>line.startsWith('"'+zh+'","'+id+'",')&&/,"[A-Z]"$/.test(line)),id+' CSV')
     assert(doc.includes(zh+' photos/'+id),id+' photo guide')

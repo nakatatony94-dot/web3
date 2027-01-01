@@ -5811,5 +5811,209 @@ module.exports = {
       "September–October, winged fruit ribs"
     ],
     "area": "Occurs on riverbanks and in moist valleys and meadows in northern and northeastern China. Cultivated in Henan, Zhejiang and Sichuan, among other provinces."
+  },
+  "Santalum album": {
+    "name": "Indian sandalwood",
+    "alias": "White sandalwood",
+    "family": "Santalaceae",
+    "leaf": "Ovate",
+    "intro": "An evergreen tree prized for its fragrant heartwood. Its leaves make sugars while specialized structures on the roots tap neighbouring roots for water and minerals.",
+    "features": [
+      "Opposite oval leaves have slender stalks, gently rippled margins and pale undersides.",
+      "Small flowers in terminal or axillary clusters usually have four lobes and turn from pale green to maroon. Round drupes ripen to purple-black."
+    ],
+    "viewing": [
+      "Mar–May",
+      "Year-round",
+      "Jul–Sep"
+    ],
+    "area": "Long cultivated in South and Southeast Asia and planted in warm parts of China including Guangdong and Hainan."
+  },
+  "Aquilaria sinensis": {
+    "name": "Chinese agarwood",
+    "alias": "Incense tree, Chinese eaglewood",
+    "family": "Thymelaeaceae",
+    "leaf": "Elliptic",
+    "intro": "This evergreen produces agarwood when resin accumulates in parts of the wood after injury. Look for the fine veins and opening capsules to identify a living tree.",
+    "features": [
+      "Hold an alternate leathery leaf against the light to see numerous fine veins running obliquely towards the smooth margin.",
+      "Small yellow-green flowers have five calyx lobes. Pear-shaped capsules split into two valves, sometimes leaving seeds suspended on slender threads."
+    ],
+    "viewing": [
+      "Apr",
+      "Year-round",
+      "Jul"
+    ],
+    "area": "Native to southern China, including lowland evergreen forests in Guangdong, Hong Kong and Hainan."
+  },
+  "Saraca asoca": {
+    "name": "Ashoka tree",
+    "alias": "Asoka, Indian ashoka",
+    "family": "Fabaceae",
+    "leaf": "Pinnate",
+    "intro": "Dense clusters bloom on older branches. Younger yellow flowers mingle with older orange-red ones. The colour comes from the calyx, as the flowers lack petals.",
+    "features": [
+      "Long narrow leaflets occur in pairs without a terminal leaflet. The soft hanging flush is copper-red before turning green.",
+      "The calyx tube ends in four spreading lobes with long stamens projecting beyond them. Broad flat pods split open when ripe."
+    ],
+    "viewing": [
+      "Feb–May",
+      "Year-round",
+      "May–Aug"
+    ],
+    "area": "Native to moist forests of South Asia including India and Sri Lanka. Also grown in tropical gardens."
+  },
+  "Shorea robusta": {
+    "name": "Sal tree",
+    "alias": "Sal, Indian sal, Sakhua",
+    "family": "Dipterocarpaceae",
+    "leaf": "Ovate",
+    "intro": "A tall forest tree native to India and neighbouring parts of South Asia. After flowering, the persistent sepals enlarge into wings that spin as the fruit falls.",
+    "features": [
+      "The straight trunk develops deep vertical furrows. Alternate simple leaves have conspicuous paired side veins. Chinese horse chestnut has several leaflets radiating from one point instead.",
+      "Creamy yellow flowers form branching sprays. Three long wings and two shorter ones surround each nut."
+    ],
+    "viewing": [
+      "Feb–Apr",
+      "Apr–Nov",
+      "May–Jun"
+    ],
+    "area": "Native to India, Nepal, Bhutan and Bangladesh. It forms extensive stands in the Himalayan foothills and the monsoon forests of central and eastern India."
+  },
+  "Epiphyllum oxypetalum": {
+    "name": "Queen of the night",
+    "alias": "Dutchman's pipe cactus, Night-blooming cereus",
+    "family": "Cactaceae",
+    "leaf": "Flattened stems",
+    "intro": "An epiphytic cactus with flattened green branches that take over the work of leaves. Buds lift towards dusk, opening into fragrant white flowers that usually fade by morning.",
+    "features": [
+      "Main stems are cylindrical near the base. Broad flat side shoots have scalloped edges with flower buds arising in the notches.",
+      "A long curved tube bears narrow reddish outer tepals and broad white inner ones around numerous stamens. Pollinated flowers may develop into fleshy purplish-red fruits."
+    ],
+    "viewing": [
+      "Jun–Oct",
+      "Year-round",
+      "Rare in pots"
+    ],
+    "area": "Native to tropical forests from Mexico to Central America, where it grows on trees. Potted plants in the Yangtze region need winter protection."
+  },
+  "Nymphaea nouchali": {
+    "name": "Blue star water lily",
+    "alias": "Utpala, Indian blue water lily, Nymphaea stellata",
+    "family": "Nymphaeaceae",
+    "leaf": "Nearly circular",
+    "intro": "The Sanskrit name utpala has several traditional meanings. Here it refers to the blue water lily. Its pointed petals spread into a star above the water during the day.",
+    "features": [
+      "A deep notch reaches the stalk of each round floating leaf. Separate flower and leaf stalks arise from the submerged rhizome.",
+      "Pale blue to violet petals surround a dense centre of yellow stamens. The fruit develops underwater."
+    ],
+    "viewing": [
+      "Jun–Sep",
+      "May–Oct",
+      "Develops underwater"
+    ],
+    "area": "Found in ponds and slow waters across tropical South and Southeast Asia. Plants need winter protection in the Yangtze region."
+  },
+  "Corypha umbraculifera": {
+    "name": "Talipot palm",
+    "alias": "Great fan palm",
+    "family": "Arecaceae",
+    "leaf": "Fan-shaped",
+    "intro": "The immense leaves have long served as writing material for manuscripts. After decades of growth a single massive flower cluster rises above the crown. The palm dies after fruiting.",
+    "features": [
+      "A stout unbranched trunk supports enormous pleated fans on thick stalks armed along the edges.",
+      "Thousands of creamy flowers cover the branches of a towering terminal panicle. The fruits are nearly spherical."
+    ],
+    "viewing": [
+      "Once, usually after several decades",
+      "Year-round",
+      "Once, following the sole bloom"
+    ],
+    "area": "Native to southern India and Sri Lanka. Cultivated in tropical gardens including Xishuangbanna in Yunnan."
+  },
+  "Areca catechu": {
+    "name": "Betel nut palm",
+    "alias": "Areca palm, Pinang",
+    "family": "Arecaceae",
+    "leaf": "Pinnate",
+    "intro": "A slender palm with a smooth green crownshaft formed by overlapping leaf sheaths. Heavy clusters of orange-red fruit hang just below it.",
+    "features": [
+      "Leaf scars form rings on the grey trunk. Some leaflets on the arching fronds join into broad segments with ragged tips.",
+      "Branching flower clusters emerge beneath the crownshaft. Oval fruits turn from green to orange-red and usually contain a single seed inside a fibrous husk."
+    ],
+    "viewing": [
+      "May–Aug",
+      "Year-round",
+      "Aug–Nov"
+    ],
+    "area": "Widely grown in tropical Asia, especially Hainan in China. Also cultivated in southern Yunnan and Taiwan."
+  },
+  "Borassus flabellifer": {
+    "name": "Asian palmyra palm",
+    "alias": "Toddy palm, Palmyra palm",
+    "family": "Arecaceae",
+    "leaf": "Fan-shaped",
+    "intro": "Sap from the flower stalks is used to make palm sugar. Male and female flowers grow on separate palms. Only females carry the large dark fruits.",
+    "features": [
+      "The solitary trunk is dark grey-brown. Stiff blue-green fans have sturdy stalks edged with coarse teeth.",
+      "Male flower spikes are thick and club-shaped. Female flowers are larger and spaced apart. Round fruits ripen to purple-black, often with a tawny shoulder."
+    ],
+    "viewing": [
+      "Jan–Apr",
+      "Year-round",
+      "May–Aug"
+    ],
+    "area": "Widely grown in tropical lowlands of South and Southeast Asia, often in open fields and near villages."
+  },
+  "Crinum asiaticum": {
+    "name": "Seashore lily",
+    "alias": "Poison bulb, Giant crinum lily",
+    "family": "Amaryllidaceae",
+    "leaf": "Strap-shaped",
+    "intro": "This large bulbous relative of the amaryllis forms a fountain of arching leaves. Tall flower stalks carry clusters that are especially fragrant towards evening.",
+    "features": [
+      "Broad strap-like leaves have slightly wavy edges and overlapping bases. The stout flowering stalk is leafless.",
+      "Flowers radiate from one point. Each has six narrow white tepals and six projecting stamens, often with reddish-purple filaments."
+    ],
+    "viewing": [
+      "May–Sep",
+      "Year-round",
+      "Aug–Nov"
+    ],
+    "area": "Native to coastal habitats from tropical Asia to Pacific islands. Common in parks and gardens along the coast of southern China."
+  },
+  "Curcuma longa": {
+    "name": "Turmeric flower",
+    "alias": "Turmeric, Indian saffron",
+    "family": "Zingiberaceae",
+    "leaf": "Oblong",
+    "intro": "This is the flowering spike of culinary turmeric. The overlapping scales are bracts. Look between them for the much smaller yellow flowers.",
+    "features": [
+      "Broad blades have a strong midrib and slanting lateral veins. The branching underground rhizome has fragrant orange flesh.",
+      "Green lower bracts give way to white or blush-pink bracts at the tip. Each flower has a broad yellow lip."
+    ],
+    "viewing": [
+      "Jul–Sep",
+      "May–Oct",
+      "Rare in cultivation"
+    ],
+    "area": "Widely cultivated in South and Southeast Asia and in Chinese provinces including Sichuan, Guangxi, Guangdong and Yunnan."
+  },
+  "Musella lasiocarpa": {
+    "name": "Golden lotus banana",
+    "alias": "Chinese dwarf banana, Ensete lasiocarpum",
+    "family": "Musaceae",
+    "leaf": "Oblong-elliptic",
+    "intro": "Thick golden bracts unfold in tiers on a short pseudostem, creating the impression of a lotus emerging from the ground. Rows of small flowers nestle at the base of each bract.",
+    "features": [
+      "Broad oblong blades often have a waxy bloom. Overlapping leaf sheaths form a stout pseudostem with shoots at its base.",
+      "The inflorescence stands upright. Small flowers open in successive rows beneath thick yellow bracts. The angular egg-shaped fruits are bristly."
+    ],
+    "viewing": [
+      "Apr–Oct",
+      "Apr–Nov",
+      "After flowering"
+    ],
+    "area": "Native to mountain slopes of central and western Yunnan. Grown in gardens there and in other mild regions."
   }
 }

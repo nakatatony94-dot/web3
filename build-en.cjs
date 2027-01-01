@@ -56,6 +56,8 @@ ${lang(true,id)}</div></header>`
 }
 const tags=p=>'<span class="tags">'+p.tags.map(t=>'<span data-tag="'+t+'">'+names[t]+'</span>').join('')+'</span>'
 function viewingNote(id){
+  const region={"nymphaea-nouchali":"Cultivated plants in the Yangtze region","corypha-umbraculifera":"Tropical gardens","areca-catechu":"Hainan","borassus-flabellifer":"Tropical South Asia","crinum-asiaticum":"Southern China","curcuma-longa":"Southern China","musella-lasiocarpa":"Yunnan","santalum-album":"Southern China","aquilaria-sinensis":"Southern China","saraca-asoca":"South Asia","shorea-robusta":"South Asia","epiphyllum-oxypetalum":"Potted plants in the Yangtze region"}[id]
+  if(region)return '<p class="viewing-note">'+region+'. Timing varies with climate and growing conditions.</p>'
   if(['phyllostachys-edulis','phyllostachys-nigra','bambusa-multiplex-fernleaf','bambusa-ventricosa'].includes(id))return '<p class="viewing-note">'+(id==='phyllostachys-edulis'?'Look for spring shoots from March to May.':'Look for foliage and culm features year-round, under cover where winters are cold.')+'</p>'
   if(id==='monstera-deliciosa')return '<p class="viewing-note">Indoor plants are grown for foliage. Flowering and fruiting times refer to mature plants in warm climates.</p>'
   const note=read(id+'.html').match(/class="viewing-note">(.*?)<\/p>/)?.[1]

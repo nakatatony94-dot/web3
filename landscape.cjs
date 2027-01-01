@@ -376,5 +376,17 @@ const uses={
   "Maclura tricuspidata": ["景观树","绿篱植物"], // 柘树
   "Eupatorium fortunei": ["观赏花卉","水生及湿生植物"], // 佩兰
   "Angelica dahurica": ["观赏花卉"], // 白芷
+  "Musella lasiocarpa": ["观赏花卉"], // 地涌金莲
+  "Curcuma longa": ["观赏花卉"], // 姜黄花
+  "Crinum asiaticum": ["观赏花卉"], // 文殊兰
+  "Borassus flabellifer": ["景观树"], // 糖棕
+  "Areca catechu": ["景观树"], // 槟榔
+  "Corypha umbraculifera": ["景观树"], // 贝叶棕
+  "Nymphaea nouchali": ["观赏花卉","水生及湿生植物"], // 优钵罗花
+  "Epiphyllum oxypetalum": ["观赏花卉"], // 昙花
+  "Shorea robusta": ["景观树"], // 娑罗树
+  "Saraca asoca": ["景观树"], // 无忧树
+  "Aquilaria sinensis": ["景观树"], // 沉香
+  "Santalum album": ["景观树"], // 檀香
 }
 module.exports={labels,uses}
