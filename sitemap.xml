@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cityflora.org/red-chamber</loc></url>
+  <url><loc>https://cityflora.org/buddhist-plants</loc></url>
   <url><loc>https://cityflora.org/</loc></url>
   <url><loc>https://cityflora.org/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/magnolia-denudata</loc></url>
@@ -356,7 +357,13 @@
   <url><loc>https://cityflora.org/crinum-asiaticum</loc></url>
   <url><loc>https://cityflora.org/curcuma-longa</loc></url>
   <url><loc>https://cityflora.org/musella-lasiocarpa</loc></url>
+  <url><loc>https://cityflora.org/washingtonia-filifera</loc></url>
+  <url><loc>https://cityflora.org/farfugium-japonicum</loc></url>
+  <url><loc>https://cityflora.org/ormosia-hosiei</loc></url>
+  <url><loc>https://cityflora.org/phoebe-zhennan</loc></url>
+  <url><loc>https://cityflora.org/dalbergia-odorifera</loc></url>
   <url><loc>https://cityflora.org/en/red-chamber</loc></url>
+  <url><loc>https://cityflora.org/en/buddhist-plants</loc></url>
   <url><loc>https://cityflora.org/en/</loc></url>
   <url><loc>https://cityflora.org/en/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/en/magnolia-denudata</loc></url>
@@ -712,4 +719,9 @@
   <url><loc>https://cityflora.org/en/crinum-asiaticum</loc></url>
   <url><loc>https://cityflora.org/en/curcuma-longa</loc></url>
   <url><loc>https://cityflora.org/en/musella-lasiocarpa</loc></url>
+  <url><loc>https://cityflora.org/en/washingtonia-filifera</loc></url>
+  <url><loc>https://cityflora.org/en/farfugium-japonicum</loc></url>
+  <url><loc>https://cityflora.org/en/ormosia-hosiei</loc></url>
+  <url><loc>https://cityflora.org/en/phoebe-zhennan</loc></url>
+  <url><loc>https://cityflora.org/en/dalbergia-odorifera</loc></url>
 </urlset>

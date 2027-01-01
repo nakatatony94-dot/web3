@@ -26,7 +26,8 @@ module.exports=function writeMeta({plants,profiles,root,read,save}){
   for(const prefix of ['','en/']){
     const en=!!prefix,lang=en?'en':'zh-CN'
     const novel=require('./build-red-chamber.cjs')(profiles,save,root,prefix)
-    urls.push(novel.url)
+    const buddhist=require('./build-buddhist-plants.cjs')(profiles,save,root,prefix)
+    urls.push(novel.url,buddhist.url)
     for(const p of [null,...profiles]){
       const id=p?.id||'index',slug=p?.id||''
       const file=prefix+id+'.html',url=root+prefix+slug
@@ -58,10 +59,11 @@ module.exports=function writeMeta({plants,profiles,root,read,save}){
       html=html.replace(schema,()=>block+'\n<script type="application/ld+json">'+JSON.stringify(json).replaceAll('<','\\u003c')+'</script>')
       if(!p){
         html=html.replace(/<a class="novel-entry"[\s\S]*?<\/a>/g,'')
-          .replace('<div class="row">',()=>novel.banner+'<div class="row">')
+          .replaceAll('<hr class="topic-divider">','')
+          .replace('<div class="row">',()=>novel.banner+'<hr class="topic-divider">'+buddhist.banner+'<div class="row">')
       }else{
         html=html.replace(/<div class="(?:novel-links|landscape-profile)">[\s\S]*?<\/div>/g,'')
-          .replace('<div class="related">',()=>landscapeBlock(codes[p.latin],en)+novel.links(p.id)+'<div class="related">')
+          .replace('<div class="related">',()=>landscapeBlock(codes[p.latin],en)+novel.links(p.id)+buddhist.links(p.id)+'<div class="related">')
         const zhIntro=read(id+'.html').match(/<h2>[^<]*介绍<\/h2><p>(.*?)<\/p>/)?.[1]
         if(!zhIntro)throw Error('Missing introduction: '+id)
         html=html.replace(/<script defer src="(?:\.\.\/|en\/)?media\.js" data-card="[^"]*"><\/script>/g,'')

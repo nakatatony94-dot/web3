@@ -6015,5 +6015,90 @@ module.exports = {
       "After flowering"
     ],
     "area": "Native to mountain slopes of central and western Yunnan. Grown in gardens there and in other mild regions."
+  },
+  "Washingtonia filifera": {
+    "name": "California fan palm",
+    "alias": "Desert fan palm",
+    "family": "Arecaceae",
+    "leaf": "Fan-shaped",
+    "intro": "Hold a fan against the light to see the curling white threads that give this palm its Chinese name. Dead leaves often hang in a skirt around the stout trunk.",
+    "features": [
+      "The solitary trunk widens at the base. Grey-green fans split along their folds. Curved teeth line the long leaf stalks.",
+      "Long branching sprays of creamy flowers project beyond the crown. The small oval fruits ripen to purple-black."
+    ],
+    "viewing": [
+      "Apr–Jun",
+      "Year-round",
+      "Oct–Nov"
+    ],
+    "area": "Native to springs and streams in the deserts of the southwestern United States and northwestern Mexico. Planted in gardens and along streets in warmer parts of China."
+  },
+  "Farfugium japonicum": {
+    "name": "Leopard plant",
+    "alias": "Japanese silverleaf, Japanese farfugium",
+    "family": "Asteraceae",
+    "leaf": "Kidney-shaped",
+    "intro": "A perennial ground cover for dappled shade. In autumn, tall branching stalks lift bright yellow flower heads well above the low mound of glossy leaves.",
+    "features": [
+      "Long stalks rise in a basal clump. Several strong veins fan out from the notch at the base of each kidney-shaped blade.",
+      "A ring of yellow ray florets surrounds a disc of tiny tubular florets. Each slender dry fruit carries a tuft of hairs."
+    ],
+    "viewing": [
+      "Oct–Dec",
+      "Apr–Nov",
+      "Dec–Feb"
+    ],
+    "area": "Found in eastern and southern China and Japan, often along moist woodland edges and streams. Widely planted under trees and beside rocks."
+  },
+  "Ormosia hosiei": {
+    "name": "Hosie’s red bean tree",
+    "alias": "Chinese red bean tree, Hosie's ormosia",
+    "family": "Fabaceae",
+    "leaf": "Pinnate",
+    "intro": "The name hongdou here refers to a tree whose flattened pods open in autumn to reveal one or two scarlet seeds. Often strung as keepsakes, these seeds carry associations of longing. The adzuki bean grown for bean paste is a separate herbaceous species.",
+    "features": [
+      "A terminal leaflet and usually two or three pairs of side leaflets form each leaf. The oval blades taper to a point.",
+      "Loose sprays of white or pale lilac pea flowers hang from the branches. Flat woody pods contain red seeds without the large black patch seen on rosary peas."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Apr–Oct",
+      "Oct–Nov"
+    ],
+    "area": "Grows in hillside and valley forests in several Chinese provinces including Jiangsu, Zhejiang, Anhui, Jiangxi, Fujian, Hubei and Sichuan. Old trees survive in gardens south of the Yangtze."
+  },
+  "Phoebe zhennan": {
+    "name": "Zhennan",
+    "alias": "Chinese nanmu, Nanmu tree",
+    "family": "Lauraceae",
+    "leaf": "Elliptic",
+    "intro": "A tall evergreen with a straight trunk and a dense crown. Look closely at a shoot tip to see a cluster of leaves with a fine covering of hairs underneath.",
+    "features": [
+      "Alternate elliptical to lance-shaped leaves often end in a long tapered tip. Several pairs of veins branch from the midrib, with longer hairs along the veins below.",
+      "Loose sprays of tiny yellow-green flowers appear in spring. The oval fruits ripen to blue-black with persistent floral segments pressed against their bases."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Year-round",
+      "Sep–Oct"
+    ],
+    "area": "Native to evergreen broadleaf forests in China, including Sichuan, northwestern Guizhou and western Hubei. Often found in warm, moist valleys."
+  },
+  "Dalbergia odorifera": {
+    "name": "Fragrant rosewood",
+    "alias": "Hainan rosewood, Chinese rosewood, Huanghuali",
+    "family": "Fabaceae",
+    "leaf": "Pinnate",
+    "intro": "The fragrant heartwood of this tree is known as Hainan huanghuali. To recognise a living tree, look for thin flat pods with a small raised area over the seed.",
+    "features": [
+      "The leaflets alternate along a shared stalk. Each has a smooth margin and an oval outline. The terminal leaflet is often slightly larger.",
+      "Tiny creamy pea flowers grow in branching clusters at the leaf axils. Hold an oblong pod to the light to see a fine network of veins around the seed."
+    ],
+    "viewing": [
+      "Mar–May",
+      "Apr–Nov",
+      "Jul–Oct"
+    ],
+    "area": "Native to lowland tropical forests on Hainan Island in China. Cultivated in Guangdong and Guangxi, including parks and school grounds."
   }
 }

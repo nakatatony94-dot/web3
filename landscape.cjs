@@ -388,5 +388,10 @@ const uses={
   "Saraca asoca": ["景观树"], // 无忧树
   "Aquilaria sinensis": ["景观树"], // 沉香
   "Santalum album": ["景观树"], // 檀香
+  "Washingtonia filifera": ["行道树","景观树"], // 丝葵
+  "Farfugium japonicum": ["地被植物","观赏花卉"], // 大吴风草
+  "Ormosia hosiei": ["景观树"], // 红豆
+  "Phoebe zhennan": ["景观树"], // 楠木
+  "Dalbergia odorifera": ["景观树"], // 降香黄檀
 }
 module.exports={labels,uses}

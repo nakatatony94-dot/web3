@@ -1,5 +1,9 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['丝葵 蒲葵','丝葵裂片边缘卷着白丝，蒲葵裂片末端常下垂','Look for curly white threads on California fan palm and drooping tips on Chinese fan palm.'],
+  ['大吴风草 玉簪','比较肾形与心形的基生叶，留意叶脉走向','Compare kidney-shaped and heart-shaped leaves and the course of their veins.'],
+  ['红豆 降香黄檀','红豆树的荚果扁圆，降香黄檀的荚果狭长而薄','Compare the round woody pods of the red bean tree with the thin oblong pods of rosewood.'],
+  ['楠木 香樟','比较楠木的多对侧脉与香樟的三条主脉','Compare the many side veins of nanmu with the three main veins of camphor.'],
   ['优钵罗花 睡莲','比较蓝紫色的星形花与小型白花','Compare the blue star-shaped flowers with the small white blooms.'],
   ['贝叶棕 糖棕','贝叶棕在树冠顶端开花，糖棕在叶间开花','Talipot blooms above the crown, palmyra among the leaves.'],
   ['槟榔 假槟榔','比较树干基部粗细和成熟果实的大小','Compare the trunk bases and the size of ripe fruits.'],

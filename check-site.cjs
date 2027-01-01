@@ -31,7 +31,7 @@ function verify(){
   const matches=require('./search.js')(records)
   const urls=new Set([...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]))
   const root='https://cityflora.org/'
-  assert.equal(urls.size,2*(plants.length+2))
+  assert.equal(urls.size,2*(plants.length+3))
   assert(read('robots.txt').includes(root+'sitemap.xml'))
   assert(read('.assetsignore').includes('.git/'))
   const cache=vm.runInNewContext(read('daily-local.js'),{window:{}})
@@ -50,6 +50,15 @@ function verify(){
   for(const prefix of ['','en/']){
     const home=read(prefix+'index.html')
     const special=read(prefix+'red-chamber.html')
+    const buddhist=read(prefix+'buddhist-plants.html')
+    assert(urls.has(root+prefix+'buddhist-plants')&&home.split('href="buddhist-plants.html"').length===2)
+    const readings=require('./buddhist-plants.cjs')
+    assert.equal(buddhist.split('<article id=').length-1,readings.length)
+    for(const [,name,,,cn,eng] of readings){
+      const slug=plantSlug(plants.find(p=>p[0]===name)[1])
+      assert(buddhist.includes('<article id="'+slug+'"')&&buddhist.includes(prefix?eng:cn)&&buddhist.includes('href="'+slug+'.html"'),name)
+      assert.equal(read(prefix+slug+'.html').split('href="buddhist-plants.html#'+slug+'"').length,2,name)
+    }
     assert(urls.has(root+prefix+'red-chamber')&&home.includes('href="red-chamber.html"'))
     const stories=[...special.matchAll(/<article id="([^"]+)"/g)]
     assert.equal(new Set(stories.map(m=>m[1])).size,require('./red-chamber.cjs').length)

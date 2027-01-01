@@ -355,4 +355,9 @@ const viewingCalendar = {
   "Saraca asoca": {"花":"2-5","叶":"1-12"}, // 无忧树
   "Aquilaria sinensis": {"叶":"1-12","果":"7"}, // 沉香
   "Santalum album": {"叶":"1-12"}, // 檀香
+  "Washingtonia filifera": {"叶":"1-12"}, // 丝葵
+  "Farfugium japonicum": {"叶":"4-11","花":"10-12"}, // 大吴风草
+  "Ormosia hosiei": {"花":"4-5","果":"10-11"}, // 红豆
+  "Phoebe zhennan": {"叶":"1-12"}, // 楠木
+  "Dalbergia odorifera": {"叶":"4-11","果":"7-10"}, // 降香黄檀
 }

@@ -29,7 +29,7 @@ module.exports=function build(profiles,save,root,prefix){
 ${chapterTitles[n]?'<small lang="zh-Hant">'+chapterTitles[n]+'</small>':''}<blockquote lang="zh-CN">${quote}</blockquote><p>${t(zh,eng)}</p>
 <div class="matches"><small>${tag}</small> ${links}</div></div></article>`
   }).join('\n')
-  const banner=`<a class="novel-entry" href="${file}"><img loading="lazy" decoding="async" src="${up+cover}" alt=""><span><small>${t('文学草木 · 壹','LITERARY FLORA · 01')}</small><strong>${title}</strong><span>${t('四面芍药花飞了一身。','Peony petals fell all over her.')}</span></span><b>${t('进入专题','Explore')} →</b></a>`
+  const banner=`<a class="novel-entry" href="${file}"><img loading="lazy" decoding="async" src="${up+cover}" alt=""><span><small>${t('文学草木 · 壹','LITERARY FLORA · 01')}</small><strong>${title}</strong><span>${t('四面芍药花飞了一身。','Peony petals fell all over her.')}</span></span><img class="topic-art" loading="lazy" decoding="async" src="${up}red-chamber-scroll.jpg" alt=""><b>${t('进入专题','Explore')} →</b></a>`
   const count=t(readings.length+' 则草木故事',readings.length+' botanical stories')
   const options=Object.keys(chapters).map(n=>'<option value="'+n+'">'+chapter(n)+' · '+scenes[n][+en]+'</option>').join('')
   const schema={'@context':'https://schema.org','@type':'CollectionPage',name:title,url,description:desc,inLanguage:lang,image:root+cover}
