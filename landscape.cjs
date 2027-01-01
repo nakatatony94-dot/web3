@@ -393,5 +393,8 @@ const uses={
   "Ormosia hosiei": ["景观树"], // 红豆
   "Phoebe zhennan": ["景观树"], // 楠木
   "Dalbergia odorifera": ["景观树"], // 降香黄檀
+  "Heptacodium miconioides": ["景观树","观赏花卉"], // 七子花
+  "Davidia involucrata": ["景观树"], // 珙桐
+  "Bretschneidera sinensis": ["景观树"], // 伯乐树
 }
 module.exports={labels,uses}

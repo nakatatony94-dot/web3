@@ -360,4 +360,7 @@ const viewingCalendar = {
   "Ormosia hosiei": {"花":"4-5","果":"10-11"}, // 红豆
   "Phoebe zhennan": {"叶":"1-12"}, // 楠木
   "Dalbergia odorifera": {"叶":"4-11","果":"7-10"}, // 降香黄檀
+  "Heptacodium miconioides": {"花":"6-9","果":"9-11"}, // 七子花
+  "Davidia involucrata": {"花":"4-5","叶":"4-10"}, // 珙桐
+  "Bretschneidera sinensis": {"花":"4-5","果":"9-10"}, // 伯乐树
 }

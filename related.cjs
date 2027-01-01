@@ -1,5 +1,8 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['七子花 锦带花','同为忍冬科，比较七子花的白花红萼与锦带花的漏斗状花冠','Compare the white flowers and red sepals of seven-son flower with the funnel-shaped blooms of weigela.'],
+  ['珙桐 四照花','珙桐通常有两枚下垂的白苞片，四照花有四枚向外展开的白苞片','Dove tree usually has two hanging bracts. Kousa dogwood has four spreading bracts.'],
+  ['伯乐树 七叶树','伯乐树的小叶沿叶轴排列，七叶树的小叶从同一点散开','Bretschneidera leaflets line a central axis. Horse chestnut leaflets radiate from one point.'],
   ['丝葵 蒲葵','丝葵裂片边缘卷着白丝，蒲葵裂片末端常下垂','Look for curly white threads on California fan palm and drooping tips on Chinese fan palm.'],
   ['大吴风草 玉簪','比较肾形与心形的基生叶，留意叶脉走向','Compare kidney-shaped and heart-shaped leaves and the course of their veins.'],
   ['红豆 降香黄檀','红豆树的荚果扁圆，降香黄檀的荚果狭长而薄','Compare the round woody pods of the red bean tree with the thin oblong pods of rosewood.'],

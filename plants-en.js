@@ -6100,5 +6100,56 @@ module.exports = {
       "Jul–Oct"
     ],
     "area": "Native to lowland tropical forests on Hainan Island in China. Cultivated in Guangdong and Guangxi, including parks and school grounds."
+  },
+  "Heptacodium miconioides": {
+    "name": "Seven-son flower",
+    "alias": "Seven son flower, Seven-son tree",
+    "family": "Caprifoliaceae",
+    "leaf": "Ovate",
+    "intro": "A deciduous shrub or small tree worth visiting twice. First come clusters of fragrant white flowers. After the corollas fall, the sepals elongate and turn rose red above each fruit, giving the impression of a second bloom.",
+    "features": [
+      "Opposite leaves taper to long points. Three conspicuous veins curve upwards from near the base. Pale bark peels in thin strips on older stems.",
+      "The branched sprays end in clusters of about seven tubular white flowers with five lobes. Slender ribbed fruits carry spreading red sepals at their tips."
+    ],
+    "viewing": [
+      "Jun–Sep",
+      "Apr–Oct",
+      "Sep–Nov"
+    ],
+    "area": "Endemic to China. Wild populations grow in scrub, woodland and rocky sites in Zhejiang, Anhui and Hubei. Flowering time varies with local climate."
+  },
+  "Davidia involucrata": {
+    "name": "Dove tree",
+    "alias": "Handkerchief tree, Ghost tree",
+    "family": "Nyssaceae",
+    "leaf": "Broadly ovate",
+    "intro": "A deciduous tree native only to China. The fluttering white bracts suggest the wings of doves. Look between them for a dark ball made up of many tiny flowers.",
+    "features": [
+      "Broad alternate leaves have heart-shaped bases and coarsely toothed margins. Paired side veins stand out on the underside.",
+      "Two unequal white bracts usually hang below each flower head on a long stalk. Kousa dogwood has four spreading bracts instead. Oval drupes with pale speckles appear in autumn."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Apr–Oct",
+      "Sep–Oct"
+    ],
+    "area": "Grows in moist mountain forests of mixed evergreen and deciduous trees in Sichuan, Hubei, Hunan and Guizhou, among other provinces. Flowering is later at higher elevations."
+  },
+  "Bretschneidera sinensis": {
+    "name": "Bretschneidera",
+    "alias": "Chinese bretschneidera, Zhong E Mu",
+    "family": "Akaniaceae",
+    "leaf": "Pinnate",
+    "intro": "In spring this deciduous tree bears tall racemes of pink flowers at the ends of its branches. Seen from the side, the calyx beneath each flower resembles a little bell, the source of the Chinese name Zhong’e Mu.",
+    "features": [
+      "Each compound leaf usually has seven to fifteen leaflets, including a single terminal one. The narrow oval leaflets have smooth margins and fine hairs on the paler undersides.",
+      "Darker red streaks mark the broad pink petals. Curved stamens project from the flowers. The woody capsules turn reddish brown in autumn and have three ridges."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Apr–Oct",
+      "Sep–Oct"
+    ],
+    "area": "Found in warm, humid mountain forests in Zhejiang, Fujian, Jiangxi, Hunan, Hubei, Guangdong, Guangxi and Yunnan, among other parts of China."
   }
 }
