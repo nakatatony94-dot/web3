@@ -99,8 +99,8 @@ for(const p of profiles){
   const refs=[...read(id+'.html').split('<h2>参考资料</h2>').pop().matchAll(/href="(https:[^"]+)"/g)].map(([,url])=>'<a href="'+url+'">'+(links[new URL(url).hostname]||new URL(url).hostname)+'</a>').join(' · ')
   const gallery=photoTools.markup(id,name,photoTools.list(id),true)
   const lichen=p.type==='Lichen'
-  const conifer=['Pinaceae','Cupressaceae'].includes(p.family)
-  const times=lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(['torreya-grandis','nageia-nagi'].includes(id)?['Pollen cones','Foliage','Seeds'][i]:id==='cycas-revoluta'?['Reproductive structures','Foliage','Seeds'][i]:['cunninghamia-lanceolata','juniperus-chinensis-kaizuka','pinus-parviflora'].includes(id)&&i===0?'Pollen cones':i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
+  const conifer=['Pinaceae','Cupressaceae','Sciadopityaceae'].includes(p.family)
+  const times=id==='adiantum-japonicum'?'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['新叶','赏叶植物','孢子囊群'][i]+'"><dt>'+['New fronds','Foliage','Spore clusters'][i]+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>':lichen?'<p>'+p.viewing[0]+'</p>':'<dl class="viewing-times">'+p.viewing.map((v,i)=>'<div data-tag="'+['赏花植物','赏叶植物','赏果植物'][i]+'"><dt>'+(['torreya-grandis','nageia-nagi'].includes(id)?['Pollen cones','Foliage','Seeds'][i]:id==='cycas-revoluta'?['Reproductive structures','Foliage','Seeds'][i]:['cunninghamia-lanceolata','juniperus-chinensis-kaizuka','pinus-parviflora','pinus-densiflora','chamaecyparis-obtusa','sciadopitys-verticillata','abies-firma'].includes(id)&&i===0?'Pollen cones':i===2&&id==='ginkgo-biloba'?'Seeds':conifer&&i===2?'Cones':labels[i])+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>'
   const body=`<i lang="la">${latin}</i>${tags(p)}<p>${p.family} · ${latin.split(' ')[0]} · ${p.type}<br>Other name · ${p.alias}</p>
 <h2>${lichen?'Lichen biology':'Botanical description'}</h2><p>${p.intro}</p>
 <h2>How to identify it</h2><ul>${p.features.map(f=>'<li>'+f+'</li>').join('')}</ul>${comparison}

@@ -6151,5 +6151,328 @@ module.exports = {
       "Sep–Oct"
     ],
     "area": "Found in warm, humid mountain forests in Zhejiang, Fujian, Jiangxi, Hunan, Hubei, Guangdong, Guangxi and Yunnan, among other parts of China."
+  },
+  "Pinus densiflora": {
+    "name": "Japanese red pine",
+    "alias": "Korean red pine",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "Thin flakes of bark peel from the upper trunk to reveal the orange-red colour behind the name. The crown spreads with age as branches reach out at an angle.",
+    "features": [
+      "Soft, slightly twisted needles grow in pairs. Reddish brown buds contrast with the pale buds and stiff needles of Japanese black pine.",
+      "Pale yellow pollen cones cluster at the base of new shoots. Ovoid seed cones turn tawny and open at maturity."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Year-round",
+      "Sep–Oct"
+    ],
+    "area": "Native to parts of northeastern China and Shandong, the Korean Peninsula and Japan. Often grows on sunny slopes."
+  },
+  "Chamaecyparis obtusa": {
+    "name": "Hinoki cypress",
+    "alias": "Japanese false cypress",
+    "family": "Cupressaceae",
+    "leaf": "Scale-like",
+    "intro": "Layered fans of foliage form a dense evergreen crown. Turn over a spray to find the most useful field mark.",
+    "features": [
+      "Blunt scale leaves hug flattened shoots. The upper surface is deep green and the underside bears pale Y-shaped stomatal markings.",
+      "Small pollen cones form at shoot tips. Shield-shaped scales fit together to make rounded woody seed cones."
+    ],
+    "viewing": [
+      "Mar–Apr",
+      "Year-round",
+      "Sep–Nov"
+    ],
+    "area": "Native to mountain forests in Japan. Planted in China and elsewhere, with dwarf forms common in gardens."
+  },
+  "Sciadopitys verticillata": {
+    "name": "Japanese umbrella pine",
+    "alias": "Koyamaki",
+    "family": "Sciadopityaceae",
+    "leaf": "Linear",
+    "intro": "Look down a shoot to see rings of green spokes like the ribs of an umbrella. This evergreen belongs to a different family from the deciduous golden larch.",
+    "features": [
+      "The glossy needle-like shoots are thick and grooved lengthwise. Tiny brown scale leaves hug the stem near each whorl.",
+      "The crown is usually conical. Pollen cones cluster at shoot tips and upright oval seed cones mature from green to brown."
+    ],
+    "viewing": [
+      "Mar–Apr",
+      "Year-round",
+      "Sep–Nov"
+    ],
+    "area": "Native to mountain forests on Honshu, Shikoku and Kyushu in Japan. Cultivated in botanical collections and mild, humid gardens in China."
+  },
+  "Acer palmatum Dissectum Group": {
+    "name": "Laceleaf Japanese maple",
+    "alias": "Cutleaf Japanese maple, Acer palmatum var. dissectum",
+    "family": "Sapindaceae",
+    "leaf": "Deeply divided",
+    "intro": "This group of Japanese maple cultivars has finely dissected leaves. Arching branches often form a low umbrella. Summer foliage may be green or burgundy and autumn colour varies by cultivar.",
+    "features": [
+      "Opposite leaves are divided nearly to the stalk. Each narrow lobe is cut again into fine feathery segments.",
+      "Small reddish flowers give way to pairs of winged fruits. The fine leaf divisions are more reliable than colour for recognising the group."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Apr–Jun, Oct–Nov",
+      "Sep–Oct"
+    ],
+    "area": "Garden selections of an East Asian maple, grown in Japan, China and other temperate regions."
+  },
+  "Acer japonicum": {
+    "name": "Full moon maple",
+    "alias": "Downy Japanese maple",
+    "family": "Sapindaceae",
+    "leaf": "Palmately lobed",
+    "intro": "A small deciduous tree or shrub with almost circular leaves like folding fans. Yellow, orange and red can share the same autumn crown.",
+    "features": [
+      "Opposite leaves have seven to eleven broad toothed lobes. The cuts between them are generally shallower than in Acer palmatum.",
+      "Clusters of purplish red flowers hang below the new leaves in spring. Pairs of winged fruits spread out to either side."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Apr–May, Oct–Nov",
+      "Sep–Oct"
+    ],
+    "area": "Native to mountain forests of Japan and neighbouring parts of northeastern Asia. Cultivated in some Chinese gardens and arboreta."
+  },
+  "Prunus × subhirtella 'Pendula'": {
+    "name": "Japanese weeping cherry",
+    "alias": "Weeping spring cherry, Prunus itosakura",
+    "family": "Rosaceae",
+    "leaf": "Ovate",
+    "intro": "Several cherries have weeping forms. This entry illustrates the single-flowered cultivar ‘Pendula’. Long shoots trail from spreading limbs to form a curtain of pale pink flowers in early spring.",
+    "features": [
+      "Slender drooping twigs retain their outline in winter. Alternate oval leaves have pointed tips and toothed edges.",
+      "Clusters of pale pink to nearly white flowers usually open before the leaves. Small dark stone fruits may follow."
+    ],
+    "viewing": [
+      "Mar–Apr",
+      "Oct–Nov",
+      "May–Jun"
+    ],
+    "area": "A weeping cherry grown in Japanese gardens and planted in parks in China and other temperate regions."
+  },
+  "Wisteria floribunda": {
+    "name": "Japanese wisteria",
+    "alias": "Many-flowered wisteria",
+    "family": "Fabaceae",
+    "leaf": "Pinnate",
+    "intro": "On this deciduous woody climber the flowers nearest the branch may be fully open while the tip of the same hanging cluster is still in bud.",
+    "features": [
+      "Leaves usually carry thirteen to nineteen leaflets. Young stems twine around supports and become woody with age.",
+      "Long hanging racemes open gradually from base to tip. Pea flowers are typically violet-blue, sometimes white. Flat pods have a velvety covering."
+    ],
+    "viewing": [
+      "Apr–May",
+      "May–Oct",
+      "Sep–Nov"
+    ],
+    "area": "Native to Japan and cultivated on pergolas and arbours in China and elsewhere."
+  },
+  "Iris ensata": {
+    "name": "Japanese iris",
+    "alias": "Japanese water iris, Japanese flag",
+    "family": "Iridaceae",
+    "leaf": "Sword-shaped",
+    "intro": "The name Japanese iris covers Iris ensata and its garden selections. In early summer the broad outer floral segments spread like silk above fans of sword-shaped leaves.",
+    "features": [
+      "A raised central rib runs along each blade. This helps distinguish it from the smoother leaves of Iris laevigata even after flowering.",
+      "A yellow signal usually marks the base of each outer segment. There is no beard of hairs. An oblong capsule follows the flower."
+    ],
+    "viewing": [
+      "May–Jun",
+      "Apr–Sep",
+      "Aug–Sep"
+    ],
+    "area": "Native to damp meadows and watersides in China, Japan, Korea and the Russian Far East. Garden forms are often grown beside ponds."
+  },
+  "Hakonechloa macra": {
+    "name": "Japanese forest grass",
+    "alias": "Hakone grass",
+    "family": "Poaceae",
+    "leaf": "Linear",
+    "intro": "Soft stems sweep to one side so that even a light breeze sends ripples across this perennial grass. Wild plants are green. Golden and striped cultivars are popular in gardens.",
+    "features": [
+      "Narrow pointed leaves alternate along slender arching stems in low clumps. Autumn colour often ranges from straw to bronze.",
+      "Loose branching panicles rise just above the foliage in late summer and autumn, carrying delicate spikelets."
+    ],
+    "viewing": [
+      "Aug–Oct",
+      "Apr–Nov",
+      "Oct–Nov"
+    ],
+    "area": "Native to mountain woods and rocky slopes on Honshu in Japan. Prefers moist, well-drained sites in partial shade."
+  },
+  "Sarcandra glabra": {
+    "name": "Japanese sarcandra",
+    "alias": "Senryo, Glabrous sarcandra",
+    "family": "Chloranthaceae",
+    "leaf": "Elliptic",
+    "intro": "Senryo is the Japanese garden name for this evergreen shrub. Its red fruits stand above the leaves in winter. Coralberry usually carries its fruit below the foliage.",
+    "features": [
+      "The stems have conspicuously swollen nodes. Glossy opposite leaves have sharp teeth along the edges.",
+      "The tiny terminal flowers lack a showy perianth. Small drupes ripen in dense, usually red spikes."
+    ],
+    "viewing": [
+      "May–Jul",
+      "Year-round",
+      "Nov–Feb"
+    ],
+    "area": "Grows in shaded valleys in China, including Zhejiang, Jiangxi, Guangdong and Guangxi, and in Japan, Korea and Southeast Asia."
+  },
+  "Ardisia crenata": {
+    "name": "Coralberry",
+    "alias": "Christmas berry, Manryo",
+    "family": "Primulaceae",
+    "leaf": "Elliptic",
+    "intro": "Known as manryo in Japanese gardens, this evergreen shrub hides its fruit beneath the leaves. Slender stalks carry clusters of red beads that often persist into the new year.",
+    "features": [
+      "The alternate leaves have rounded scallops along their edges. Look for dark dots in the notches between them.",
+      "Small white or pink stars surround yellow anthers. Fruit clusters hang below the leaves, unlike the upright spikes of Japanese sarcandra."
+    ],
+    "viewing": [
+      "Jun–Jul",
+      "Year-round",
+      "Nov–Mar"
+    ],
+    "area": "Native to Asia, including southern China and Japan. Found in moist woodland and valley thickets."
+  },
+  "Saxifraga stolonifera": {
+    "name": "Strawberry saxifrage",
+    "alias": "Strawberry begonia, Creeping saxifrage",
+    "family": "Saxifragaceae",
+    "leaf": "Kidney-shaped",
+    "intro": "A rosette of rounded leaves often peeks from a damp rock crevice. Follow a red runner to find a tiny plantlet at its tip, ready to root on contact with soil.",
+    "features": [
+      "Hairy round to kidney-shaped leaves have scalloped edges, often with silver veins above and a purplish underside.",
+      "Slender stalks bear flowers with five unequal petals. Three small spotted petals sit above two much longer white ribbons."
+    ],
+    "viewing": [
+      "May–Jun",
+      "Mar–Nov",
+      "Jul–Aug"
+    ],
+    "area": "Found in China, Japan and Korea on shaded stream banks, damp rocky walls and woodland floors."
+  },
+  "Magnolia obovata": {
+    "name": "Japanese bigleaf magnolia",
+    "alias": "Japanese whitebark magnolia, Magnolia hypoleuca",
+    "family": "Magnoliaceae",
+    "leaf": "Obovate",
+    "intro": "This deciduous magnolia flowers after its leaves have unfolded. Look up for a canopy of green umbrellas, each framing a creamy flower at the tip of a shoot.",
+    "features": [
+      "Alternate leaves look whorled because the nodes are close together. Each blade is broadest towards the tip, with smooth edges and a grey-green underside.",
+      "The fragrant flower has a dense ring of reddish stamens. In autumn the elongated red fruit clusters split to reveal orange-red seeds."
+    ],
+    "viewing": [
+      "May–Jun",
+      "May–Oct",
+      "Sep–Oct"
+    ],
+    "area": "Native to Japan and the southern Kuril Islands, mainly in mountain broadleaf forests. Grown in some Chinese botanical gardens."
+  },
+  "Abies firma": {
+    "name": "Momi fir",
+    "alias": "Japanese fir",
+    "family": "Pinaceae",
+    "leaf": "Linear",
+    "intro": "A straight trunk and nearly horizontal branches give this evergreen fir a tiered outline. On a young tree, look closely at the tips of the needles.",
+    "features": [
+      "Firm flat needles have two pale bands beneath. The tips often fork on young or shaded shoots but can look different high in the crown.",
+      "Cylindrical cones stand upright on upper branches. They ripen from green to brown and shed their scales, leaving the central axes standing."
+    ],
+    "viewing": [
+      "Apr–May",
+      "Year-round",
+      "Sep–Oct"
+    ],
+    "area": "Native to hill and mountain forests of Japan, including Honshu, Shikoku and Kyushu."
+  },
+  "Ardisia crispa": {
+    "name": "Japanese ardisia",
+    "alias": "Christmas berry, Hyakuryo",
+    "family": "Primulaceae",
+    "leaf": "Lanceolate",
+    "intro": "A small evergreen shrub with red fruit peeping from beneath narrow leaves in winter. Compare its leaf margins with those of its close relative Ardisia crenata.",
+    "features": [
+      "Alternate blades taper gradually to fine points. The margins are smooth or shallowly scalloped and often roll under slightly. Coralberry usually has deeper scallops.",
+      "Small white to pink star-shaped flowers grow in clusters. The rounded fruits change from green to red and can persist well into winter."
+    ],
+    "viewing": [
+      "May–Jul",
+      "Year-round",
+      "Oct–Feb"
+    ],
+    "area": "Found in southern China and Japan, among other parts of Asia, in shaded woodland, damp valleys and thickets."
+  },
+  "Imperata cylindrica 'Red Baron'": {
+    "name": "Japanese blood grass",
+    "alias": "Red Baron, Rubra, Red cogon grass",
+    "family": "Poaceae",
+    "leaf": "Linear",
+    "intro": "This red-leaved selection of cogon grass colours from the tips downwards. Backlighting reveals the contrast between the green bases and crimson upper blades.",
+    "features": [
+      "The upright narrow leaves taper to sharp points. A pale midrib often runs off centre. Underground rhizomes spread out from the clump.",
+      "Flowers are uncommon in cultivation. When present, the slender panicles are silvery. The foliage dies back in winter."
+    ],
+    "viewing": [
+      "Occasional in late summer",
+      "Jun–Nov",
+      "Rare in cultivation"
+    ],
+    "area": "A cultivar of widespread cogon grass, grown in sunny borders and ornamental grass plantings in temperate gardens."
+  },
+  "Reineckea carnea": {
+    "name": "Chinese lucky grass",
+    "alias": "Reineckea, Lucky grass",
+    "family": "Asparagaceae",
+    "leaf": "Linear",
+    "intro": "This evergreen perennial hides its pinkish spikes below the arching leaves. In autumn, look sideways into the edge of a clump to find the flowers.",
+    "features": [
+      "A creeping stem produces tufts of shallowly channelled leaves at intervals. Roots grow beneath each tuft.",
+      "Short stalks carry dense spikes with six spreading lobes on each flower. Round berries ripen to bright red."
+    ],
+    "viewing": [
+      "Aug–Oct",
+      "Year-round",
+      "Oct–Nov"
+    ],
+    "area": "Native to China and Japan. It grows in damp shade in woods and beside streams, including in Jiangsu, Zhejiang, Guangdong and Guangxi."
+  },
+  "Adiantum japonicum": {
+    "name": "Japanese maidenhair fern",
+    "alias": "Japanese maidenhair, Kujaku-shida",
+    "family": "Pteridaceae",
+    "leaf": "Pedate",
+    "intro": "A slender dark stalk forks near the top to support a delicate green fan. Watch a spring frond unfurl to see how its branches divide.",
+    "features": [
+      "Glossy dark axes curve outwards, carrying radiating pinnae lined with small asymmetrical leaflets.",
+      "Turn a fertile frond over to see the folded leaflet margins covering groups of spore cases. This fern reproduces by spores and produces neither flowers nor fruits."
+    ],
+    "viewing": [
+      "Apr–May",
+      "May–Oct",
+      "Jun–Sep"
+    ],
+    "area": "Native to Japan, the Kuril Islands and southern Sakhalin. It favours cool, moist woodland shade."
+  },
+  "Aspidistra elatior": {
+    "name": "Cast iron plant",
+    "alias": "Common aspidistra, Bar room plant",
+    "family": "Asparagaceae",
+    "leaf": "Lanceolate",
+    "intro": "Each long stalk carries one broad blade. Follow the stalks down to the creeping rhizome to find the flowers at soil level, often hidden beneath fallen leaves.",
+    "features": [
+      "Glossy dark green blades narrow towards both ends. Fine veins run lengthwise and the blade is clearly distinct from the stalk.",
+      "A very short stalk bears a fleshy bell-like flower with a broad disc-shaped stigma. Berries are rarely seen indoors."
+    ],
+    "viewing": [
+      "Mar–May",
+      "Year-round",
+      "Rare in cultivation"
+    ],
+    "area": "Native to islands of southern Japan. Grown indoors across China and in shaded courtyards and woodland gardens where winters are mild."
   }
 }

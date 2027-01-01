@@ -396,5 +396,24 @@ const uses={
   "Heptacodium miconioides": ["景观树","观赏花卉"], // 七子花
   "Davidia involucrata": ["景观树"], // 珙桐
   "Bretschneidera sinensis": ["景观树"], // 伯乐树
+  "Pinus densiflora": ["景观树"], // 赤松
+  "Chamaecyparis obtusa": ["景观树","绿篱植物"], // 日本扁柏
+  "Sciadopitys verticillata": ["景观树"], // 日本金松
+  "Acer palmatum Dissectum Group": ["景观树"], // 羽毛枫
+  "Acer japonicum": ["景观树"], // 日本槭
+  "Prunus × subhirtella 'Pendula'": ["景观树"], // 垂枝樱
+  "Wisteria floribunda": ["垂直绿化","观赏花卉"], // 日本紫藤
+  "Iris ensata": ["水生及湿生植物","观赏花卉"], // 花菖蒲
+  "Hakonechloa macra": ["地被植物"], // 风知草
+  "Sarcandra glabra": ["景观树"], // 千两
+  "Ardisia crenata": ["景观树"], // 朱砂根
+  "Saxifraga stolonifera": ["地被植物","观赏花卉"], // 虎耳草
+  "Magnolia obovata": ["景观树"], // 日本厚朴
+  "Abies firma": ["景观树"], // 日本冷杉
+  "Ardisia crispa": ["景观树"], // 百两金
+  "Imperata cylindrica 'Red Baron'": ["地被植物"], // 日本血草
+  "Reineckea carnea": ["地被植物","观赏花卉"], // 吉祥草
+  "Adiantum japonicum": ["地被植物"], // 日本铁线蕨
+  "Aspidistra elatior": ["地被植物"], // 一叶兰
 }
 module.exports={labels,uses}

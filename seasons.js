@@ -363,4 +363,23 @@ const viewingCalendar = {
   "Heptacodium miconioides": {"花":"6-9","果":"9-11"}, // 七子花
   "Davidia involucrata": {"花":"4-5","叶":"4-10"}, // 珙桐
   "Bretschneidera sinensis": {"花":"4-5","果":"9-10"}, // 伯乐树
+  "Pinus densiflora": {"叶":"1-12"}, // 赤松
+  "Chamaecyparis obtusa": {"叶":"1-12"}, // 日本扁柏
+  "Sciadopitys verticillata": {"叶":"1-12"}, // 日本金松
+  "Acer palmatum Dissectum Group": {"叶":"4-6,10-11"}, // 羽毛枫
+  "Acer japonicum": {"叶":"4-5,10-11"}, // 日本槭
+  "Prunus × subhirtella 'Pendula'": {"花":"3-4","叶":"10-11"}, // 垂枝樱
+  "Wisteria floribunda": {"花":"4-5"}, // 日本紫藤
+  "Iris ensata": {"花":"5-6"}, // 花菖蒲
+  "Hakonechloa macra": {"叶":"4-11"}, // 风知草
+  "Sarcandra glabra": {"果":"11-2","叶":"1-12"}, // 千两
+  "Ardisia crenata": {"果":"11-3","叶":"1-12"}, // 朱砂根
+  "Saxifraga stolonifera": {"花":"5-6","叶":"3-11"}, // 虎耳草
+  "Magnolia obovata": {"叶":"5-10","花":"5-6","果":"9-10"}, // 日本厚朴
+  "Abies firma": {"叶":"1-12","果":"9-10"}, // 日本冷杉
+  "Ardisia crispa": {"叶":"1-12","果":"10-2"}, // 百两金
+  "Imperata cylindrica 'Red Baron'": {"叶":"6-11"}, // 日本血草
+  "Reineckea carnea": {"花":"8-10","叶":"1-12","果":"10-11"}, // 吉祥草
+  "Adiantum japonicum": {"叶":"5-10"}, // 日本铁线蕨
+  "Aspidistra elatior": {"叶":"1-12"}, // 一叶兰
 }
