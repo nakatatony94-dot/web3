@@ -4,6 +4,7 @@ module.exports={
     ['河岸与溪谷','Riverbanks and streams','枫杨 乌桕 榔榆 朴树 石菖蒲 水蓼 红蓼'],
     ['湖荡与湿地','Lakes and wetlands','芦苇 荻 香蒲 千屈菜'],
     ['丘陵阔叶林','Broadleaf woodland','香樟 榉树 三角枫 枫香 无患子 黄连木 大叶女贞 冬青 杨梅 红豆 杜英'],
+    ['竹林与林下','Bamboo groves and understorey','箬竹 黄金竹'],
     ['山地林与岩坡','Mountain woods and rocky slopes','金钱松 马尾松 鹅掌楸 七子花 伯乐树 四照花 黄瑞木'],
     ['林缘与灌丛','Woodland margins and scrub','杜鹃 栀子 南天竹 枸骨 火棘 牡荆 野蔷薇 海州常山 紫珠 芒 构树'],
     ['林下与攀援植物','Understorey and climbers','络石 薜荔 金银花 大吴风草 千两 百两金 朱砂根 虎耳草 吉祥草 石蒜 十大功劳']

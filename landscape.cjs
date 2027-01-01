@@ -415,5 +415,10 @@ const uses={
   "Reineckea carnea": ["地被植物","观赏花卉"], // 吉祥草
   "Adiantum japonicum": ["地被植物"], // 日本铁线蕨
   "Aspidistra elatior": ["地被植物"], // 一叶兰
+  "Pseudosasa japonica": ["绿篱植物","景观树"], // 矢竹
+  "Indocalamus tessellatus": ["地被植物","绿篱植物"], // 箬竹
+  "Sasa veitchii": ["地被植物"], // 隈笹
+  "Pleioblastus fortunei": ["地被植物","绿篱植物"], // 菲白竹
+  "Phyllostachys aurea": ["景观树","绿篱植物"], // 黄金竹
 }
 module.exports={labels,uses}

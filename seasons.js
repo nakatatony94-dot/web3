@@ -382,4 +382,9 @@ const viewingCalendar = {
   "Reineckea carnea": {"花":"8-10","叶":"1-12","果":"10-11"}, // 吉祥草
   "Adiantum japonicum": {"叶":"5-10"}, // 日本铁线蕨
   "Aspidistra elatior": {"叶":"1-12"}, // 一叶兰
+  "Pseudosasa japonica": {"叶":"1-12"}, // 矢竹
+  "Indocalamus tessellatus": {"叶":"1-12"}, // 箬竹
+  "Sasa veitchii": {"叶":"11-3"}, // 隈笹
+  "Pleioblastus fortunei": {"叶":"4-11"}, // 菲白竹
+  "Phyllostachys aurea": {"叶":"1-12"}, // 黄金竹
 }

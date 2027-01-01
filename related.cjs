@@ -1,5 +1,9 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['矢竹 箬竹','比较秆的挺直程度和叶片相对于竹秆的大小','Compare stem posture and the size of the leaves relative to the canes.'],
+  ['隈笹 菲白竹','隈笹冬季叶缘泛白，菲白竹的浅色纵纹穿过叶面','Kuma bamboo develops pale winter edges. Whitestripe bamboo has stripes through the blade.'],
+  ['黄金竹 佛肚竹','黄金竹基部的节间常斜向挤压，佛肚竹的节间向外鼓起','Compare compressed joints on golden bamboo with the swollen internodes of Buddha belly bamboo.'],
+  ['黄金竹 紫竹','观察向阳处成熟竹秆的颜色','Compare the colours of mature culms in sunlight.'],
   ['日本厚朴 广玉兰','比较落叶与常绿习性、叶片大小及叶背颜色','Compare the deciduous and evergreen habits, blade size and leaf undersides.'],
   ['日本冷杉 冷杉','观察幼枝的叶尖分叉和叶背气孔带','Compare the needle tips on young shoots and pale bands underneath.'],
   ['百两金 朱砂根 千两','比较叶缘圆齿的深浅和红果在叶丛中的位置','Compare leaf margins and the position of red fruits relative to the leaves.'],

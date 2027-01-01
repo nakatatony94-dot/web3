@@ -6474,5 +6474,90 @@ module.exports = {
       "Rare in cultivation"
     ],
     "area": "Native to islands of southern Japan. Grown indoors across China and in shaded courtyards and woodland gardens where winters are mild."
+  },
+  "Pseudosasa japonica": {
+    "name": "Arrow bamboo",
+    "alias": "Japanese arrow bamboo, Metake",
+    "family": "Poaceae",
+    "leaf": "Lanceolate",
+    "intro": "The slender straight culms were once used for arrow shafts in Japan. Pale sheaths wrapped around the green canes make each joint easy to pick out.",
+    "features": [
+      "The lower culm has few branches. A single branch often emerges at each higher node. Dry ivory sheaths may remain attached.",
+      "Long glossy blades taper to fine points and spread outwards from the tips of the branches, forming a dense screen."
+    ],
+    "viewing": [
+      "Rare, no fixed flowering season",
+      "Year-round",
+      "Rare, no fixed fruiting season"
+    ],
+    "area": "Native to Japan and southern Korea. Introduced to parts of China, where it is planted in groups and screens."
+  },
+  "Indocalamus tessellatus": {
+    "name": "Large-leaved bamboo",
+    "alias": "Chinese broadleaf bamboo",
+    "family": "Poaceae",
+    "leaf": "Broadly lanceolate",
+    "intro": "Broad overlapping leaves weigh down the slender canes. Several bamboos supply leaves for wrapping rice dumplings. This entry covers Indocalamus tessellatus specifically.",
+    "features": [
+      "Large tapering blades have conspicuous parallel veins on either side of the midrib. Hold a blade against the light to see fine cross veins.",
+      "The canes bend outwards under the foliage. Compared with arrow bamboo, the leaves are much larger in proportion to the plant and form a low canopy."
+    ],
+    "viewing": [
+      "Rare, no fixed flowering season",
+      "Year-round",
+      "Rare, no fixed fruiting season"
+    ],
+    "area": "Native to China, including Zhejiang, Jiangxi and Hunan. It grows on moist slopes and woodland floors and is used in shaded gardens in Jiangnan."
+  },
+  "Sasa veitchii": {
+    "name": "Kuma bamboo",
+    "alias": "Veitch’s bamboo, Kuma-zasa",
+    "family": "Poaceae",
+    "leaf": "Broadly lanceolate",
+    "intro": "The best time to see kuma bamboo is winter. The edges of formerly green leaves dry to a pale papery border as temperatures fall. Its Japanese name refers to this outline.",
+    "features": [
+      "Low canes spread by underground rhizomes. Broad blades cluster near the branch tips and are usually solid green in summer.",
+      "A pale rim outlines the green centre in winter. Compare this with dwarf whitestripe bamboo, whose light stripes run through the blade."
+    ],
+    "viewing": [
+      "Rare, no fixed flowering season",
+      "Nov–Mar",
+      "Rare, no fixed fruiting season"
+    ],
+    "area": "Native to Japan. It grows in woodland and at forest margins and is planted beneath trees and along garden paths."
+  },
+  "Pleioblastus fortunei": {
+    "name": "Dwarf whitestripe bamboo",
+    "alias": "Dwarf white-striped bamboo, Pleioblastus fortunei Variegatus",
+    "family": "Poaceae",
+    "leaf": "Lanceolate",
+    "intro": "Fine cream and pale yellow stripes follow the veins of this low bamboo. Each blade has a slightly different pattern, giving a mass of leaves a dappled appearance.",
+    "features": [
+      "Slender canes have short internodes and often carry one branch per node or none. Small pointed blades have fine hairs beneath.",
+      "Pale stripes extend lengthwise through the middle of the blade. They are visible on fresh foliage, unlike the winter edging of kuma bamboo."
+    ],
+    "viewing": [
+      "Rare, no fixed flowering season",
+      "Apr–Nov",
+      "Rare, no fixed fruiting season"
+    ],
+    "area": "Grown in Japanese gardens and cultivated in many parts of China. Often used as low edging in partial shade beside rocks or paths."
+  },
+  "Phyllostachys aurea": {
+    "name": "Golden bamboo",
+    "alias": "Fishpole bamboo, Hoteichiku",
+    "family": "Poaceae",
+    "leaf": "Lanceolate",
+    "intro": "Several yellow-stemmed bamboos share a garden name. This entry covers Phyllostachys aurea, commonly called golden bamboo. Start by inspecting the lowest joints.",
+    "features": [
+      "On some canes the basal internodes are compressed into a stack of closely spaced slanting joints. The internodes lengthen farther up the stem.",
+      "Green culms can age to gold in sunlight. Look for a groove above the branches. Not every cane develops the crowded basal joints."
+    ],
+    "viewing": [
+      "Rare, no fixed flowering season",
+      "Year-round",
+      "Rare, no fixed fruiting season"
+    ],
+    "area": "Its native range includes Zhejiang and Fujian in China and extends to Vietnam. Grown as a screen in many regions, it spreads by running rhizomes."
   }
 }
