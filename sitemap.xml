@@ -2,6 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cityflora.org/red-chamber</loc></url>
   <url><loc>https://cityflora.org/buddhist-plants</loc></url>
+  <url><loc>https://cityflora.org/yellow-foliage</loc></url>
+  <url><loc>https://cityflora.org/red-foliage</loc></url>
+  <url><loc>https://cityflora.org/jiangnan-native</loc></url>
+  <url><loc>https://cityflora.org/south-native</loc></url>
   <url><loc>https://cityflora.org/</loc></url>
   <url><loc>https://cityflora.org/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/magnolia-denudata</loc></url>
@@ -367,6 +371,10 @@
   <url><loc>https://cityflora.org/bretschneidera-sinensis</loc></url>
   <url><loc>https://cityflora.org/en/red-chamber</loc></url>
   <url><loc>https://cityflora.org/en/buddhist-plants</loc></url>
+  <url><loc>https://cityflora.org/en/yellow-foliage</loc></url>
+  <url><loc>https://cityflora.org/en/red-foliage</loc></url>
+  <url><loc>https://cityflora.org/en/jiangnan-native</loc></url>
+  <url><loc>https://cityflora.org/en/south-native</loc></url>
   <url><loc>https://cityflora.org/en/</loc></url>
   <url><loc>https://cityflora.org/en/ginkgo-biloba</loc></url>
   <url><loc>https://cityflora.org/en/magnolia-denudata</loc></url>

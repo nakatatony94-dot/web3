@@ -346,6 +346,24 @@ body:has(dialog[open]){overflow:hidden}
 .novel-entry:hover,.novel-entry:focus-visible{border-color:#966448}
 .topic-divider{border:0;border-top:1px solid #d9c9a9;margin:clamp(12px,1.5vw,20px) 2%}
 #daily[hidden]~.novel-entry,#daily[hidden]~.topic-divider{display:none}
+#daily[hidden]~:is(#foliage,#native){display:none}
+:is(#foliage,#native){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,24px);scroll-margin-top:100px}
+:is(#foliage,#native) a{position:relative;isolation:isolate;display:flex;align-items:center;min-height:166px;padding:18px 4%;border:1px solid #e1d0aa;border-radius:16px;overflow:hidden;background:#faf1d9;color:#71450a;text-decoration:none}
+:is(#foliage,#native) a.red{background:#f9ebe1;color:#8e3226;border-color:#e3c7b9}
+:is(#foliage,#native) img{position:absolute;z-index:-1;right:0;top:0;width:57%;height:100%;object-fit:cover;mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent,#000 33%)}
+:is(#foliage,#native) span{width:58%}
+:is(#foliage,#native) small{display:block;float:none;background:none;color:inherit;font:12px Arial,sans-serif;letter-spacing:.12em;padding:0}
+:is(#foliage,#native) strong{display:block;font:700 clamp(20px,2.4vw,30px)/1.32 Georgia,SimSun,serif;margin:9px 0}
+:is(#foliage,#native) b{font-size:14px}
+:is(#foliage,#native) a:hover,:is(#foliage,#native) a:focus-visible{border-color:currentColor}
+@media(max-width:800px){
+ :is(#foliage,#native) a{align-items:flex-start;padding:14px 10px 0;min-height:0;flex-direction:column;border-radius:12px}
+ :is(#foliage,#native) span{width:100%}
+ :is(#foliage,#native) img{position:static;order:2;width:calc(100% + 20px);margin:-4px -10px 0;height:clamp(88px,25vw,155px);mask-image:linear-gradient(to bottom,transparent,#000 26%)}
+ :is(#foliage,#native) small{font-size:10px;letter-spacing:.05em}
+ :is(#foliage,#native) strong{font-size:clamp(16px,4.7vw,23px);margin:6px 0}
+ :is(#foliage,#native) b{font-size:12px}
+}
 .novel-links a{display:block;font:17px/1.8 Georgia,SimSun,serif;color:#883d30;margin:8px 0}
 @media(min-width:761px){
  .novel-entry>span{padding:12px 0}
@@ -360,4 +378,14 @@ body:has(dialog[open]){overflow:hidden}
  .novel-entry strong{font-size:22px}
  .novel-entry span span{font-size:14px}
  .novel-entry b{margin:0 0 14px;font-size:14px}
+}
+
+#native .jiangnan{background:#edf3e8;color:#305c48;border-color:#cadac4}
+#native .south{background:#fcf0dc;color:#8d4026;border-color:#e7d0b0}
+#native strong{font-size:clamp(17px,2.1vw,26px);text-wrap:balance}
+#native a:lang(en) strong{font-size:clamp(17px,1.8vw,24px)}
+@media(max-width:800px){
+ #native strong{font-size:clamp(14px,4vw,22px)}
+ #native a:lang(en) strong{font-size:clamp(15px,3.8vw,20px)}
+ #native img{margin-top:auto}
 }
