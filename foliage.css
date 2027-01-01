@@ -24,5 +24,5 @@ h1{font-size:clamp(28px,4.5vw,58px)}
 
 .jiangnan{--red:#305c48}.jiangnan .front{background:#edf3e8}
 .south .front{background:#fcf0dc}
-:is(.jiangnan,.south) h1{letter-spacing:0;text-wrap:balance;font-size:clamp(24px,4vw,48px)}
-@media(max-width:660px){:is(.jiangnan,.south) h1{font-size:clamp(19px,5vw,28px)}}
+:is(.jiangnan,.south,.japanese) h1{letter-spacing:0;text-wrap:balance;font-size:clamp(24px,4vw,48px)}
+@media(max-width:660px){:is(.jiangnan,.south,.japanese) h1{font-size:clamp(19px,5vw,28px)}}

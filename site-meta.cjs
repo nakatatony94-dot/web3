@@ -29,7 +29,8 @@ module.exports=function writeMeta({plants,profiles,root,read,save}){
     const buddhist=require('./build-buddhist-plants.cjs')(profiles,save,root,prefix)
     const foliage=require('./build-foliage.cjs')(profiles,save,root,prefix)
     const native=require('./build-foliage.cjs')(profiles,save,root,prefix,'native')
-    urls.push(novel.url,buddhist.url,...foliage.urls,...native.urls)
+    const garden=require('./build-foliage.cjs')(profiles,save,root,prefix,'garden')
+    urls.push(novel.url,buddhist.url,...foliage.urls,...native.urls,...garden.urls)
     for(const p of [null,...profiles]){
       const id=p?.id||'index',slug=p?.id||''
       const file=prefix+id+'.html',url=root+prefix+slug
@@ -62,11 +63,11 @@ module.exports=function writeMeta({plants,profiles,root,read,save}){
       if(!p){
         html=html.replace(/<a class="novel-entry"[\s\S]*?<\/a>/g,'')
           .replaceAll('<hr class="topic-divider">','')
-          .replace(/<div id="(?:foliage|native)">[\s\S]*?<\/div>/g,'')
-          .replace('<div class="row">',()=>[novel.banner,buddhist.banner,foliage.banner,native.banner].join('<hr class="topic-divider">')+'<div class="row">')
+          .replace(/<div id="(?:foliage|native|garden)">[\s\S]*?<\/div>/g,'')
+          .replace('<div class="row">',()=>[novel.banner,buddhist.banner,foliage.banner,native.banner,garden.banner].join('<hr class="topic-divider">')+'<div class="row">')
       }else{
         html=html.replace(/<div class="(?:novel-links|landscape-profile)">[\s\S]*?<\/div>/g,'')
-          .replace('<div class="related">',()=>landscapeBlock(codes[p.latin],en)+novel.links(p.id)+buddhist.links(p.id)+foliage.links(p.id)+native.links(p.id)+'<div class="related">')
+          .replace('<div class="related">',()=>landscapeBlock(codes[p.latin],en)+novel.links(p.id)+buddhist.links(p.id)+foliage.links(p.id)+native.links(p.id)+garden.links(p.id)+'<div class="related">')
         const zhIntro=read(id+'.html').match(/<h2>[^<]*介绍<\/h2><p>(.*?)<\/p>/)?.[1]
         if(!zhIntro)throw Error('Missing introduction: '+id)
         html=html.replace(/<script defer src="(?:\.\.\/|en\/)?media\.js" data-card="[^"]*"><\/script>/g,'')

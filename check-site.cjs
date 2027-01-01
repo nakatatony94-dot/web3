@@ -31,7 +31,7 @@ function verify(){
   const matches=require('./search.js')(records)
   const urls=new Set([...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]))
   const root='https://cityflora.org/'
-  assert.equal(urls.size,2*(plants.length+7))
+  assert.equal(urls.size,2*(plants.length+9))
   assert(read('robots.txt').includes(root+'sitemap.xml'))
   assert(read('.assetsignore').includes('.git/'))
   const cache=vm.runInNewContext(read('daily-local.js'),{window:{}})
@@ -51,7 +51,8 @@ function verify(){
     const home=read(prefix+'index.html')
     assert.equal(home.split('id="foliage"').length,2)
     assert.equal(home.split('id="native"').length,2)
-    for(const section of ['foliage','native'])for(const [key,groups] of Object.entries(require('./'+section+'.cjs'))){
+    assert.equal(home.split('id="garden"').length,2)
+    for(const section of ['foliage','native','garden'])for(const [key,groups] of Object.entries(require('./'+section+'.cjs'))){
       const id=key+'-'+section,page=read(prefix+id+'.html')
       assert(urls.has(root+prefix+id)&&home.includes('href="'+id+'.html"')&&fs.existsSync(id+'.jpg'))
       const names=groups.flatMap(group=>group[2].split(' ').map(pair=>pair.split(':')[0]))
