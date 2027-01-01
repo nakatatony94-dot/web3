@@ -24,5 +24,23 @@ h1{font-size:clamp(28px,4.5vw,58px)}
 
 .jiangnan{--red:#305c48}.jiangnan .front{background:#edf3e8}
 .south .front{background:#fcf0dc}
+.garden-guide{margin:32px 0;line-height:1.85;overflow-wrap:anywhere}
+.garden-guide>a{float:right;padding:5px 0 5px 12px;font-size:14px;color:var(--red)}
+.garden-guide p{clear:both;margin:18px 0}
+.garden-guide>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4%}
+.garden-guide section{border-top:1px solid var(--line);padding:18px 0}
+.garden-guide h3{color:var(--red);font:700 20px/1.5 Georgia,SimSun,serif;margin:0 0 10px}
+.garden-guide i{font-weight:400}
+.garden-guide ul{padding-left:1.25em;margin:0}
+.garden-guide li{margin:6px 0}
+.garden-guide li::marker,.garden-guide strong{color:var(--red)}
+#plant-list{border-top:1px solid var(--line);padding-top:24px;scroll-margin-top:70px}
+@media(max-width:800px){
+ .garden-guide>div{grid-template-columns:1fr}
+ .garden-guide>a{display:block;float:none;padding:0 0 6px}
+ .garden-guide h2{font-size:23px}
+}
 :is(.jiangnan,.south,.japanese) h1{letter-spacing:0;text-wrap:balance;font-size:clamp(24px,4vw,48px)}
 @media(max-width:660px){:is(.jiangnan,.south,.japanese) h1{font-size:clamp(19px,5vw,28px)}}
+
+.japanese .garden-guide section:last-child{grid-column:1/-1}
