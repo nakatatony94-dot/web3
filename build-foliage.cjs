@@ -31,7 +31,8 @@ module.exports=function(profiles,save,root,prefix,section='foliage'){
         when=a===b?month(a):en?month(a)+'–'+month(b):a+(a>b?'月至次年':'–')+month(b)
         detail=t(zh,eng)
       }
-      const label=t(name,p.name)
+      const label=garden && key==='japanese' && p.id==='hydrangea-macrophylla'
+        ? t('紫阳花（绣球）','Ajisai (Bigleaf hydrangea)') : t(name,p.name)
       back.set(p.id,(back.get(p.id)||'')+'<a href="'+file(key)+'#'+p.id+'">'+title+' · '+when+' →</a>')
       const terms=[p.name,name,p.aliases,p.alias,p.latin,p.family,zh,eng].join(' ').replaceAll('&','&amp;').replaceAll('"','&quot;')
       return `<a class="leaf" href="${p.id}.html" id="${p.id}" data-filter="${period.join(' ')}" data-terms="${terms}">

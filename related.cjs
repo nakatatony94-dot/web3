@@ -1,5 +1,6 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['丝绵木 卫矛','观察枝条上有没有木栓质翅','Look for corky wings along the twigs.'],
   ['鱼鳞云杉 红皮云杉','比较扁平针叶与四棱针叶，以及种鳞的边缘','Compare flat and four-sided needles and the edges of cone scales.'],
   ['臭冷杉 鱼鳞云杉','观察球果直立还是下垂','Look for upright or hanging cones.'],
   ['红松 樟子松','数一束里有五针还是两针','Count five or two needles per bundle.'],

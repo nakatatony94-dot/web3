@@ -104,7 +104,7 @@ module.exports = {
   },
   "Hydrangea macrophylla": {
     "name": "Bigleaf hydrangea",
-    "alias": "French hydrangea",
+    "alias": "French hydrangea, Ajisai",
     "family": "Hydrangeaceae",
     "leaf": "Ovate",
     "intro": "Some forms bear round flower heads while others have a flat center bordered by showy florets.",
@@ -6644,5 +6644,22 @@ module.exports = {
       "September–October, ripening cones"
     ],
     "area": "Found in the Changbai Mountains of Jilin and nearby uplands, northern Korea and the Russian Far East."
+  },
+  "Euonymus bungeanus": {
+    "name": "Winterberry spindle",
+    "alias": "Chinese spindle, Bunge’s spindle",
+    "family": "Celastraceae",
+    "leaf": "Ovate",
+    "intro": "Pink capsules hang from slender stalks on this small deciduous tree in autumn. The orange-red seeds stand out even more clearly after the leaves fall.",
+    "features": [
+      "Opposite oval to egg-shaped leaves have long pointed tips, fine teeth and slender stalks. The twigs usually lack the corky wings of winged spindle.",
+      "The small yellow-green flowers usually have four petals. Pink capsules split into four valves, revealing seeds wrapped in orange-red arils that dangle below the open fruit."
+    ],
+    "viewing": [
+      "May–June",
+      "October–November",
+      "October–December"
+    ],
+    "area": "Widespread in China, including the northeast, north and east. It grows at woodland edges and on slopes and is planted along park paths and beside ponds."
   }
 }

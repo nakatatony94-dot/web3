@@ -425,5 +425,6 @@ const uses={
   "Picea koraiensis": ["景观树"], // 红皮云杉
   "Abies nephrolepis": ["景观树"], // 臭冷杉
   "Larix olgensis": ["景观树"], // 长白落叶松
+  "Euonymus bungeanus": ["景观树"], // 丝绵木
 }
 module.exports={labels,uses}

@@ -392,4 +392,5 @@ const viewingCalendar = {
   "Picea koraiensis": {}, // 红皮云杉
   "Abies nephrolepis": {}, // 臭冷杉
   "Larix olgensis": {}, // 长白落叶松
+  "Euonymus bungeanus": {"叶":"10-11","果":"10-12"}, // 丝绵木
 }
