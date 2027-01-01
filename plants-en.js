@@ -6559,5 +6559,90 @@ module.exports = {
       "Rare, no fixed fruiting season"
     ],
     "area": "Its native range includes Zhejiang and Fujian in China and extends to Vietnam. Grown as a screen in many regions, it spreads by running rhizomes."
+  },
+  "Pinus koraiensis": {
+    "name": "Korean pine",
+    "alias": "Korean nut pine",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "Korean pine rises above a mixed canopy of broadleaved trees in northeast China. Its large cones ripen in the autumn of the year after pollination.",
+    "features": [
+      "Follow the straight needles to their bases. Five share each bundle, and each needle is about 6–12 cm long.",
+      "The scales of the 9–14 cm cones curl back at the tips. Large wingless seeds often stay tucked between them."
+    ],
+    "viewing": [
+      "May–June, pollen cones",
+      "Year-round",
+      "September–October of the following year"
+    ],
+    "area": "Native to the mountains of northeast China, including the Lesser Khingan and Changbai ranges, as well as the Russian Far East, Korea and Japan."
+  },
+  "Picea jezoensis": {
+    "name": "Yezo spruce",
+    "alias": "Ezo spruce",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "This evergreen spruce grows in cool, moist mountain forests. Thin flakes of grey-brown bark overlap like fish scales.",
+    "features": [
+      "Each flat needle bears two distinct whitish bands on one face. Korean spruce has four-sided needles.",
+      "Slender cones hang from the branches. Their thin scales have wavy or finely notched edges. Woody pegs remain after the needles fall."
+    ],
+    "viewing": [
+      "May–June, pollen cones",
+      "Year-round",
+      "September–October, ripening cones"
+    ],
+    "area": "Occurs in the mountains of northeast China, often with firs, and in the Russian Far East, Korea and Japan."
+  },
+  "Picea koraiensis": {
+    "name": "Korean spruce",
+    "alias": "Korean mountain spruce",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "Korean spruce forms a tapered evergreen crown. Look between the thin flakes of grey-brown bark for reddish fissures.",
+    "features": [
+      "The single needles have four ridges and a diamond-shaped cross section. They leave small wooden pegs on the twig.",
+      "Hanging cones usually measure 5–8 cm. The middle scales have smooth backs and rounded tips. Compare the rippled scale edges of Yezo spruce."
+    ],
+    "viewing": [
+      "May–June, pollen cones",
+      "Year-round",
+      "September–October, ripening cones"
+    ],
+    "area": "Found in the Greater and Lesser Khingan ranges, the mountains of Jilin and parts of Liaoning, as well as Korea and the Russian Far East."
+  },
+  "Abies nephrolepis": {
+    "name": "Khingan fir",
+    "alias": "Manchurian fir, Hinggan fir",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "Look high in the crown of this evergreen fir. Its cylindrical cones stand upright above the branches, while nearby spruce cones hang down.",
+    "features": [
+      "Flat needles on side shoots show two pale bands beneath. A fallen needle leaves a smooth, nearly circular scar.",
+      "Young cones are often purple. As the scales fall away at maturity, the central spike remains upright."
+    ],
+    "viewing": [
+      "May–June, pollen cones",
+      "Year-round",
+      "August–September, before cones break up"
+    ],
+    "area": "Grows with spruces in cool mountain forests of northeast and parts of northern China, the Russian Far East and Korea."
+  },
+  "Larix olgensis": {
+    "name": "Olga Bay larch",
+    "alias": "Changbai larch, Larix gmelinii var. olgensis",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "A deciduous conifer of the Changbai Mountains. Fresh green tufts unfold in spring and turn golden in autumn, exposing fine twigs as the needles fall.",
+    "features": [
+      "Needles grow singly along long shoots and in radiating tufts on short spurs. Young shoots are often reddish brown with hairs near the base.",
+      "Small egg-shaped cones sit upright on spurs. Their scales stay attached, making old cones conspicuous on bare winter twigs."
+    ],
+    "viewing": [
+      "April–May, pollen cones",
+      "September–October, golden needles",
+      "September–October, ripening cones"
+    ],
+    "area": "Found in the Changbai Mountains of Jilin and nearby uplands, northern Korea and the Russian Far East."
   }
 }

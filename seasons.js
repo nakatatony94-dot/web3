@@ -387,4 +387,9 @@ const viewingCalendar = {
   "Sasa veitchii": {"叶":"11-3"}, // 隈笹
   "Pleioblastus fortunei": {"叶":"4-11"}, // 菲白竹
   "Phyllostachys aurea": {"叶":"1-12"}, // 黄金竹
+  "Pinus koraiensis": {}, // 红松
+  "Picea jezoensis": {}, // 鱼鳞云杉
+  "Picea koraiensis": {}, // 红皮云杉
+  "Abies nephrolepis": {}, // 臭冷杉
+  "Larix olgensis": {}, // 长白落叶松
 }

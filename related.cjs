@@ -1,5 +1,9 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['鱼鳞云杉 红皮云杉','比较扁平针叶与四棱针叶，以及种鳞的边缘','Compare flat and four-sided needles and the edges of cone scales.'],
+  ['臭冷杉 鱼鳞云杉','观察球果直立还是下垂','Look for upright or hanging cones.'],
+  ['红松 樟子松','数一束里有五针还是两针','Count five or two needles per bundle.'],
+  ['长白落叶松 落叶松','对照一年生枝和成熟球果','Compare young shoots and mature cones.'],
   ['矢竹 箬竹','比较秆的挺直程度和叶片相对于竹秆的大小','Compare stem posture and the size of the leaves relative to the canes.'],
   ['隈笹 菲白竹','隈笹冬季叶缘泛白，菲白竹的浅色纵纹穿过叶面','Kuma bamboo develops pale winter edges. Whitestripe bamboo has stripes through the blade.'],
   ['黄金竹 佛肚竹','黄金竹基部的节间常斜向挤压，佛肚竹的节间向外鼓起','Compare compressed joints on golden bamboo with the swollen internodes of Buddha belly bamboo.'],

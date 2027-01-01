@@ -420,5 +420,10 @@ const uses={
   "Sasa veitchii": ["地被植物"], // 隈笹
   "Pleioblastus fortunei": ["地被植物","绿篱植物"], // 菲白竹
   "Phyllostachys aurea": ["景观树","绿篱植物"], // 黄金竹
+  "Pinus koraiensis": ["景观树"], // 红松
+  "Picea jezoensis": ["景观树"], // 鱼鳞云杉
+  "Picea koraiensis": ["景观树"], // 红皮云杉
+  "Abies nephrolepis": ["景观树"], // 臭冷杉
+  "Larix olgensis": ["景观树"], // 长白落叶松
 }
 module.exports={labels,uses}
