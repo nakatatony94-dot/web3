@@ -414,4 +414,20 @@ const viewingCalendar = {
   "Tilia amurensis": {}, // 紫椴
   "Tilia mandshurica": {}, // 糠椴
   "Ulmus japonica": {}, // 春榆
+  "Sorbus pohuashanensis": {}, // 花楸树
+  "Acer mandshuricum": {}, // 白牛槭
+  "Acer ginnala": {}, // 茶条槭
+  "Pyrus ussuriensis": {}, // 秋子梨
+  "Rhododendron dauricum": {}, // 兴安杜鹃
+  "Eleutherococcus senticosus": {}, // 刺五加
+  "Lonicera caerulea": {}, // 蓝果忍冬
+  "Corylus heterophylla": {}, // 榛子
+  "Philadelphus schrenkii": {}, // 东北山梅花
+  "Pinus pumila": {}, // 偃松
+  "Vitis amurensis": {}, // 山葡萄
+  "Actinidia arguta": {}, // 软枣猕猴桃
+  "Schisandra chinensis": {}, // 五味子
+  "Adonis amurensis": {}, // 冰凌花
+  "Lilium distichum": {}, // 东北百合
+  "Cypripedium macranthos": {}, // 大花杓兰
 }

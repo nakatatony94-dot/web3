@@ -447,5 +447,21 @@ const uses={
   "Tilia amurensis": ["景观树"], // 紫椴
   "Tilia mandshurica": ["景观树"], // 糠椴
   "Ulmus japonica": ["景观树"], // 春榆
+  "Sorbus pohuashanensis": ["景观树"], // 花楸树
+  "Acer mandshuricum": ["景观树"], // 白牛槭
+  "Acer ginnala": ["景观树"], // 茶条槭
+  "Pyrus ussuriensis": ["景观树","果树"], // 秋子梨
+  "Rhododendron dauricum": ["观赏花卉","景观树"], // 兴安杜鹃
+  "Eleutherococcus senticosus": ["景观树"], // 刺五加
+  "Lonicera caerulea": ["果树","景观树"], // 蓝果忍冬
+  "Corylus heterophylla": ["果树"], // 榛子
+  "Philadelphus schrenkii": ["观赏花卉","景观树"], // 东北山梅花
+  "Pinus pumila": ["景观树","地被植物"], // 偃松
+  "Vitis amurensis": ["垂直绿化","果树"], // 山葡萄
+  "Actinidia arguta": ["垂直绿化","果树"], // 软枣猕猴桃
+  "Schisandra chinensis": ["垂直绿化"], // 五味子
+  "Adonis amurensis": ["观赏花卉"], // 冰凌花
+  "Lilium distichum": ["观赏花卉"], // 东北百合
+  "Cypripedium macranthos": ["观赏花卉"], // 大花杓兰
 }
 module.exports={labels,uses}

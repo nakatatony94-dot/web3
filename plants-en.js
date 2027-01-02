@@ -7018,5 +7018,277 @@ module.exports = {
       "May–June"
     ],
     "area": "Found on slopes, in valleys and along rivers in northeastern and parts of northern China, as well as Korea and Japan."
+  },
+  "Sorbus pohuashanensis": {
+    "name": "Chinese mountain ash",
+    "alias": "Chinese rowan",
+    "family": "Rosaceae",
+    "leaf": "Pinnate",
+    "intro": "Broad, nearly flat sprays of white flowers open in early summer. They develop into dense clusters of small red pomes in autumn.",
+    "features": [
+      "Alternate leaves usually carry five to seven pairs of finely toothed leaflets and a single terminal leaflet. Grey-white felt covers the winter buds.",
+      "Sepals remain at the tip of each fruit. Siberian crabapple has simpler, looser fruit clusters and undivided leaves."
+    ],
+    "viewing": [
+      "June–July",
+      "September–October",
+      "September–October"
+    ],
+    "area": "Found along woodland margins, slopes and ravines in the cool mountains of northeastern and northern China."
+  },
+  "Acer mandshuricum": {
+    "name": "Manchurian maple",
+    "alias": "Manchurian maple tree",
+    "family": "Sapindaceae",
+    "leaf": "Trifoliate",
+    "intro": "Follow a long leaf stalk out from the twig. At its tip, three separate leaflets give this maple a very different outline from the familiar single maple blade.",
+    "features": [
+      "Leaves grow in opposite pairs. The middle leaflet narrows to a wedge at its base. The two side leaflets often have uneven bases. Look for blunt teeth and pale undersides.",
+      "Three to five yellow-green flowers often form a cluster. The paired purple-brown fruits spread at an acute or nearly right angle."
+    ],
+    "viewing": [
+      "June",
+      "September–October",
+      "September"
+    ],
+    "area": "Native to mountain forests in eastern parts of northeast China, the Korean Peninsula and the Russian Far East."
+  },
+  "Acer ginnala": {
+    "name": "Amur maple",
+    "alias": "Acer tataricum subsp. ginnala",
+    "family": "Sapindaceae",
+    "leaf": "Palmately lobed",
+    "intro": "This many-branched shrub or small tree stands out at woodland edges when the leaves turn orange or scarlet in autumn.",
+    "features": [
+      "A single blade usually has three lobes, sometimes five. The central lobe is much longer. The lobes join at the base and the margins are irregularly double-toothed.",
+      "Small flowers appear in late spring and early summer. The paired wings often flush reddish purple and form a narrow angle, sometimes running almost parallel."
+    ],
+    "viewing": [
+      "May–June",
+      "September–October",
+      "September"
+    ],
+    "area": "Occurs along streams, valleys and forest edges in northeastern and northern China, Korea and the Russian Far East."
+  },
+  "Pyrus ussuriensis": {
+    "name": "Ussurian pear",
+    "alias": "Harbin pear, Manchurian pear",
+    "family": "Rosaceae",
+    "leaf": "Ovate",
+    "intro": "This cold-hardy pear is familiar in northeast China. Look closely at a cluster of spring flowers to see purple anthers against white petals.",
+    "features": [
+      "Broad oval leaves have rounded or slightly heart-shaped bases. Hold a leaf against the light to see the fine bristles at the tips of the teeth.",
+      "Five to seven flowers often open together. The rounded pears ripen yellow, sometimes with a red blush. Sepals often remain at the blossom end."
+    ],
+    "viewing": [
+      "May",
+      "September–October",
+      "August–October"
+    ],
+    "area": "Native to slopes, valleys and mixed woods in northeastern China and parts of northern China. It is also cultivated across the north."
+  },
+  "Rhododendron dauricum": {
+    "name": "Dahurian rhododendron",
+    "alias": "Daurian rhododendron",
+    "family": "Ericaceae",
+    "leaf": "Elliptic",
+    "intro": "Pink to violet flowers open before the new leaves unfurl. A few old leaves may still cling to this semi-evergreen shrub after winter.",
+    "features": [
+      "Turn over a small, leathery leaf. Tiny scales touch or overlap like roof tiles on the underside.",
+      "One or two broad funnel-shaped flowers open at the tip of a shoot. Slender stamens project beyond the petals. An elongated capsule follows."
+    ],
+    "viewing": [
+      "May–June",
+      "June–September",
+      "July"
+    ],
+    "area": "Grows in northeastern China and northeastern Inner Mongolia, often in patches beneath trees, along woodland edges and among rocks."
+  },
+  "Eleutherococcus senticosus": {
+    "name": "Siberian ginseng",
+    "alias": "Eleuthero, Acanthopanax senticosus",
+    "family": "Araliaceae",
+    "leaf": "Palmately compound",
+    "intro": "This deciduous woodland shrub bears globes of black fruits in autumn. Each globe consists of many slender stalks radiating from one point.",
+    "features": [
+      "Thin prickles often point downwards on young stems. Five toothed leaflets usually fan out from one stalk, with the largest in the middle.",
+      "Small flowers form rounded umbels at the shoot tips. Each black fruit remains on its own stalk as it ripens."
+    ],
+    "viewing": [
+      "June–July",
+      "May–September",
+      "August–October"
+    ],
+    "area": "Occurs in woodland and along forest edges in Heilongjiang, Jilin, Liaoning, Hebei and Shanxi."
+  },
+  "Lonicera caerulea": {
+    "name": "Blue honeysuckle",
+    "alias": "Honeyberry, Haskap",
+    "family": "Caprifoliaceae",
+    "leaf": "Elliptic",
+    "intro": "Two flowers open side by side in a leaf axil. As the fruits develop, the tissue enclosing the pair grows around them to form what looks like one blue berry.",
+    "features": [
+      "Opposite leaves are oval to oblong with smooth edges. The style projects from each pale yellow tubular flower.",
+      "The oval to nearly round fruit turns blue-black under a thin waxy bloom. Compare it with the paired red fruits of Amur honeysuckle."
+    ],
+    "viewing": [
+      "May–June",
+      "May–September",
+      "August–September"
+    ],
+    "area": "Found at forest edges, in damp thickets and near streams in northeast China, Inner Mongolia and cooler mountains of northern and western China."
+  },
+  "Corylus heterophylla": {
+    "name": "Asian hazel",
+    "alias": "Siberian hazel, Asian hazelnut",
+    "family": "Betulaceae",
+    "leaf": "Obovate",
+    "intro": "Several hazel species produce hazelnuts. This profile covers the Asian hazel, a many-stemmed shrub of northern China with long dangling male catkins in spring.",
+    "features": [
+      "The broad blade has a heart-shaped base and often ends abruptly in a small point on a flat upper edge. The teeth are irregularly double-serrated.",
+      "A bell-shaped leafy husk about as long as the nut opens into triangular lobes, revealing the brown shell."
+    ],
+    "viewing": [
+      "April–May",
+      "May–September",
+      "September"
+    ],
+    "area": "Grows on sunny slopes, woodland margins and in thickets in northeastern, northern and parts of northwestern China."
+  },
+  "Philadelphus schrenkii": {
+    "name": "Schrenk’s mock orange",
+    "alias": "Schrenk mock-orange",
+    "family": "Hydrangeaceae",
+    "leaf": "Ovate",
+    "intro": "In early summer, white flowers open along short sprays on spreading branches. This deciduous shrub belongs to the hydrangea family.",
+    "features": [
+      "Oval leaves grow in opposite pairs. Several strong veins rise near the base. Flowering shoots tend to carry smaller leaves than nonflowering ones.",
+      "A spray often carries five to seven flowers. Four broad white petals surround numerous yellow anthers. Dry capsules follow."
+    ],
+    "viewing": [
+      "June–July",
+      "May–September",
+      "August–September"
+    ],
+    "area": "Occurs on wooded slopes, in valleys and at forest edges in northeastern China, Korea and the Russian Far East."
+  },
+  "Pinus pumila": {
+    "name": "Siberian dwarf pine",
+    "alias": "Dwarf stone pine, Japanese stone pine",
+    "family": "Pinaceae",
+    "leaf": "Needle-like",
+    "intro": "Long stems often run close to the ground before turning upwards at the tips. Interlacing branches form low evergreen thickets on exposed mountains.",
+    "features": [
+      "Needles grow in bundles of five and are usually 4–6 cm long. Pale lines on their inner faces lend a bluish cast to the foliage.",
+      "The egg-shaped cones measure about 3–4.5 cm. Korean pine also has five needles per bundle but bears much larger cones on an upright tree."
+    ],
+    "viewing": [
+      "June–July, pollen cones",
+      "Year-round",
+      "August–September of the following year, seed cones"
+    ],
+    "area": "In China it grows on cold mountain ridges, summits and near the tree line in the northeast and northeastern Inner Mongolia."
+  },
+  "Vitis amurensis": {
+    "name": "Amur grape",
+    "alias": "Amur river grape",
+    "family": "Vitaceae",
+    "leaf": "Palmately lobed",
+    "intro": "A hardy deciduous vine climbs trees at woodland edges using tendrils. Dark bunches of grapes hang beneath broad leaves that often turn red in autumn.",
+    "features": [
+      "Five main veins radiate from a broad heart-shaped base. The coarsely toothed blades may be entire in outline or divided into three to five lobes.",
+      "Tendrils opposite the leaves often fork into two or three branches. Round berries about 1–1.5 cm across ripen to purple-black in hanging clusters."
+    ],
+    "viewing": [
+      "May–June",
+      "September–October",
+      "July–September"
+    ],
+    "area": "Found in valleys, thickets and woodland margins of northeastern and northern China."
+  },
+  "Actinidia arguta": {
+    "name": "Hardy kiwi",
+    "alias": "Kiwiberry, hardy kiwifruit",
+    "family": "Actinidiaceae",
+    "leaf": "Ovate",
+    "intro": "This woody climber twines around neighbouring trees. A cross section of the small smooth fruit shows a ring of black seeds around a pale centre.",
+    "features": [
+      "Alternate oval leaves narrow abruptly to a tip. Look for sharp teeth along the edge and tufts of fine hair where veins meet beneath the blade.",
+      "White flowers with numerous dark anthers open in the leaf axils. The oval green berries lack the coarse hairs of familiar large kiwifruit."
+    ],
+    "viewing": [
+      "May–June",
+      "May–September",
+      "August–September"
+    ],
+    "area": "Grows in mountain forests, ravines and woodland margins across northeastern, northern and central China."
+  },
+  "Schisandra chinensis": {
+    "name": "Chinese magnolia vine",
+    "alias": "Schisandra, five-flavour berry",
+    "family": "Schisandraceae",
+    "leaf": "Ovate",
+    "intro": "Each string of red fruit develops from one female flower. As the receptacle lengthens, the individual fruitlets spread out along it.",
+    "features": [
+      "The woody stem twines around supports. Alternate leaves have finely toothed edges and often pinkish stalks. Cream or pink flowers hang on slender stalks in the leaf axils.",
+      "Glossy red fruitlets hang along a single unbranched axis. Amur grape has branching clusters and climbs by tendrils."
+    ],
+    "viewing": [
+      "May–June",
+      "May–September",
+      "July–September"
+    ],
+    "area": "Occurs in cool, partly shaded ravines, thickets and woodland edges in northeastern and northern China."
+  },
+  "Adonis amurensis": {
+    "name": "Amur adonis",
+    "alias": "Amur pheasant’s eye",
+    "family": "Ranunculaceae",
+    "leaf": "Dissected",
+    "intro": "Golden flowers open close to the ground as snow melts in northeastern woodlands. The stems lengthen and the foliage unfolds after flowering.",
+    "features": [
+      "Each stem ends in a single flower. Yellow petals surround a dense group of stamens. The outer sepals are nearly as long as the petals.",
+      "Repeated divisions give the leaves a feathery outline. Small dry fruits cluster into a head, each retaining a short style."
+    ],
+    "viewing": [
+      "March–April",
+      "April–May",
+      "May–June"
+    ],
+    "area": "Grows on moist slopes and beneath deciduous trees in northeast China. Flowering varies with the date of snowmelt."
+  },
+  "Lilium distichum": {
+    "name": "Korean lily",
+    "alias": "Two-ranked lily",
+    "family": "Liliaceae",
+    "leaf": "Lance-shaped",
+    "intro": "Look halfway up the flowering stem. Broad leaves fan out from a single level, with a few smaller leaves scattered above them.",
+    "features": [
+      "A distinct whorl of pointed leaves usually circles the stem. Tiger lily instead has scattered leaves and often bears dark bulbils in their axils.",
+      "Orange flowers often face outwards. The six spotted tepals curve back towards the tips. A dry capsule develops after flowering."
+    ],
+    "viewing": [
+      "Late June–July",
+      "May–August",
+      "August–September"
+    ],
+    "area": "Occurs in mountain woods and along forest margins in northeastern China, including Liaoning and Jilin, as well as Korea and the Russian Far East."
+  },
+  "Cypripedium macranthos": {
+    "name": "Large-flowered lady’s slipper",
+    "alias": "Large-flowered slipper orchid",
+    "family": "Orchidaceae",
+    "leaf": "Elliptic",
+    "intro": "This perennial orchid grows on the ground. Its deep rose lip forms an inflated pouch with an opening at the top, much like a slipper.",
+    "features": [
+      "Three or four oval leaves usually alternate along the upright stem. Strong veins run from base to tip, giving each blade a pleated surface.",
+      "A single flower usually crowns the stem, occasionally two. A broad dorsal sepal arches over the pouch between two narrower petals. The fruit is a capsule."
+    ],
+    "viewing": [
+      "June–July",
+      "May–August",
+      "August–September"
+    ],
+    "area": "Grows in humus-rich, well-drained woods, woodland margins and grassy slopes in parts of northeastern, northern and western China."
   }
 }

@@ -1,5 +1,18 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['山葡萄 软枣猕猴桃 五味子','看藤蔓用卷须还是茎攀援，再比较果实排列','Compare tendrils with twining stems and look at the fruit clusters.'],
+  ['冰凌花 兴安杜鹃','同为东北早春花木，观察草本与木本的区别','Compare a woodland herb and a shrub in spring.'],
+  ['东北百合 卷丹 百合','比较花朵朝向和叶片在茎上的排列','Compare flower orientation and leaf arrangement.'],
+  ['大花杓兰 兰花 蕙兰','比较唇瓣的形状和叶片宽度','Compare the shape of the lip and the width of the leaves.'],
+  ['兴安杜鹃 杜鹃','对照叶背的鳞片与毛被','Compare scales and hairs beneath the leaves.'],
+  ['刺五加 鹅掌柴','观察小叶数量和枝条上的细刺','Count leaflets and look for prickles on the shoots.'],
+  ['蓝果忍冬 金银木','比较蓝色复果与成对的红果','Compare the blue fruit with pairs of red fruits.'],
+  ['榛子 白桦','同科植物的雄花序相似，观察果实大小与果苞','Compare the fruits and bracts of these relatives with similar male catkins.'],
+  ['东北山梅花 梅树','比较四瓣与五瓣的花、对生与互生的叶','Compare petal counts and leaf arrangement.'],
+  ['偃松 红松','都是五针一束，比较株形和球果大小','Both have five needles per bundle. Compare habit and cone size.'],
+  ['花楸树 山荆子','比较小红果的排列和叶片是否分成小叶','Compare fruit clusters and look for separate leaflets.'],
+  ['白牛槭 茶条槭 三角枫','沿叶柄往上看，区分三枚小叶与单叶三裂','Follow the stalk to distinguish three leaflets from a single lobed blade.'],
+  ['秋子梨 杜梨 梨树','比较叶缘的细芒、果实大小和宿存萼片','Compare bristle tips, fruit size and persistent sepals.'],
   ['蒙古栎 辽东栎','比较叶缘齿数和壳斗外壁的凸起','Compare tooth counts and the raised scales on acorn cups.'],
   ['水曲柳 白蜡','比较小叶数量和翅果形状','Compare leaflet counts and the shape of the winged fruits.'],
   ['胡桃楸 核桃树','留意小叶边缘和核壳上的纵脊','Compare leaflet margins and ridges on the nutshell.'],
