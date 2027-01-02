@@ -436,5 +436,16 @@ const uses={
   "Tilia mongolica": ["景观树"], // 蒙椴
   "Fortunearia sinensis": ["景观树"], // 牛鼻栓
   "Betula davurica": ["景观树"], // 黑桦
+  "Pyrus betulifolia": ["景观树"], // 杜梨
+  "Malus baccata": ["景观树"], // 山荆子
+  "Xanthoceras sorbifolium": ["景观树"], // 文冠果
+  "Populus davidiana": ["景观树"], // 山杨
+  "Quercus mongolica": ["景观树"], // 蒙古栎
+  "Fraxinus mandshurica": ["景观树"], // 水曲柳
+  "Juglans mandshurica": ["景观树"], // 胡桃楸
+  "Phellodendron amurense": ["景观树"], // 黄檗
+  "Tilia amurensis": ["景观树"], // 紫椴
+  "Tilia mandshurica": ["景观树"], // 糠椴
+  "Ulmus japonica": ["景观树"], // 春榆
 }
 module.exports={labels,uses}

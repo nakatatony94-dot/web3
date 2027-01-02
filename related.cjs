@@ -1,5 +1,15 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['蒙古栎 辽东栎','比较叶缘齿数和壳斗外壁的凸起','Compare tooth counts and the raised scales on acorn cups.'],
+  ['水曲柳 白蜡','比较小叶数量和翅果形状','Compare leaflet counts and the shape of the winged fruits.'],
+  ['胡桃楸 核桃树','留意小叶边缘和核壳上的纵脊','Compare leaflet margins and ridges on the nutshell.'],
+  ['黄檗 水曲柳','对生的复叶相似，果实是圆果还是翅果？','Both have opposite compound leaves. Look for round or winged fruit.'],
+  ['紫椴 糠椴 蒙椴','翻看叶背，比较绒毛分布与叶缘裂片','Compare hairs on the underside and lobes along the margin.'],
+  ['春榆 榆树 榔榆','比较叶基两侧和翅果成熟的季节','Compare the leaf bases and the seasons when winged fruits mature.'],
+  ['杜梨 梨树','比较幼枝绒毛和成熟梨果的大小','Compare young twig hairs and mature fruit size.'],
+  ['山荆子 苹果树','比较果实大小、果梗长短和萼片是否宿存','Compare fruit size, stalk length and persistent sepals.'],
+  ['山杨 银白杨','比较短枝叶形、叶背绒毛和树干基部','Compare short-shoot leaves, hairs beneath the blades and bark at the base.'],
+  ['文冠果 栾树','比较厚壁蒴果与膨大的纸质蒴果','Compare thick-walled and inflated papery capsules.'],
   ['栓皮栎 麻栎','翻看叶背是否密生灰白绒毛，再看树皮厚度','Compare the pale hairs beneath the leaves and the thickness of the bark.'],
   ['槲树 槲栎 辽东栎 栓皮栎','对照叶柄长短、叶背绒毛和壳斗苞片','Compare leaf stalks, hairs beneath the leaves and acorn cup scales.'],
   ['青檀 朴树','比较带薄翅的坚果与球形核果','Compare winged nuts with round drupes.'],

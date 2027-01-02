@@ -6831,5 +6831,192 @@ module.exports = {
       "September"
     ],
     "area": "Found on slopes and woodland edges in northeastern and northern China, Mongolia, Russia and Korea."
+  },
+  "Pyrus betulifolia": {
+    "name": "Birchleaf pear",
+    "alias": "Birch-leaved pear",
+    "family": "Rosaceae",
+    "leaf": "Ovate",
+    "intro": "White flowers crowd the tips of short shoots across a spreading crown. By late summer they give way to round pears much smaller than cultivated Asian pears.",
+    "features": [
+      "Young twigs and leaves have a grey-white felt. Some branches bear thorns. The egg-shaped to diamond-shaped leaves have coarse, sharp teeth.",
+      "Clusters often hold ten or more white flowers on hairy stalks. Look for fine speckles on the yellow-brown skin of the ripe fruit."
+    ],
+    "viewing": [
+      "April",
+      "May–October",
+      "August–September"
+    ],
+    "area": "Found on plains and sunny slopes in northern, northwestern and eastern China. It is also grown as a rootstock for pears."
+  },
+  "Malus baccata": {
+    "name": "Siberian crabapple",
+    "alias": "Siberian crab apple",
+    "family": "Rosaceae",
+    "leaf": "Ovate",
+    "intro": "Spring clusters of white flowers give way to tiny red or yellow apples. Some fruit remains on slender stalks after the leaves fall.",
+    "features": [
+      "Oval leaves taper to a point and have fine, sharp teeth. Four to six white flowers often share the tip of a short shoot.",
+      "The round fruits are about a centimetre across. Their sepals usually fall early. The stalks look particularly long compared with those of orchard apples."
+    ],
+    "viewing": [
+      "April–June",
+      "May–October",
+      "September–October"
+    ],
+    "area": "Native to northeastern China, Inner Mongolia, Hebei, Shanxi and other regions. Widely grown in northern gardens and used as a hardy apple rootstock."
+  },
+  "Xanthoceras sorbifolium": {
+    "name": "Yellowhorn",
+    "alias": "Chinese flowering chestnut",
+    "family": "Sapindaceae",
+    "leaf": "Pinnate",
+    "intro": "Upright sprays of white flowers rise above the branches of this small tree or shrub. The markings at the petal bases turn from yellow to red as the flowers age.",
+    "features": [
+      "Each compound leaf usually bears four to eight pairs of sharply toothed leaflets. The terminal leaflet often has three deep lobes.",
+      "The thick wall of the rounded capsule usually splits into three valves, revealing round, dark brown to nearly black seeds."
+    ],
+    "viewing": [
+      "April–May",
+      "May–October",
+      "August–September"
+    ],
+    "area": "Grows on hillsides in northern China from Liaoning and Inner Mongolia west to Ningxia and Gansu and south to Henan. Also cultivated."
+  },
+  "Populus davidiana": {
+    "name": "Korean aspen",
+    "alias": "David’s aspen, Chinese aspen",
+    "family": "Salicaceae",
+    "leaf": "Nearly round",
+    "intro": "The long leaf stalks are flattened sideways, allowing the blades to flutter in a light breeze. Shoots arising from the roots can form a grove along the forest edge.",
+    "features": [
+      "Leaves on short shoots are nearly round with shallow, widely spaced teeth. Vigorous new shoots often carry larger, more triangular leaves.",
+      "Smooth grey-green or whitish bark becomes fissured near the base of older trunks. Drooping spring catkins on female trees develop capsules that release cottony seeds."
+    ],
+    "viewing": [
+      "March–April",
+      "September–October",
+      "April–May"
+    ],
+    "area": "Occurs on sunny slopes, forest margins and regenerating woodland in northeastern, northern and northwestern China and parts of the southwest."
+  },
+  "Quercus mongolica": {
+    "name": "Mongolian oak",
+    "alias": "Mongolian white oak",
+    "family": "Fagaceae",
+    "leaf": "Obovate",
+    "intro": "Mongolian oak forms stands on sunny slopes in northeast China. Fallen acorns and their cups are good clues in autumn.",
+    "features": [
+      "The short-stalked leaves are broadest above the middle and often have two small ears at the base. Look for seven to ten pairs of blunt teeth, usually more than on Liaodong oak.",
+      "Small raised scales covered in greyish hairs give the acorn cup a knobbly surface. The scales lie flatter on Liaodong oak."
+    ],
+    "viewing": [
+      "April–May",
+      "September–October",
+      "September"
+    ],
+    "area": "Found from Heilongjiang, Jilin and Liaoning to Inner Mongolia, Hebei and Shandong. It forms stands on sunny slopes or grows with birches."
+  },
+  "Fraxinus mandshurica": {
+    "name": "Manchurian ash",
+    "alias": "Fraxinus mandschurica",
+    "family": "Oleaceae",
+    "leaf": "Pinnate",
+    "intro": "Look up into the crown in autumn to see bunches of narrow winged fruits. This ash favours moist sites along forest streams.",
+    "features": [
+      "The compound leaves grow in opposite pairs. Each usually has seven to eleven pointed leaflets. The side leaflets have barely visible stalks.",
+      "Flowers open before the leaves. Each fruit is widest near the middle, with a slightly twisted wing extending towards its base."
+    ],
+    "viewing": [
+      "April",
+      "September–October",
+      "August–September"
+    ],
+    "area": "Native to northeast China and parts of the mountains of northern China. Look for it in damp valleys, on gentle slopes and in open woods."
+  },
+  "Juglans mandshurica": {
+    "name": "Manchurian walnut",
+    "alias": "Northeast Asian walnut",
+    "family": "Juglandaceae",
+    "leaf": "Pinnate",
+    "intro": "This tall deciduous walnut grows in mountain valleys. Look beneath the crown for hard, deeply grooved shells that taper at both ends.",
+    "features": [
+      "Large alternate compound leaves have finely toothed leaflets. Long male catkins hang down in spring while female flowers cluster at the tips of new shoots.",
+      "Green fruits often hang in small groups. Beneath the husk the shell has eight prominent ridges and deeper grooves than those of the common walnut."
+    ],
+    "viewing": [
+      "May",
+      "September–October",
+      "August–September"
+    ],
+    "area": "Found in Heilongjiang, Jilin, Liaoning, Hebei and Shanxi, especially in deep, well-drained soil along streams and lower slopes."
+  },
+  "Phellodendron amurense": {
+    "name": "Amur cork tree",
+    "alias": "Amur corktree",
+    "family": "Rutaceae",
+    "leaf": "Pinnate",
+    "intro": "Older trees develop thick, fissured grey-brown cork over bright yellow inner bark. The outer bark, leaves and fruit are enough to identify the tree without peeling it.",
+    "features": [
+      "Opposite compound leaves carry five to thirteen long-pointed leaflets. They turn bright yellow in autumn.",
+      "Small yellow-green flowers form terminal clusters. On female trees the round fruits ripen to blue-black and show shallow lengthwise grooves."
+    ],
+    "viewing": [
+      "May–June",
+      "September–October",
+      "September–October"
+    ],
+    "area": "Grows in mixed forests, valleys and along streams in northeastern China and parts of northern China."
+  },
+  "Tilia amurensis": {
+    "name": "Amur linden",
+    "alias": "Amur lime",
+    "family": "Malvaceae",
+    "leaf": "Ovate",
+    "intro": "A summer nectar tree of northeastern forests. Clusters of cream flowers hang below a long, pale green bract joined to the flower stalk.",
+    "features": [
+      "The broad leaves have heart-shaped bases and narrow tips. On the smooth underside, small brown tufts of hair mark the forks of the veins.",
+      "Rounded or slightly elongated fruits have fine brown hairs. The leaves are generally smaller than those of Manchurian linden and lack its continuous pale felt."
+    ],
+    "viewing": [
+      "June–July",
+      "September–October",
+      "August–September"
+    ],
+    "area": "Occurs in mountain broadleaved and mixed forests of northeast China and northeastern Inner Mongolia."
+  },
+  "Tilia mandshurica": {
+    "name": "Manchurian linden",
+    "alias": "Manchurian lime",
+    "family": "Malvaceae",
+    "leaf": "Ovate",
+    "intro": "In a summer breeze the large leaves turn over to reveal pale felt beneath dark green upper surfaces. This contrast helps the tree stand out among its neighbours.",
+    "features": [
+      "The heart-shaped leaf base is often uneven. Sharp teeth line the margins. Pale star-shaped hairs cover the underside, unlike the isolated tufts on Amur linden.",
+      "A strap-shaped bract joins the stalk of a drooping flower cluster. Pale yellow flowers give way to small hairy nutlets in autumn."
+    ],
+    "viewing": [
+      "July",
+      "September–October",
+      "September"
+    ],
+    "area": "Found on wooded slopes and in valley forests in northeastern China and parts of northern China."
+  },
+  "Ulmus japonica": {
+    "name": "Japanese elm",
+    "alias": "Ulmus davidiana var. japonica",
+    "family": "Ulmaceae",
+    "leaf": "Obovate",
+    "intro": "Tiny flowers crowd short twigs before the leaves unfold. Thin, coin-like winged fruits soon hang in clusters.",
+    "features": [
+      "Alternate leaves are often widest above the middle. The bases are uneven, with clear side veins and double teeth along the margins.",
+      "Each rounded or broadly egg-shaped fruit has a papery wing with a notch at the tip. Fruits ripen by early summer, while Chinese elm flowers in autumn."
+    ],
+    "viewing": [
+      "April",
+      "September–October",
+      "May–June"
+    ],
+    "area": "Found on slopes, in valleys and along rivers in northeastern and parts of northern China, as well as Korea and Japan."
   }
 }

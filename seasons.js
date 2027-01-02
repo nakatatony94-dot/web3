@@ -403,4 +403,15 @@ const viewingCalendar = {
   "Tilia mongolica": {}, // 蒙椴
   "Fortunearia sinensis": {"叶":"5-10","果":"7-8"}, // 牛鼻栓
   "Betula davurica": {}, // 黑桦
+  "Pyrus betulifolia": {"花":"4","果":"8-9"}, // 杜梨
+  "Malus baccata": {}, // 山荆子
+  "Xanthoceras sorbifolium": {}, // 文冠果
+  "Populus davidiana": {}, // 山杨
+  "Quercus mongolica": {}, // 蒙古栎
+  "Fraxinus mandshurica": {}, // 水曲柳
+  "Juglans mandshurica": {}, // 胡桃楸
+  "Phellodendron amurense": {}, // 黄檗
+  "Tilia amurensis": {}, // 紫椴
+  "Tilia mandshurica": {}, // 糠椴
+  "Ulmus japonica": {}, // 春榆
 }
