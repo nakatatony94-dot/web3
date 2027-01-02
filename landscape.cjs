@@ -426,5 +426,15 @@ const uses={
   "Abies nephrolepis": ["景观树"], // 臭冷杉
   "Larix olgensis": ["景观树"], // 长白落叶松
   "Euonymus bungeanus": ["景观树"], // 丝绵木
+  "Tetradium ruticarpum": ["景观树"], // 茱萸
+  "Salix integra": ["水生及湿生植物"], // 蒲柳
+  "Quercus variabilis": ["景观树"], // 栓皮栎
+  "Quercus wutaishanica": ["景观树"], // 辽东栎
+  "Quercus dentata": ["景观树"], // 槲树
+  "Quercus aliena": ["景观树"], // 槲栎
+  "Pteroceltis tatarinowii": ["景观树"], // 青檀
+  "Tilia mongolica": ["景观树"], // 蒙椴
+  "Fortunearia sinensis": ["景观树"], // 牛鼻栓
+  "Betula davurica": ["景观树"], // 黑桦
 }
 module.exports={labels,uses}

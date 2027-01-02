@@ -6661,5 +6661,175 @@ module.exports = {
       "October–December"
     ],
     "area": "Widespread in China, including the northeast, north and east. It grows at woodland edges and on slopes and is planted along park paths and beside ponds."
+  },
+  "Tetradium ruticarpum": {
+    "name": "Evodia",
+    "alias": "Wu zhu yu, Evodia rutaecarpa",
+    "family": "Rutaceae",
+    "leaf": "Pinnate",
+    "intro": "The aromatic sprig worn at the Double Ninth Festival is often identified as Wu zhu yu. This deciduous shrub or small tree belongs to the citrus family, unlike the yellow-flowered Cornus officinalis.",
+    "features": [
+      "Opposite compound leaves have pairs of oval leaflets and a single terminal leaflet. Yellowish brown hairs often cover the young shoots and leaf stalks.",
+      "Tiny yellow-green flowers cluster at the tips of shoots in summer. In autumn, groups of usually five red follicles split open to reveal shiny black seeds."
+    ],
+    "viewing": [
+      "June–August",
+      "May–October",
+      "September–October"
+    ],
+    "area": "Widespread south of the Qinling Mountains in China. It grows on sunny slopes, at woodland margins and in open mountain forests, and is also cultivated."
+  },
+  "Salix integra": {
+    "name": "Japanese willow",
+    "alias": "East Asian willow, Pu liu, Qi liu",
+    "family": "Salicaceae",
+    "leaf": "Lance-shaped",
+    "intro": "Pu liu is a historical Chinese name for waterside trees. Its meaning varies across texts. This plate illustrates Salix integra, a shrub with many flexible stems rising from the base.",
+    "features": [
+      "Look halfway along a shoot. Leaves usually grow in opposite or nearly opposite pairs, sometimes in whorls of three on vigorous shoots. Weeping willow has alternate leaves.",
+      "Slender catkins appear before the leaves. Capsules on female plants split to release seeds bearing long white hairs."
+    ],
+    "viewing": [
+      "March–April",
+      "April–October",
+      "April–May"
+    ],
+    "area": "In China this willow grows in the Yanshan Mountains of Hebei and parts of the northeast. It favours sunny banks and damp ditches. Its stems are used for basketry and the shrubs help stabilise banks."
+  },
+  "Quercus variabilis": {
+    "name": "Chinese cork oak",
+    "alias": "Oriental cork oak",
+    "family": "Fagaceae",
+    "leaf": "Lance-shaped",
+    "intro": "Deep fissures divide the thick bark of older trees into ridges of cork. These soft ridges give the tree its common name.",
+    "features": [
+      "Each side vein ends in a bristle on the narrow blade. A dense coat of star-shaped hairs gives the underside a silvery grey colour.",
+      "Long, curved scales cover the cup, which often encloses about two thirds of the acorn."
+    ],
+    "viewing": [
+      "March–April",
+      "October–November",
+      "September–October of the following year"
+    ],
+    "area": "Widespread on sunny hillsides from Liaoning and Hebei through the Yangtze basin to southern and southwestern China."
+  },
+  "Quercus wutaishanica": {
+    "name": "Liaodong oak",
+    "alias": "Liaotung oak",
+    "family": "Fagaceae",
+    "leaf": "Obovate",
+    "intro": "This oak forms extensive woods in the mountains of northern China. Mature leaves are widest above the middle and narrow towards the base.",
+    "features": [
+      "Look for five to seven pairs of rounded teeth and a short leaf stalk. Hairs along young veins usually disappear as the blade matures.",
+      "Small, closely pressed scales cover the acorn cup. Daimyo oak has much longer, looser scales."
+    ],
+    "viewing": [
+      "May–June",
+      "September–October",
+      "September–October"
+    ],
+    "area": "Grows in deciduous hillside forests in Liaoning, Hebei, Shanxi, Shaanxi and Gansu, among other provinces."
+  },
+  "Quercus dentata": {
+    "name": "Daimyo oak",
+    "alias": "Japanese emperor oak",
+    "family": "Fagaceae",
+    "leaf": "Obovate",
+    "intro": "Broad, leathery leaves turn tawny in autumn. Some remain on the branches into winter and rustle in the wind.",
+    "features": [
+      "Blades are often 10–30 cm long with broad, wavy lobes. The stalk is only about 2–5 mm long. Dense grey-brown hairs cover the underside.",
+      "Long spreading scales give the acorn cup a shaggy rim. Oriental white oak has a smoother cup and longer leaf stalks."
+    ],
+    "viewing": [
+      "April–May",
+      "October–November",
+      "September–October"
+    ],
+    "area": "Occurs on sunny slopes in northeastern, northern and eastern China, as well as Korea and Japan."
+  },
+  "Quercus aliena": {
+    "name": "Oriental white oak",
+    "alias": "East Asian white oak",
+    "family": "Fagaceae",
+    "leaf": "Obovate",
+    "intro": "Oriental white oak and Daimyo oak both bear broad leaves that widen towards the tip. In autumn, compare stalks and acorn cups on the same twig.",
+    "features": [
+      "The wavy margin has rounded teeth. Fine grey-brown hairs cover the underside. The leaf stalk is usually about a centimetre long.",
+      "Small overlapping scales form a neat tiled surface on the cup, which often covers the lower half of the acorn."
+    ],
+    "viewing": [
+      "April–May",
+      "October–November",
+      "September–October"
+    ],
+    "area": "Occurs in mixed woods on slopes and in valleys across northern, eastern, central and parts of southwestern China."
+  },
+  "Pteroceltis tatarinowii": {
+    "name": "Blue sandalwood",
+    "alias": "Winged hackberry",
+    "family": "Cannabaceae",
+    "leaf": "Ovate",
+    "intro": "Fibres from the bark are used to make traditional Xuan paper. On old trunks, peeling bark reveals patches of contrasting colours.",
+    "features": [
+      "Three prominent veins fan out from the base of each oval leaf. The teeth along the margin vary in size.",
+      "A papery wing surrounds each nut. Look for a notch at the top of the round or slightly squared wing and a slender stalk at the leaf axil."
+    ],
+    "viewing": [
+      "March–May",
+      "October–November",
+      "August–October"
+    ],
+    "area": "Endemic to China, from the north to southern and southwestern regions. It often grows in cracks in limestone outcrops."
+  },
+  "Tilia mongolica": {
+    "name": "Mongolian lime",
+    "alias": "Mongolian linden",
+    "family": "Malvaceae",
+    "leaf": "Ovate",
+    "intro": "The three pointed lobes on many leaves recall a maple. Look above the flower cluster for the long pale bract characteristic of lindens.",
+    "features": [
+      "The broad, alternate leaves have coarse pointed teeth. Small tufts of hair lie where veins meet on the underside.",
+      "Part of the flower stalk is fused to the bract. After flowering, small hairy, pear-shaped fruits hang beneath it."
+    ],
+    "viewing": [
+      "June–July",
+      "September–October",
+      "August–September"
+    ],
+    "area": "Grows in mountain woods and along forest margins in Inner Mongolia, Hebei, Shanxi and Henan."
+  },
+  "Fortunearia sinensis": {
+    "name": "Chinese fortunearia",
+    "alias": "Fortunearia",
+    "family": "Hamamelidaceae",
+    "leaf": "Obovate",
+    "intro": "This many-branched shrub or small tree bears tiny spring flowers. Rows of woody capsules are easier to spot in summer.",
+    "features": [
+      "Leaves widen above the middle and have slightly uneven bases. Prominent side veins lead towards teeth with tips that curve downwards.",
+      "The petals are shorter than the calyx teeth. Stalked oval capsules dotted with pale pores split into two valves."
+    ],
+    "viewing": [
+      "April–May",
+      "May–October",
+      "July–August"
+    ],
+    "area": "Native only to China, including wooded slopes in Jiangsu, Anhui, Zhejiang and Hubei."
+  },
+  "Betula davurica": {
+    "name": "Dahurian birch",
+    "alias": "Asian black birch",
+    "family": "Betulaceae",
+    "leaf": "Ovate",
+    "intro": "The trunk distinguishes this birch from its white-barked neighbours. Dark brown bark cracks into curling layers on older trees.",
+    "features": [
+      "Look along the edge of an oval leaf. Smaller teeth of uneven size sit on the larger teeth.",
+      "Long male catkins hang down. Female catkins are shorter and release tiny winged nuts in autumn."
+    ],
+    "viewing": [
+      "April–May",
+      "September–October",
+      "September"
+    ],
+    "area": "Found on slopes and woodland edges in northeastern and northern China, Mongolia, Russia and Korea."
   }
 }

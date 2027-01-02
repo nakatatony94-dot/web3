@@ -1,5 +1,13 @@
 // Build both languages from the same ranked set. Keep authored comparisons first.
 const groups=[
+  ['栓皮栎 麻栎','翻看叶背是否密生灰白绒毛，再看树皮厚度','Compare the pale hairs beneath the leaves and the thickness of the bark.'],
+  ['槲树 槲栎 辽东栎 栓皮栎','对照叶柄长短、叶背绒毛和壳斗苞片','Compare leaf stalks, hairs beneath the leaves and acorn cup scales.'],
+  ['青檀 朴树','比较带薄翅的坚果与球形核果','Compare winged nuts with round drupes.'],
+  ['蒙椴 椴树','对照叶缘裂片与花序苞片','Compare leaf lobes and floral bracts.'],
+  ['牛鼻栓 金缕梅','对照花瓣大小和木质蒴果','Compare petal length and woody capsules.'],
+  ['黑桦 白桦','比较老树皮的颜色和剥落方式','Compare bark colour and peeling on mature trunks.'],
+  ['蒲柳 垂柳 旱柳','比较叶片是成对着生还是交替着生','Compare opposite and alternate leaves.'],
+  ['茱萸 四照花','比较羽状复叶与单叶，留意两者所属的科','Compare compound and simple leaves and check the family names.'],
   ['丝绵木 卫矛','观察枝条上有没有木栓质翅','Look for corky wings along the twigs.'],
   ['鱼鳞云杉 红皮云杉','比较扁平针叶与四棱针叶，以及种鳞的边缘','Compare flat and four-sided needles and the edges of cone scales.'],
   ['臭冷杉 鱼鳞云杉','观察球果直立还是下垂','Look for upright or hanging cones.'],

@@ -393,4 +393,14 @@ const viewingCalendar = {
   "Abies nephrolepis": {}, // 臭冷杉
   "Larix olgensis": {}, // 长白落叶松
   "Euonymus bungeanus": {"叶":"10-11","果":"10-12"}, // 丝绵木
+  "Tetradium ruticarpum": {"叶":"5-10","果":"9-10"}, // 茱萸
+  "Salix integra": {"花":"3-4","叶":"4-10"}, // 蒲柳
+  "Quercus variabilis": {"叶":"10-11","果":"9-10"}, // 栓皮栎
+  "Quercus wutaishanica": {}, // 辽东栎
+  "Quercus dentata": {"叶":"10-11","果":"9-10"}, // 槲树
+  "Quercus aliena": {"叶":"10-11","果":"9-10"}, // 槲栎
+  "Pteroceltis tatarinowii": {"叶":"10-11","果":"8-10"}, // 青檀
+  "Tilia mongolica": {}, // 蒙椴
+  "Fortunearia sinensis": {"叶":"5-10","果":"7-8"}, // 牛鼻栓
+  "Betula davurica": {}, // 黑桦
 }
